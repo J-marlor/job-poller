@@ -1,15 +1,25 @@
 {
-  "generated_at": "2026-12-01T15:53:26Z",
+  "generated_at": "2026-12-01T15:54:16Z",
   "sources": [
     {
-      "name": "Colorado College",
+      "name": "Pikes Peak State College (CCCS board)",
       "type": "page",
       "ok": true,
       "fetched": 0,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.coloradocollege.edu/jobs/search: HTTP 200, 142 KB, 50 links, 188 text lines, 32 job links (e.g. Director, Counseling & Psychological Services, Read more, Occasional Museum Tour Guide); sample: View All Jobs | Human Resources | My Benefits | Why Colorado College | Applicant Login | Kiosk mode | Ignite Your Passion, Unleash Your Potential | Skip to jobs search results | Clear Filters | Category | Search categories | 10 filter options found |"
+      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 202 KB, 65 links, 495 text lines, 1 job links (e.g. Temporary Hourly: Technical and Professional Studies Lab Assistant); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join A Team That Transforms Lives | Skip to jobs search results | Category | Search categories | 8 filter options found | Category |"
+    },
+    {
+      "name": "Front Range CC Larimer (CCCS board)",
+      "type": "page",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 202 KB, 65 links, 495 text lines, 3 job links (e.g. Facilities Maintenance Director, English as a Second Language (ESL) Instructor, Donor Relations & Stewardship Manager); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join A Team That Transforms Lives | Skip to jobs search results | Category | Search categories | 8 filter options found | Category |"
     }
   ]
 }

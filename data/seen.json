@@ -200,6 +200,16 @@
       "initialized": true,
       "fails": 0,
       "last_ok": "2026-12-01T15:53:26Z"
+    },
+    "Pikes Peak State College (CCCS board)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-01T15:54:16Z"
+    },
+    "Front Range CC Larimer (CCCS board)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-01T15:54:16Z"
     }
   },
   "started": true

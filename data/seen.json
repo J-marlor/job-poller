@@ -190,6 +190,11 @@
     "Colorado Technical University (Perdoceo)": {
       "initialized": false,
       "fails": 1
+    },
+    "Pikes Peak State College": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-01T15:51:14Z"
     }
   },
   "started": true

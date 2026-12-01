@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-01T15:49:24Z",
+  "generated_at": "2026-12-01T15:51:14Z",
   "sources": [
     {
-      "name": "Colorado Technical University (Perdoceo)",
+      "name": "Pikes Peak State College",
       "type": "page",
-      "ok": false,
+      "ok": true,
       "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": "ConnectionError: HTTPSConnectionPool(host='careered.referrals.selectminds.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='careered.referrals.selectminds.com', po",
-      "consecutive_failures": 1
+      "error": "",
+      "detail": "https://careers.pikespeak.edu/en-us/listing/?page=1&page-items=200: HTTP 200, 136 KB, 182 links, 275 text lines, 0 job links (e.g. ); https://careers.pikespeak.edu/en-us/listing: HTTP 200, 136 KB, 182 links, 275 text lines, 0 job links (e.g. ); sample: Skip to main content | Search this site | Close search | Sitio en Español | myPikesPeak Portal | Explore | Go back | Explore by interest | Follow your curiosity and find your path. | Explore programs | See every degree and certificate we offer. | Is "
     }
   ]
 }

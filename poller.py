@@ -358,7 +358,8 @@ def fetch_usajobs(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[di
             "uid": f"usajobs:{item.get('MatchedObjectId') or d.get('PositionID')}",
             "title": d.get("PositionTitle", ""),
             "employer": d.get("OrganizationName") or d.get("DepartmentName") or "Federal",
-            "location": d.get("PositionLocationDisplay", ""),
+            "location": d.get("PositionLocationDisplay") or "; ".join(
+                (p or {}).get("LocationName", "") for p in (d.get("PositionLocation") or [])),
             "remote": False,
             "url": d.get("PositionURI", ""),
             "posted": posted,

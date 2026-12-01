@@ -1,6 +1,217 @@
 {
-  "generated_at": "2026-12-01T05:35:58Z",
+  "generated_at": "2026-12-01T05:37:02Z",
   "sources": [
+    {
+      "name": "USAJOBS Colorado Springs",
+      "type": "usajobs",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "skipped: no USAJOBS_API_KEY / USAJOBS_EMAIL secret yet"
+    },
+    {
+      "name": "USAJOBS Buffalo",
+      "type": "usajobs",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "skipped: no USAJOBS_API_KEY / USAJOBS_EMAIL secret yet"
+    },
+    {
+      "name": "USAJOBS Fort Collins",
+      "type": "usajobs",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "skipped: no USAJOBS_API_KEY / USAJOBS_EMAIL secret yet"
+    },
+    {
+      "name": "USAJOBS Helena",
+      "type": "usajobs",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "skipped: no USAJOBS_API_KEY / USAJOBS_EMAIL secret yet"
+    },
+    {
+      "name": "USAJOBS San Antonio",
+      "type": "usajobs",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "skipped: no USAJOBS_API_KEY / USAJOBS_EMAIL secret yet"
+    },
+    {
+      "name": "USAJOBS Remote",
+      "type": "usajobs",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "skipped: no USAJOBS_API_KEY / USAJOBS_EMAIL secret yet"
+    },
+    {
+      "name": "Academy District 20",
+      "type": "workday",
+      "ok": true,
+      "fetched": 80,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "via wd5.myworkdaysite.com; 162 jobs on board"
+    },
+    {
+      "name": "USAA",
+      "type": "workday",
+      "ok": true,
+      "fetched": 140,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "via wd1.myworkdaysite.com; 185 jobs on board"
+    },
+    {
+      "name": "Colorado State University",
+      "type": "workday",
+      "ok": true,
+      "fetched": 160,
+      "matched": 1,
+      "new": 0,
+      "error": "",
+      "detail": "via wd12.myworkdaysite.com; 321 jobs on board"
+    },
+    {
+      "name": "M&T Bank (early career)",
+      "type": "workday",
+      "ok": true,
+      "fetched": 80,
+      "matched": 11,
+      "new": 0,
+      "error": "",
+      "detail": "via wd5.myworkdaysite.com; 88 jobs on board"
+    },
+    {
+      "name": "Motorola Solutions",
+      "type": "workday",
+      "ok": true,
+      "fetched": 225,
+      "matched": 5,
+      "new": 0,
+      "error": "",
+      "detail": "via wd5.myworkdaysite.com; 80 jobs on board"
+    },
+    {
+      "name": "Proofpoint",
+      "type": "workday",
+      "ok": true,
+      "fetched": 100,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "via wd5.myworkdaysite.com; 123 jobs on board"
+    },
+    {
+      "name": "Zayo",
+      "type": "workday",
+      "ok": true,
+      "fetched": 200,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "via wd1.myworkdaysite.com; 211 jobs on board"
+    },
+    {
+      "name": "Intermountain Health",
+      "type": "workday",
+      "ok": true,
+      "fetched": 167,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "via wd108.myworkdaysite.com; 1119 jobs on board"
+    },
+    {
+      "name": "PwC",
+      "type": "workday",
+      "ok": true,
+      "fetched": 98,
+      "matched": 2,
+      "new": 0,
+      "error": "",
+      "detail": "via wd3.myworkdaysite.com; 0 jobs on board"
+    },
+    {
+      "name": "CrowdStrike",
+      "type": "workday",
+      "ok": true,
+      "fetched": 98,
+      "matched": 2,
+      "new": 0,
+      "error": "",
+      "detail": "via wd5.myworkdaysite.com; 77 jobs on board"
+    },
+    {
+      "name": "Ent Credit Union",
+      "type": "smartrecruiters",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "0 jobs on board"
+    },
+    {
+      "name": "Habitat Health",
+      "type": "greenhouse",
+      "ok": true,
+      "fetched": 21,
+      "matched": 1,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Telnyx",
+      "type": "greenhouse",
+      "ok": true,
+      "fetched": 56,
+      "matched": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Bluestaq",
+      "type": "greenhouse",
+      "ok": true,
+      "fetched": 15,
+      "matched": 1,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "City of Colorado Springs",
+      "type": "page",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 79 KB, 30 links, 236 text lines, 20 job links (e.g. Police Logistics Support Manager, HR Business Partner, Community Health Paramedic (CMED)); sample: Job Postings found | Police Logistics Support Manager | Police Department - City of Colorado Springs, CO | At-Will Manager | $45.70 - $54.87 Hourly | Division: Colorado Springs Police Department | Posted today | Closes in 6 days | HR Business Partner"
+    },
+    {
+      "name": "Colorado Springs Utilities",
+      "type": "page",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/searchResults?org=CSU&c: HTTP 200, 97 KB, 33 links, 98 text lines, 20 job links (e.g. Construction Coordinator II, View, Electric Distribution Planning Engineer (Hybrid)); sample: New Search | Login Page | Search Results | Set a Job Alert | At least one search criteria is required to create a job alert. | Positions Matched | Sort by: | Working Title | Job Type | Location | Pay Range | Ascending | Descending | Construction Coor"
+    },
     {
       "name": "Falcon D49",
       "type": "applitrack",
@@ -9,7 +220,67 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "HTTP 200, 596 KB, ? openings listed"
+      "detail": "HTTP 200, 596 KB, 74 openings listed"
+    },
+    {
+      "name": "Harrison D2",
+      "type": "applitrack",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "HTTP 200, 479 KB, 57 openings listed"
+    },
+    {
+      "name": "Fountain-Fort Carson D8",
+      "type": "applitrack",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "HTTP 200, 364 KB, 40 openings listed"
+    },
+    {
+      "name": "Cheyenne Mountain D12",
+      "type": "applitrack",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "HTTP 200, 69 KB, 9 openings listed"
+    },
+    {
+      "name": "Lewis-Palmer D38",
+      "type": "applitrack",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "HTTP 200, 134 KB, 18 openings listed"
+    },
+    {
+      "name": "Manitou Springs D14",
+      "type": "applitrack",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "HTTP 200, 134 KB, 8 openings listed"
+    },
+    {
+      "name": "Pikes Peak BOCES",
+      "type": "applitrack",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "HTTP 200, 91 KB, 5 openings listed"
     }
   ]
 }

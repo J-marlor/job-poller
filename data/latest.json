@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:35:58Z",
+  "generated_at": "2026-12-01T05:37:02Z",
   "note": "New entry-level IT matches from the last 14 days. 'baseline' = already open when the poller started watching that source. 'last_seen' = last run the posting was still listed.",
   "jobs": [
     {
@@ -18,7 +18,7 @@
       "posted": "2026-10-30",
       "posted_label": "Posted 2026-10-30",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:mtb/Campus:R92260",
@@ -54,7 +54,7 @@
       "posted": "2026-11-18",
       "posted_label": "Posted 13 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:mtb/Campus:R91938",
@@ -72,7 +72,7 @@
       "posted": "2026-11-18",
       "posted_label": "Posted 13 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:mtb/Campus:R92087",
@@ -90,7 +90,7 @@
       "posted": "2026-11-18",
       "posted_label": "Posted 13 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:mtb/Campus:R91554",
@@ -108,7 +108,7 @@
       "posted": "2026-11-13",
       "posted_label": "Posted 18 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:mtb/Campus:R91480",
@@ -126,7 +126,7 @@
       "posted": "2026-11-13",
       "posted_label": "Posted 18 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:mtb/Campus:R91500",
@@ -144,7 +144,7 @@
       "posted": "2026-11-10",
       "posted_label": "Posted 21 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:mtb/Campus:R91770",
@@ -162,7 +162,7 @@
       "posted": "2026-11-05",
       "posted_label": "Posted 26 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:mtb/Campus:R91745",
@@ -180,7 +180,7 @@
       "posted": "2026-11-05",
       "posted_label": "Posted 26 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:mtb/Campus:R91458",
@@ -198,7 +198,7 @@
       "posted": "2026-11-05",
       "posted_label": "Posted 26 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:mtb/Campus:R91594",
@@ -216,7 +216,7 @@
       "posted": "2026-11-05",
       "posted_label": "Posted 26 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:mtb/Campus:R91350",
@@ -234,7 +234,7 @@
       "posted": "2026-11-01",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:pwc/US_Experienced_Careers:774432WD",
@@ -252,7 +252,7 @@
       "posted": "2026-11-17",
       "posted_label": "Posted 14 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:pwc/US_Experienced_Careers:773194WD",
@@ -270,7 +270,7 @@
       "posted": "2026-11-11",
       "posted_label": "Posted 20 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:csusystem/fortcollins_careers:R2026107779",
@@ -288,7 +288,7 @@
       "posted": "2026-11-04",
       "posted_label": "Posted 27 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R69854",
@@ -306,7 +306,7 @@
       "posted": "2026-11-19",
       "posted_label": "Posted 12 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R65932",
@@ -414,7 +414,7 @@
       "posted": "2026-11-20",
       "posted_label": "Posted 11 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R66541",
@@ -522,7 +522,7 @@
       "posted": "2026-11-01",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R70352",
@@ -576,7 +576,7 @@
       "posted": "2026-12-01",
       "posted_label": "Posted Today",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:zayo/Zayo_Careers:R0017425",
@@ -612,7 +612,7 @@
       "posted": "2026-12-01",
       "posted_label": "Posted Today",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:crowdstrike/crowdstrikecareers:R30535",
@@ -630,7 +630,7 @@
       "posted": "2026-12-01",
       "posted_label": "Posted Today",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:crowdstrike/crowdstrikecareers:R29756",
@@ -684,7 +684,7 @@
       "posted": "2026-10-26",
       "posted_label": "Posted 2026-10-26",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R69667-1",
@@ -702,7 +702,7 @@
       "posted": "2026-11-13",
       "posted_label": "Posted 18 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:37:02Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R67761",

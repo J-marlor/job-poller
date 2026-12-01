@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-01T05:22:53Z",
+  "note": "New entry-level IT matches from the last 14 days. 'baseline' = already open when the poller started watching that source. 'last_seen' = last run the posting was still listed.",
+  "jobs": [
+    {
+      "uid": "gh:bluestaq:4475119009",
+      "first_seen": "2026-12-01T05:22:53Z",
+      "baseline": true,
+      "source": "Bluestaq",
+      "employer": "Bluestaq",
+      "title": "Cybersecurity Engineering Residency Program",
+      "category": "soc",
+      "category_label": "SOC / security",
+      "area": "cos",
+      "area_label": "Colorado Springs",
+      "location": "Colorado Springs",
+      "url": "https://job-boards.greenhouse.io/bluestaq/jobs/4475119009",
+      "posted": "2026-10-30",
+      "posted_label": "Posted 2026-10-30",
+      "extra": "",
+      "last_seen": "2026-12-01T05:22:53Z"
+    },
+    {
+      "uid": "gh:habitathealth:5463681008",
+      "first_seen": "2026-12-01T05:22:53Z",
+      "baseline": true,
+      "source": "Habitat Health",
+      "employer": "Habitat Health",
+      "title": "IT Associate",
+      "category": "itanalyst",
+      "category_label": "IT analyst / specialist",
+      "area": "remote",
+      "area_label": "Remote",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/habitathealth/jobs/5463681008",
+      "posted": "2026-10-26",
+      "posted_label": "Posted 2026-10-26",
+      "extra": "",
+      "last_seen": "2026-12-01T05:22:53Z"
+    }
+  ]
+}

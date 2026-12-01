@@ -1,0 +1,275 @@
+{
+  "generated_at": "2026-12-01T05:22:53Z",
+  "sources": [
+    {
+      "name": "USAJOBS Colorado Springs",
+      "type": "usajobs",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "skipped: no USAJOBS_API_KEY / USAJOBS_EMAIL secret yet"
+    },
+    {
+      "name": "USAJOBS Buffalo",
+      "type": "usajobs",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "skipped: no USAJOBS_API_KEY / USAJOBS_EMAIL secret yet"
+    },
+    {
+      "name": "USAJOBS Fort Collins",
+      "type": "usajobs",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "skipped: no USAJOBS_API_KEY / USAJOBS_EMAIL secret yet"
+    },
+    {
+      "name": "USAJOBS Helena",
+      "type": "usajobs",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "skipped: no USAJOBS_API_KEY / USAJOBS_EMAIL secret yet"
+    },
+    {
+      "name": "USAJOBS San Antonio",
+      "type": "usajobs",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "skipped: no USAJOBS_API_KEY / USAJOBS_EMAIL secret yet"
+    },
+    {
+      "name": "USAJOBS Remote",
+      "type": "usajobs",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "skipped: no USAJOBS_API_KEY / USAJOBS_EMAIL secret yet"
+    },
+    {
+      "name": "Academy District 20",
+      "type": "workday",
+      "ok": true,
+      "fetched": 80,
+      "matched": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "USAA",
+      "type": "workday",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://usaa.wd1.myworkdayjobs.com/wday/cxs/usaa/USAAJOBSWD/jobs",
+      "consecutive_failures": 1
+    },
+    {
+      "name": "Colorado State University",
+      "type": "workday",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://csusystem.wd12.myworkdayjobs.com/wday/cxs/csusystem/fortcollins_careers/jobs",
+      "consecutive_failures": 1
+    },
+    {
+      "name": "M&T Bank (early career)",
+      "type": "workday",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mtb.wd5.myworkdayjobs.com/wday/cxs/mtb/Campus/jobs",
+      "consecutive_failures": 1
+    },
+    {
+      "name": "Motorola Solutions",
+      "type": "workday",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs",
+      "consecutive_failures": 1
+    },
+    {
+      "name": "Proofpoint",
+      "type": "workday",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://proofpoint.wd5.myworkdayjobs.com/wday/cxs/proofpoint/ProofpointCareers/jobs",
+      "consecutive_failures": 1
+    },
+    {
+      "name": "Zayo",
+      "type": "workday",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zayo.wd1.myworkdayjobs.com/wday/cxs/zayo/Zayo_Careers/jobs",
+      "consecutive_failures": 1
+    },
+    {
+      "name": "Intermountain Health",
+      "type": "workday",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://imh.wd108.myworkdayjobs.com/wday/cxs/imh/IntermountainCareers/jobs",
+      "consecutive_failures": 1
+    },
+    {
+      "name": "PwC",
+      "type": "workday",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/US_Experienced_Careers/jobs",
+      "consecutive_failures": 1
+    },
+    {
+      "name": "CrowdStrike",
+      "type": "workday",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs",
+      "consecutive_failures": 1
+    },
+    {
+      "name": "Ent Credit Union",
+      "type": "smartrecruiters",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Habitat Health",
+      "type": "greenhouse",
+      "ok": true,
+      "fetched": 21,
+      "matched": 1,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Telnyx",
+      "type": "greenhouse",
+      "ok": true,
+      "fetched": 56,
+      "matched": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Bluestaq",
+      "type": "greenhouse",
+      "ok": true,
+      "fetched": 15,
+      "matched": 1,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "City of Colorado Springs",
+      "type": "page",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Colorado Springs Utilities",
+      "type": "page",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Falcon D49",
+      "type": "page",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Harrison D2",
+      "type": "page",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Fountain-Fort Carson D8",
+      "type": "page",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Cheyenne Mountain D12",
+      "type": "page",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Lewis-Palmer D38",
+      "type": "page",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Manitou Springs D14",
+      "type": "page",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Pikes Peak BOCES",
+      "type": "page",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": ""
+    }
+  ]
+}

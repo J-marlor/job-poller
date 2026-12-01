@@ -1,0 +1,139 @@
+{
+  "jobs": {
+    "gh:habitathealth:5463681008": "2026-12-01",
+    "gh:bluestaq:4475119009": "2026-12-01"
+  },
+  "sources": {
+    "USAJOBS Colorado Springs": {
+      "initialized": false,
+      "fails": 0
+    },
+    "USAJOBS Buffalo": {
+      "initialized": false,
+      "fails": 0
+    },
+    "USAJOBS Fort Collins": {
+      "initialized": false,
+      "fails": 0
+    },
+    "USAJOBS Helena": {
+      "initialized": false,
+      "fails": 0
+    },
+    "USAJOBS San Antonio": {
+      "initialized": false,
+      "fails": 0
+    },
+    "USAJOBS Remote": {
+      "initialized": false,
+      "fails": 0
+    },
+    "Academy District 20": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-01T05:22:53Z"
+    },
+    "USAA": {
+      "initialized": false,
+      "fails": 1
+    },
+    "Colorado State University": {
+      "initialized": false,
+      "fails": 1
+    },
+    "M&T Bank (early career)": {
+      "initialized": false,
+      "fails": 1
+    },
+    "Motorola Solutions": {
+      "initialized": false,
+      "fails": 1
+    },
+    "Proofpoint": {
+      "initialized": false,
+      "fails": 1
+    },
+    "Zayo": {
+      "initialized": false,
+      "fails": 1
+    },
+    "Intermountain Health": {
+      "initialized": false,
+      "fails": 1
+    },
+    "PwC": {
+      "initialized": false,
+      "fails": 1
+    },
+    "CrowdStrike": {
+      "initialized": false,
+      "fails": 1
+    },
+    "Ent Credit Union": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-01T05:22:53Z"
+    },
+    "Habitat Health": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-01T05:22:53Z"
+    },
+    "Telnyx": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-01T05:22:53Z"
+    },
+    "Bluestaq": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-01T05:22:53Z"
+    },
+    "City of Colorado Springs": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-01T05:22:53Z"
+    },
+    "Colorado Springs Utilities": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-01T05:22:53Z"
+    },
+    "Falcon D49": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-01T05:22:53Z"
+    },
+    "Harrison D2": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-01T05:22:53Z"
+    },
+    "Fountain-Fort Carson D8": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-01T05:22:53Z"
+    },
+    "Cheyenne Mountain D12": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-01T05:22:53Z"
+    },
+    "Lewis-Palmer D38": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-01T05:22:53Z"
+    },
+    "Manitou Springs D14": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-01T05:22:53Z"
+    },
+    "Pikes Peak BOCES": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-01T05:22:53Z"
+    }
+  },
+  "started": true
+}

@@ -306,25 +306,19 @@ sources:
     area: cos
   - name: Pikes Peak State College
     type: page
-    url: https://careers.pikespeak.edu/en-us/listing/?page=1&page-items=200
+    url: https://careers.pageuppeople.com/962/cw/en-us/listing/
     urls:
-      - https://careers.pikespeak.edu/en-us/listing/?page=1&page-items=200
-      - https://careers.pikespeak.edu/en-us/listing
+      - https://careers.pageuppeople.com/962/cw/en-us/listing/?page=1&page-items=200
+      - https://careers.pageuppeople.com/962/cw/en-us/listing/
+      - https://careers.pageuppeople.com/962/mob/en-us/listing/
     link_pattern: '/job/\d+'
     area: cos
   - name: Colorado College
     type: page
-    url: https://jobs.coloradocollege.edu/jobs
+    url: https://jobs.coloradocollege.edu/jobs/search
     urls:
-      - https://jobs.coloradocollege.edu/jobs
+      - https://jobs.coloradocollege.edu/jobs/search
       - https://jobs.coloradocollege.edu/
     link_pattern: '/jobs/[a-z0-9-]{8,}'
     area: cos
-  - name: Colorado Technical University (Perdoceo)
-    type: page
-    url: https://careered.referrals.selectminds.com/jobs/search
-    urls:
-      - https://careered.referrals.selectminds.com/jobs/search
-      - https://careered.referrals.selectminds.com/
-    link_pattern: '/jobs/[a-z0-9-]+-\d+'
-    area: cos
+  # Colorado Technical University: its old job site (selectminds) no longer resolves; the Claude morning run covers CTU by search.

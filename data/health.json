@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-01T05:32:20Z",
+  "generated_at": "2026-12-01T05:34:02Z",
   "sources": [
     {
       "name": "Falcon D49",
-      "type": "page",
+      "type": "applitrack",
       "ok": true,
       "fetched": 0,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://www.applitrack.com/d49/onlineapp/default.aspx?all=1: HTTP 200, 57 KB, 64 links, 81 text lines; sample: Frontline Applicant Tracking - | School District 49 | Skip to main content | Our Homepage | School District 49 | Job Search: | Featured Jobs | School Bus Driver | Vacancies | Categories | Locations | Athletics/Activities (10) | Facilities & Maintenan"
+      "detail": "https://www.applitrack.com/d49/onlineapp/jobpostings/Output.asp?all=1: HTTP 200, 596 KB, 595 links, 3505 text lines, 148 job links (e.g. Email To A Friend, Print Version, Email To A Friend); sample: Openings as of 11/30/2026 | force display?True | Viewing All Types ( 74 openings) | Search Postings: | Options | Search Job Postings | Posting contains: | Title contains: | In Category: | Select Category | Athletics/Activities | Facilities & Maintena"
     }
   ]
 }

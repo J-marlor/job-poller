@@ -555,14 +555,15 @@ def fetch_applitrack(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list
         print("  DEBUG text lines around the first JobID:")
         for t in texts[max(0, i - 12):i + 20]:
             print(f"    | {t[:100]}")
-    n_open = re.search(r"\((\d+) openings?\)", " ".join(texts[:40]))
+    n_open = re.search(r"\(\s*(\d+) openings?\)", " ".join(texts[:40]))
     src["_diag"] = f"HTTP {r.status_code}, {len(r.text) // 1024} KB, {n_open.group(1) if n_open else '?'} openings listed"
     out, seen = [], set()
     for i, t in enumerate(texts):
         if not (4 <= len(t) <= 120) or not matcher.category(t):
             continue
         window = " ".join(texts[i + 1:i + 16])
-        jid = re.search(r"JobID:?\s*(\d+)", window, re.I)
+        # The JobID line comes right after the title; requiring that keeps description text from matching.
+        jid = re.search(r"JobID:?\s*(\d+)", " ".join(texts[i + 1:i + 3]), re.I)
         if not jid or jid.group(1) in seen:
             continue
         seen.add(jid.group(1))

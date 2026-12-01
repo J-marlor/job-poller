@@ -1,0 +1,290 @@
+# Job poller settings. Edit this file on GitHub to add employers or tweak filters.
+# Patterns are case-insensitive regular expressions matched against the job TITLE
+# (titles/areas) or the job LOCATION (areas).
+
+settings:
+  alert_max_age_days: 3      # alert only when the posting is at most this old (if the board shows a date)
+  max_alerts_per_run: 8      # more than this in one run -> one summary alert for the rest
+  latest_days: 14            # how long matches stay in data/latest.json
+  include_denver: true       # Denver-metro jobs alert at low priority (you still need hybrid <= 3 office days)
+  usajobs_max_low_grade: 7   # skip federal jobs whose lowest grade is above GS-7
+  usajobs_defaults:
+    JobCategoryCode: "2210;0391;0332"   # IT Specialist; Telecommunications; Computer Operation
+    DatePosted: 7
+    ResultsPerPage: 250
+
+# Your areas, in priority order (first match wins). "priority" is the ntfy alert level (1-5).
+# "city@co" means the city name near "CO"/"Colorado" (same for ny, tx, mt).
+areas:
+  cos:
+    label: Colorado Springs
+    priority: 4
+    emoji: "🏔"
+    match: ['colorado springs', 'peterson', 'schriever', 'fort carson', 'ft\.? carson', 'air force academy',
+            'usafa', 'cheyenne mountain', 'monument@co', 'fountain@co', 'falcon@co', 'manitou',
+            'widefield', 'woodland park', 'divide@co', 'el paso county']
+  buf:
+    label: Buffalo
+    priority: 4
+    emoji: "🦬"
+    match: ['buffalo', 'amherst@ny', 'cheektowaga', 'williamsville', 'tonawanda', 'niagara', 'getzville',
+            'orchard park', 'west seneca', 'lackawanna', 'depew', 'lancaster@ny', 'hamburg@ny', 'east aurora',
+            'kenmore@ny', 'clarence@ny', 'akron@ny', 'lockport', 'grand island', 'rochester@ny', 'erie county']
+  foco:
+    label: Fort Collins / Loveland
+    priority: 4
+    emoji: "🌲"
+    match: ['fort collins', 'ft\.? collins', 'loveland', 'berthoud', 'windsor@co', 'timnath', 'wellington@co',
+            'johnstown@co', 'greeley', 'larimer']
+  hel:
+    label: Helena
+    priority: 3
+    emoji: "⛰"
+    match: ['helena', 'fort harrison']
+  sa:
+    label: San Antonio
+    priority: 3
+    emoji: "🌵"
+    match: ['san antonio', 'lackland', 'randolph', 'fort sam houston', 'jbsa', 'schertz', 'cibolo',
+            'new braunfels', 'boerne', 'converse@tx', 'live oak@tx', 'universal city', 'helotes', 'leon valley',
+            'selma@tx', 'von ormy', 'bexar']
+  remote:
+    label: Remote
+    priority: 3
+    emoji: "🏠"
+    match: ['\bremote\b', 'telework', 'work(s)? from home', '\bvirtual\b', 'anywhere in the u']
+  den:
+    label: Denver metro
+    priority: 2
+    emoji: "🏙"
+    note: "Denver metro: only if hybrid with 3 or fewer office days."
+    match: ['denver', '(?<!east )\baurora@co', 'littleton', 'englewood@co', 'lakewood@co', 'westminster@co',
+            'broomfield', 'boulder@co', 'longmont', 'golden@co', 'arvada', 'thornton@co', 'centennial@co',
+            'greenwood village', 'lone tree', 'highlands ranch', 'parker@co', 'castle rock', 'commerce city',
+            'northglenn', 'wheat ridge', 'louisville@co', 'superior@co', 'lafayette@co', 'jefferson county']
+
+titles:
+  labels:
+    soc: SOC / security
+    noc: NOC
+    ot: OT / SCADA
+    datacenter: Data center
+    cloud: Cloud / DevOps
+    iamgrc: Access / GRC
+    network: Network
+    sysadmin: Sysadmin
+    field: Field tech
+    helpdesk: Help desk / IT support
+    itanalyst: IT analyst / specialist
+  # Checked in this order; the first category that matches wins.
+  include:
+    soc:
+      - '\bsoc\b'
+      - 'security operations'
+      - '\b(cyber ?security|cyber|information security|it security|security) (analyst|specialist|technician|associate|operations|apprentice)'
+      - 'cyber ?security (engineering )?(residen|apprentic|associate|program)'
+      - 'incident response'
+      - 'cyber defense'
+      - 'triage analyst'
+    noc:
+      - '\bnoc\b'
+      - 'network operations'
+      - 'operations center (technician|analyst|specialist)'
+      - 'production (control|operations)'
+      - 'computer operator'
+    ot:
+      - '\bscada\b'
+      - '\bot (network|technician|analyst|security|systems|cyber|specialist)'
+      - 'operational technology'
+      - 'industrial control'
+      - 'control systems? (technician|tech|analyst|specialist)'
+      - '\bics (security|analyst|technician)'
+    datacenter:
+      - 'data ?cent(er|re)'
+      - 'smart ?hands'
+      - '\bdco\b'
+      - 'critical facilities it'
+      - 'hardware deployment'
+    cloud:
+      - '\bcloud (support|engineer|operations|associate|technician|administrator|analyst)'
+      - '\bdevops\b'
+      - 'site reliability'
+      - '\bsre\b'
+    iamgrc:
+      - '\biam\b'
+      - 'identity'
+      - 'access (management|provisioning|administrator|analyst|control)'
+      - 'provisioning (analyst|specialist)'
+      - '\bgrc\b'
+      - '(cyber|security|it) (risk|compliance|audit)'
+      - 'vulnerability'
+    network:
+      - 'network (technician|tech|administrator|admin|engineer|analyst|specialist|support|associate)'
+      - 'telecommunications? (technician|specialist|analyst)'
+      - '\bvoip\b'
+      - 'unified communications'
+    sysadmin:
+      - 'systems? administrator'
+      - 'sysadmin'
+      - 'system admin'
+      - '\bit administrator'
+      - 'infrastructure (technician|analyst|specialist|associate)'
+      - 'systems? (technician|support|specialist)'
+      - '(linux|windows|server) (administrator|technician|support)'
+    field:
+      - '\b(it|network|computer|technical) field (technician|tech|engineer|support|service)'
+      - 'field (service )?(technician|tech|engineer)'
+    helpdesk:
+      - 'help ?desk'
+      - 'service desk'
+      - 'desktop (support|technician|tech|analyst|specialist)'
+      - '\b(it|technical|tech|technology|computer|user|end[- ]user|pc|deskside|workplace) support\b'
+      - '\b(it|computer|pc|technology|information technology) (technician|tech)\b'
+      - '(?<!information )technology (support )?(specialist|technician|coordinator)'
+      - 'support (technician|specialist|analyst|engineer|agent) (i|1)\b'
+      - 'technical support (representative|specialist|technician|analyst|engineer|agent)'
+    itanalyst:
+      - '\b(it|information technology|information systems) (analyst|specialist|associate|operations|coordinator|generalist)'
+      - '\bit (ops)\b'
+      - '(technology|it|cyber|network|infrastructure) apprentic'
+      - 'technology development program'
+  # Any title containing one of these is skipped.
+  exclude:
+    - '\b(senior|sr\.?|lead|principal|staff|chief|head|director|manager|mgr|supervisor|supervisory|superintendent|vp|vice president|architect|executive)\b'
+    - '\b(iii|iv|level ?(3|4)|tier ?(3|iii)|l3)\b'
+    - '\b(intern|interns|internship|co-?op|student|summer)\b'
+    - 'software (engineer|developer)|\bdeveloper\b|programmer|full ?stack|front ?end|back ?end|\bqa\b|quality assurance|test engineer|data scientist|data engineer|machine learning'
+    - '\bsales\b|account (executive|manager)|business development|recruiter|marketing'
+    - 'nurse|\brn\b|\blpn\b|physician|therapist|pharmac|surgical|sterile|patient|medical assistant|radiolog|sonograph|ultrasound|phlebotom|laborator|\blab\b|dental|veterinar|clinical|imaging tech'
+    - 'hvac|electrician|electrical (technician|engineer)|plumb|mechanic|automotive|diesel|welder|machinist|maintenance (technician|tech|worker)|facilities (technician|maintenance)|custodian|janitor|grounds'
+    - 'teacher|instructor|professor|faculty|tutor|paraprofessional|\bcoach\b'
+    - 'driver|warehouse|forklift|\bcook\b|cashier|barista|housekeep'
+    - 'attorney|paralegal|counsel|accountant|accounting|payroll|underwriter|\bloan\b|teller|claims'
+    - '(hardware|electrical|mechanical|civil|controls|structural|chemical) engineer|engineering technician|drafter|\bcad\b|survey'
+    - '\bepic\b|\behr\b|\bemr\b|cerner|meditech|revenue cycle|\bedi\b|billing|business analyst|business systems analyst|data analyst|reporting analyst'
+    - 'lineworker|lineman|line worker|substation|meter (technician|reader)|plant operator|system operator|water operator'
+    - 'security (officer|guard)|police|corrections|loss prevention'
+    - 'building (systems|automation|engineer)|\bfire\b|alarm|avionics|radar|weapons|aircraft|elevator|irrigation'
+  # "II" / "Level 2" / "Tier 2" titles are skipped except in these categories (you take Tier 2 only when it accepts 0 years).
+  level2: '\b(ii|level ?(2|ii)|tier ?(2|ii)|l2)\b|(technician|specialist|analyst|administrator|engineer|tech) 2\b'
+  level2_allowed_in: [helpdesk]
+
+# ---------------------------------------------------------------------------
+# Sources. For Workday, Greenhouse, Lever and SmartRecruiters just paste the
+# careers-site URL; the type is detected from it. Optional keys:
+#   area: cos          -> treat every job here as that area (skip location matching)
+#   search: [..]       -> Workday only: search terms (default: newest 200 jobs)
+#   type: page         -> any other board: scans the page for job titles
+sources:
+  # --- Federal (needs the free USAJOBS key; skipped until you add it) ---
+  - name: USAJOBS Colorado Springs
+    type: usajobs
+    area: cos
+    title_filter: false
+    params: {LocationName: "Colorado Springs, Colorado", Radius: 35}
+  - name: USAJOBS Buffalo
+    type: usajobs
+    area: buf
+    title_filter: false
+    params: {LocationName: "Buffalo, New York", Radius: 40}
+  - name: USAJOBS Fort Collins
+    type: usajobs
+    area: foco
+    title_filter: false
+    params: {LocationName: "Fort Collins, Colorado", Radius: 25}
+  - name: USAJOBS Helena
+    type: usajobs
+    area: hel
+    title_filter: false
+    params: {LocationName: "Helena, Montana", Radius: 25}
+  - name: USAJOBS San Antonio
+    type: usajobs
+    area: sa
+    title_filter: false
+    params: {LocationName: "San Antonio, Texas", Radius: 30}
+  - name: USAJOBS Remote
+    type: usajobs
+    area: remote
+    title_filter: false
+    params: {RemoteIndicator: "True"}
+
+  # --- Workday employers ---
+  - name: Academy District 20
+    url: https://wd5.myworkdaysite.com/recruiting/asd/ASD20
+    area: cos
+  - name: USAA
+    url: https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD
+    max_pages: 15
+  - name: Colorado State University
+    url: https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers
+  - name: M&T Bank (early career)
+    url: https://mtb.wd5.myworkdayjobs.com/Campus
+  - name: Motorola Solutions
+    url: https://motorolasolutions.wd5.myworkdayjobs.com/Careers
+    search: ["technician", "support", "network", "NOC", "SOC"]
+  - name: Proofpoint
+    url: https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers
+  - name: Zayo
+    url: https://zayo.wd1.myworkdayjobs.com/Zayo_Careers
+  - name: Intermountain Health
+    url: https://imh.wd108.myworkdayjobs.com/IntermountainCareers
+    search: ["IT", "technician", "network", "desktop", "service desk"]
+  - name: PwC
+    url: https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers
+    search: ["help desk", "data center", "technician", "infrastructure", "cyber associate"]
+  - name: CrowdStrike          # board address not yet confirmed; check health.json after the first run
+    url: https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers
+    search: ["analyst", "associate", "technician"]
+
+  # --- Greenhouse / SmartRecruiters ---
+  - name: Ent Credit Union
+    url: https://careers.smartrecruiters.com/EntCreditUnion1
+  - name: Habitat Health
+    url: https://job-boards.greenhouse.io/habitathealth
+  - name: Telnyx
+    url: https://job-boards.greenhouse.io/telnyx54
+  - name: Bluestaq             # board name not yet confirmed
+    url: https://job-boards.greenhouse.io/bluestaq
+
+  # --- Local public boards (page scan) ---
+  - name: City of Colorado Springs
+    type: page
+    url: https://www.governmentjobs.com/careers/home/index?agency=coloradosprings&sort=PostingDate&isDescendingSort=true
+    headers: {X-Requested-With: XMLHttpRequest}
+    link_pattern: '/jobs/\d+'
+    link_base: https://www.governmentjobs.com
+    board_url: https://www.governmentjobs.com/careers/coloradosprings
+    area: cos
+  - name: Colorado Springs Utilities
+    type: page
+    url: https://phh.tbe.taleo.net/phh01/ats/careers/v2/searchResults?org=CSU&cws=53
+    link_pattern: 'viewRequisition'
+    area: cos
+  - name: Falcon D49
+    type: page
+    url: https://www.applitrack.com/d49/onlineapp/default.aspx?all=1
+    area: cos
+  - name: Harrison D2
+    type: page
+    url: https://www.applitrack.com/hsd2/onlineapp/default.aspx?all=1
+    area: cos
+  - name: Fountain-Fort Carson D8
+    type: page
+    url: https://www.applitrack.com/ffc8/onlineapp/default.aspx?all=1
+    area: cos
+  - name: Cheyenne Mountain D12
+    type: page
+    url: https://www.applitrack.com/CMSD12/onlineapp/default.aspx?all=1
+    area: cos
+  - name: Lewis-Palmer D38
+    type: page
+    url: https://www.applitrack.com/lewispalmer/onlineapp/default.aspx?all=1
+    area: cos
+  - name: Manitou Springs D14
+    type: page
+    url: https://www.applitrack.com/ManitouSprings14/onlineapp/default.aspx?all=1
+    area: cos
+  - name: Pikes Peak BOCES
+    type: page
+    url: https://www.applitrack.com/ppboces/onlineapp/default.aspx?all=1
+    area: cos

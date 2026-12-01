@@ -1,0 +1,651 @@
+#!/usr/bin/env python3
+"""Job poller: watches employer job boards and USAJOBS for new entry-level IT
+postings in your areas and pushes each new match to your phone with ntfy.
+
+Runs on GitHub Actions (see .github/workflows/poll.yml). Everything it needs to
+know lives in config.yaml; state is kept in data/ and committed back each run.
+
+Usage:
+  python poller.py              # normal run (alerts + saves state)
+  python poller.py --dry-run    # print matches only; no alerts, nothing saved
+  python poller.py --only usaa  # run only sources whose name contains "usaa"
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import hashlib
+import json
+import os
+import re
+import sys
+import time
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urljoin, urlparse, urlunparse
+
+import requests
+import yaml
+
+ROOT = Path(__file__).resolve().parent
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 personal-job-poller/1.0"
+TIMEOUT = 25
+
+
+class SkipSource(Exception):
+    """Source deliberately skipped (e.g. missing API key)."""
+
+
+# ----------------------------------------------------------------- helpers
+def utcnow() -> dt.datetime:
+    return dt.datetime.now(dt.timezone.utc)
+
+
+def iso(d: dt.datetime) -> str:
+    return d.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def norm(s: str | None) -> str:
+    return " ".join((s or "").split())
+
+
+def sha(*parts: str) -> str:
+    return hashlib.sha1("|".join(parts).encode()).hexdigest()[:16]
+
+
+def load_json(path: Path, default):
+    try:
+        return json.loads(path.read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        return default
+
+
+def write_json(path: Path, obj) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(json.dumps(obj, indent=2, ensure_ascii=False) + "\n")
+    tmp.replace(path)
+
+
+def days_ago_from_label(label: str | None) -> int | None:
+    """Workday 'postedOn' labels: 'Posted Today', 'Posted Yesterday', 'Posted 3 Days Ago', 'Posted 30+ Days Ago'."""
+    if not label:
+        return None
+    s = label.lower()
+    if "today" in s:
+        return 0
+    if "yesterday" in s:
+        return 1
+    m = re.search(r"(\d+)\+?\s*day", s)
+    return int(m.group(1)) if m else None
+
+
+# ----------------------------------------------------------------- HTTP
+class Http:
+    """requests wrapper: retries, timeouts and a polite per-host delay."""
+
+    def __init__(self, delay: float = 1.0, session: requests.Session | None = None):
+        self.s = session or requests.Session()
+        self.s.headers.update({"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"})
+        self.delay = delay
+        self._last: dict[str, float] = {}
+
+    def _wait(self, url: str) -> None:
+        host = urlparse(url).netloc
+        gap = time.monotonic() - self._last.get(host, 0)
+        if gap < self.delay:
+            time.sleep(self.delay - gap)
+        self._last[host] = time.monotonic()
+
+    def request(self, method: str, url: str, **kw) -> requests.Response:
+        kw.setdefault("timeout", TIMEOUT)
+        last_err: Exception | None = None
+        for attempt in range(3):
+            self._wait(url)
+            try:
+                r = self.s.request(method, url, **kw)
+                if r.status_code in (429, 500, 502, 503, 504) and attempt < 2:
+                    time.sleep(3 * (attempt + 1))
+                    continue
+                r.raise_for_status()
+                return r
+            except requests.RequestException as e:
+                last_err = e
+                status = getattr(getattr(e, "response", None), "status_code", None)
+                if status and status < 500 and status != 429:
+                    break  # 4xx: retrying won't help
+                time.sleep(3 * (attempt + 1))
+        raise last_err  # type: ignore[misc]
+
+    def get(self, url, **kw):
+        return self.request("GET", url, **kw)
+
+    def post(self, url, **kw):
+        return self.request("POST", url, **kw)
+
+
+# ----------------------------------------------------------------- matching
+STATE_WORDS = {"co": "co|colorado", "ny": "ny|new york", "tx": "tx|texas", "mt": "mt|montana"}
+
+
+def _expand(pattern: str) -> str:
+    """'westminster@co' -> westminster near 'co'/'colorado' (either order)."""
+    if "@" not in pattern:
+        return pattern
+    city, st = pattern.rsplit("@", 1)
+    states = STATE_WORDS.get(st.strip().lower(), re.escape(st))
+    return rf"{city}.{{0,25}}\b({states})\b|\b({states})\b.{{0,25}}{city}"
+
+
+class Matcher:
+    def __init__(self, cfg: dict):
+        t = cfg["titles"]
+        self.categories = [
+            (name, [re.compile(p, re.I) for p in pats]) for name, pats in t["include"].items()
+        ]
+        self.exclude = [re.compile(p, re.I) for p in t.get("exclude", [])]
+        self.level2 = re.compile(t.get("level2", r"$^"), re.I)
+        self.level2_ok = set(t.get("level2_allowed_in", ["helpdesk"]))
+        self.areas = []
+        for code, a in cfg["areas"].items():
+            self.areas.append((code, [re.compile(_expand(p), re.I) for p in a["match"]]))
+        self.area_cfg = cfg["areas"]
+        self.include_denver = cfg.get("settings", {}).get("include_denver", True)
+
+    @staticmethod
+    def _clean_title(title: str) -> str:
+        t = norm(title).lower()
+        # "Technician I/II", "Analyst I or II", "I-II" -> treat as level I
+        t = re.sub(r"\bi\s*(/|-|or)\s*ii\b", "i", t)
+        return t
+
+    def category(self, title: str) -> str | None:
+        t = self._clean_title(title)
+        if any(p.search(t) for p in self.exclude):
+            return None
+        for name, pats in self.categories:
+            if any(p.search(t) for p in pats):
+                if self.level2.search(t) and name not in self.level2_ok:
+                    return None
+                return name
+        return None
+
+    def area(self, location: str, remote: bool = False) -> str | None:
+        loc = norm(re.sub(r"[_:|/\\]+", " ", location or "")).lower()
+        for code, pats in self.areas:
+            if code == "remote" and remote:
+                return "remote"
+            if any(p.search(loc) for p in pats):
+                if code == "den" and not self.include_denver:
+                    return None
+                return code
+        return None
+
+
+# ----------------------------------------------------------------- source types
+def detect_type(src: dict) -> str:
+    if src.get("type"):
+        return src["type"]
+    host = urlparse(src.get("url", "")).netloc.lower()
+    if "myworkdayjobs.com" in host or "myworkdaysite.com" in host:
+        return "workday"
+    if "greenhouse.io" in host:
+        return "greenhouse"
+    if "lever.co" in host:
+        return "lever"
+    if "smartrecruiters.com" in host:
+        return "smartrecruiters"
+    return "page"
+
+
+def _path_parts(url: str) -> list[str]:
+    parts = [p for p in urlparse(url).path.split("/") if p]
+    return [p for p in parts if not re.fullmatch(r"[a-z]{2}-[A-Z]{2}", p)]  # drop locale like en-US
+
+
+def workday_endpoints(url: str) -> tuple[str, str]:
+    """Return (api_base, public_base) for a Workday career-site URL."""
+    u = urlparse(url)
+    host = u.netloc
+    parts = _path_parts(url)
+    if "myworkdaysite.com" in host:
+        i = parts.index("recruiting")
+        tenant, site = parts[i + 1], parts[i + 2]
+        public = f"https://{host}/recruiting/{tenant}/{site}"
+    else:
+        tenant, site = host.split(".")[0], parts[0]
+        public = f"https://{host}/{site}"
+    return f"https://{host}/wday/cxs/{tenant}/{site}", public
+
+
+def fetch_workday(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]:
+    api, public = workday_endpoints(src["url"])
+    searches = src.get("search") or [""]
+    max_pages = int(src.get("max_pages", 10 if searches == [""] else 3))
+    seen, out = set(), []
+    for term in searches:
+        total = None
+        for page in range(max_pages):
+            body = {"appliedFacets": {}, "limit": 20, "offset": page * 20, "searchText": term}
+            data = http.post(f"{api}/jobs", json=body, headers={"Accept": "application/json"}).json()
+            if total is None:
+                total = data.get("total") or 0
+            posts = data.get("jobPostings") or []
+            if not posts:
+                break
+            for p in posts:
+                path = p.get("externalPath") or ""
+                if not path or path in seen:
+                    continue
+                seen.add(path)
+                title = p.get("title") or ""
+                location = p.get("locationsText") or ""
+                remote = "remote" in (p.get("remoteType") or "").lower()
+                # Multi-location jobs only say "3 Locations": look up the detail, but only for title matches.
+                if re.fullmatch(r"\d+\s+locations?", location.strip(), re.I) and matcher.category(title):
+                    try:
+                        info = http.get(f"{api}{path}", headers={"Accept": "application/json"}).json().get("jobPostingInfo", {})
+                        locs = [info.get("location") or ""] + list(info.get("additionalLocations") or [])
+                        location = "; ".join(x for x in locs if x) or location
+                        remote = remote or "remote" in (info.get("remoteType") or "").lower()
+                    except Exception:
+                        pass
+                ago = days_ago_from_label(p.get("postedOn"))
+                req = re.search(r"_([A-Za-z0-9-]+)$", path)
+                out.append({
+                    "uid": f"wd:{api.split('/cxs/')[1]}:{req.group(1) if req else path}",
+                    "title": title,
+                    "location": location,
+                    "remote": remote,
+                    "url": public + path,
+                    "posted_days_ago": ago,
+                    "posted_label": p.get("postedOn") or "",
+                })
+            if (page + 1) * 20 >= total:
+                break
+            if all((days_ago_from_label(p.get("postedOn")) or 0) >= 30 for p in posts):
+                break  # rest of the list is older than 30 days
+    return out
+
+
+def fetch_greenhouse(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]:
+    token = _path_parts(src["url"])[0]
+    data = http.get(f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs").json()
+    out = []
+    for j in data.get("jobs", []):
+        posted = (j.get("first_published") or "")[:10] or None
+        out.append({
+            "uid": f"gh:{token}:{j['id']}",
+            "title": j.get("title", ""),
+            "location": (j.get("location") or {}).get("name", ""),
+            "remote": False,
+            "url": j.get("absolute_url", ""),
+            "posted": posted,
+            "posted_label": f"Posted {posted}" if posted else "",
+        })
+    return out
+
+
+def fetch_lever(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]:
+    company = _path_parts(src["url"])[0]
+    data = http.get(f"https://api.lever.co/v0/postings/{company}", params={"mode": "json"}).json()
+    out = []
+    for j in data:
+        cats = j.get("categories") or {}
+        created = j.get("createdAt")
+        posted = dt.datetime.fromtimestamp(created / 1000, dt.timezone.utc).strftime("%Y-%m-%d") if created else None
+        locs = [cats.get("location") or ""] + list(cats.get("allLocations") or [])
+        out.append({
+            "uid": f"lv:{company}:{j['id']}",
+            "title": j.get("text", ""),
+            "location": "; ".join(dict.fromkeys(x for x in locs if x)),
+            "remote": (j.get("workplaceType") or "").lower() == "remote",
+            "url": j.get("hostedUrl", ""),
+            "posted": posted,
+            "posted_label": f"Posted {posted}" if posted else "",
+        })
+    return out
+
+
+def fetch_smartrecruiters(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]:
+    company = _path_parts(src["url"])[0]
+    out, offset = [], 0
+    for _ in range(int(src.get("max_pages", 5))):
+        data = http.get(
+            f"https://api.smartrecruiters.com/v1/companies/{company}/postings",
+            params={"limit": 100, "offset": offset},
+        ).json()
+        for j in data.get("content", []):
+            loc = j.get("location") or {}
+            place = loc.get("fullLocation") or ", ".join(x for x in (loc.get("city"), loc.get("region")) if x)
+            posted = (j.get("releasedDate") or "")[:10] or None
+            out.append({
+                "uid": f"sr:{company}:{j['id']}",
+                "title": j.get("name", ""),
+                "location": place,
+                "remote": bool(loc.get("remote")),
+                "url": f"https://jobs.smartrecruiters.com/{company}/{j['id']}",
+                "posted": posted,
+                "posted_label": f"Posted {posted}" if posted else "",
+            })
+        offset += 100
+        if offset >= (data.get("totalFound") or 0):
+            break
+    return out
+
+
+def fetch_usajobs(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]:
+    key, email = os.environ.get("USAJOBS_API_KEY"), os.environ.get("USAJOBS_EMAIL")
+    if not key or not email:
+        raise SkipSource("no USAJOBS_API_KEY / USAJOBS_EMAIL secret yet")
+    settings = cfg.get("settings", {})
+    params = {**settings.get("usajobs_defaults", {}), **(src.get("params") or {})}
+    headers = {"Host": "data.usajobs.gov", "User-Agent": email, "Authorization-Key": key}
+    data = http.get("https://data.usajobs.gov/api/search", params=params, headers=headers).json()
+    max_grade = int(settings.get("usajobs_max_low_grade", 7))
+    out = []
+    for item in (data.get("SearchResult") or {}).get("SearchResultItems", []):
+        d = item.get("MatchedObjectDescriptor") or {}
+        details = ((d.get("UserArea") or {}).get("Details") or {})
+        plan = ((d.get("JobGrade") or [{}])[0] or {}).get("Code", "")
+        low, high = details.get("LowGrade") or "", details.get("HighGrade") or ""
+        if plan in ("GS", "GG", "GL") and low.isdigit() and int(low) > max_grade:
+            continue  # GS-9 and up need specialized experience
+        grade = f"{plan}-{int(low)}" + (f"/{int(high)}" if high.isdigit() and high != low else "") if low.isdigit() else plan
+        posted = (d.get("PublicationStartDate") or "")[:10] or None
+        closes = (d.get("ApplicationCloseDate") or "")[:10]
+        out.append({
+            "uid": f"usajobs:{item.get('MatchedObjectId') or d.get('PositionID')}",
+            "title": d.get("PositionTitle", ""),
+            "employer": d.get("OrganizationName") or d.get("DepartmentName") or "Federal",
+            "location": d.get("PositionLocationDisplay", ""),
+            "remote": False,
+            "url": d.get("PositionURI", ""),
+            "posted": posted,
+            "posted_label": f"Opened {posted}" + (f", closes {closes}" if closes else ""),
+            "extra": f"{grade}" + (f" · {', '.join(details.get('HiringPath') or [])}" if details.get("HiringPath") else ""),
+        })
+    return out
+
+
+class _PageScan(HTMLParser):
+    INLINE = {"a", "b", "strong", "em", "i", "u", "font", "small", "abbr"}
+    SKIP = {"script", "style", "noscript", "svg", "head"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.links: list[tuple[str, str]] = []
+        self.texts: list[str] = []
+        self._a: list | None = None
+        self._buf: list[str] = []
+        self._skip = 0
+
+    def _flush(self):
+        t = norm(" ".join(self._buf))
+        if t:
+            self.texts.append(t)
+        self._buf = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.SKIP:
+            self._skip += 1
+        if tag == "a":
+            self._a = [dict(attrs).get("href") or "", []]
+        if tag not in self.INLINE:
+            self._flush()
+
+    def handle_endtag(self, tag):
+        if tag in self.SKIP and self._skip:
+            self._skip -= 1
+        if tag == "a" and self._a is not None:
+            text = norm(" ".join(self._a[1]))
+            if text:
+                self.links.append((self._a[0], text))
+            self._a = None
+        if tag not in self.INLINE:
+            self._flush()
+
+    def handle_data(self, data):
+        if self._skip:
+            return
+        if self._a is not None:
+            self._a[1].append(data)
+        self._buf.append(data)
+
+
+def fetch_page(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]:
+    """Generic board page: job titles that are links (or plain text lines) matching your title rules."""
+    r = http.get(src["url"], headers=src.get("headers") or {})
+    scan = _PageScan()
+    scan.feed(r.text)
+    scan.close()
+    base = src.get("link_base") or src["url"]
+    board = src.get("board_url") or src["url"]
+    pat = re.compile(src["link_pattern"], re.I) if src.get("link_pattern") else None
+    out, seen_titles = [], set()
+    for href, text in scan.links:
+        if not (4 <= len(text) <= 140):
+            continue
+        if pat and not pat.search(href):
+            continue
+        if not matcher.category(text):
+            continue
+        real_link = href and not href.lower().startswith(("javascript:", "mailto:", "#"))
+        absu = urljoin(base, href) if real_link else board
+        clean = urlunparse(urlparse(absu)._replace(fragment=""))
+        seen_titles.add(text.lower())
+        out.append({"uid": f"pg:{sha(clean, text)}", "title": text, "location": "", "remote": False,
+                    "url": clean, "posted_label": ""})
+    if not pat and src.get("text_lines", True):
+        for text in scan.texts:
+            if not (4 <= len(text) <= 120) or text.lower() in seen_titles:
+                continue
+            if not matcher.category(text):
+                continue
+            seen_titles.add(text.lower())
+            out.append({"uid": f"pg:{sha(src['name'], text.lower())}", "title": text, "location": "",
+                        "remote": False, "url": board, "posted_label": ""})
+    return out
+
+
+FETCHERS = {
+    "workday": fetch_workday,
+    "greenhouse": fetch_greenhouse,
+    "lever": fetch_lever,
+    "smartrecruiters": fetch_smartrecruiters,
+    "usajobs": fetch_usajobs,
+    "page": fetch_page,
+}
+
+
+# ----------------------------------------------------------------- alerts
+class Notifier:
+    def __init__(self, topic: str | None, server: str = "https://ntfy.sh", dry_run: bool = False):
+        self.topic, self.server, self.dry_run = topic, server.rstrip("/"), dry_run
+        self.sent: list[dict] = []
+
+    def send(self, title: str, message: str, url: str | None = None, priority: int = 3, tags=None) -> None:
+        payload = {"topic": self.topic, "title": title[:200], "message": message[:3500],
+                   "priority": priority, "tags": tags or []}
+        if url:
+            payload["click"] = url
+            payload["actions"] = [{"action": "view", "label": "Open posting", "url": url}]
+        self.sent.append(payload)
+        if self.dry_run or not self.topic:
+            print(f"  [alert{' (not sent)' if not self.topic else ''}] {title} | {message.splitlines()[0] if message else ''}")
+            return
+        try:
+            requests.post(self.server, json=payload, timeout=15).raise_for_status()
+        except requests.RequestException as e:
+            print(f"  ntfy error: {e}", file=sys.stderr)
+
+
+# ----------------------------------------------------------------- run
+def job_age_days(job: dict, today: dt.date) -> int | None:
+    if job.get("posted_days_ago") is not None:
+        return job["posted_days_ago"]
+    if job.get("posted"):
+        try:
+            return (today - dt.date.fromisoformat(job["posted"])).days
+        except ValueError:
+            return None
+    return None
+
+
+def run(cfg: dict, data_dir: Path, http: Http, notifier: Notifier, only: str | None = None,
+        dry_run: bool = False, now: dt.datetime | None = None) -> dict:
+    now = now or utcnow()
+    today = now.date()
+    settings = cfg.get("settings", {})
+    matcher = Matcher(cfg)
+    area_order = list(cfg["areas"].keys())
+    cat_labels = cfg["titles"].get("labels", {})
+
+    state = load_json(data_dir / "seen.json", {"jobs": {}, "sources": {}, "started": False})
+    state.setdefault("jobs", {})
+    state.setdefault("sources", {})
+    latest = {j["uid"]: j for j in load_json(data_dir / "latest.json", {"jobs": []}).get("jobs", [])}
+
+    alerts: list[dict] = []
+    health: list[dict] = []
+    for src in cfg["sources"]:
+        name = src["name"]
+        if only and only.lower() not in name.lower():
+            continue
+        stype = detect_type(src)
+        sst = state["sources"].setdefault(name, {"initialized": False, "fails": 0})
+        h = {"name": name, "type": stype, "ok": False, "fetched": 0, "matched": 0, "new": 0, "error": ""}
+        print(f"- {name} ({stype})")
+        try:
+            jobs = FETCHERS[stype](http, src, matcher, cfg)
+        except SkipSource as e:
+            h["error"] = f"skipped: {e}"
+            print(f"  skipped: {e}")
+            health.append(h)
+            continue
+        except Exception as e:  # keep going; report in health.json
+            sst["fails"] = sst.get("fails", 0) + 1
+            h["error"] = f"{type(e).__name__}: {str(e)[:200]}"
+            h["consecutive_failures"] = sst["fails"]
+            print(f"  ERROR {h['error']}")
+            if sst["fails"] == 3:
+                notifier.send(f"Job poller: {name} is failing", f"3 runs in a row. {h['error']}", priority=2, tags=["warning"])
+            health.append(h)
+            continue
+
+        h["ok"], h["fetched"] = True, len(jobs)
+        baseline = not sst.get("initialized")
+        for job in jobs:
+            title = norm(job.get("title"))
+            cat = matcher.category(title)
+            if not cat and src.get("title_filter", True) is False:
+                cat = src.get("default_category", "itanalyst")
+            if not cat:
+                continue
+            area = src.get("area") or matcher.area(job.get("location", ""), job.get("remote", False))
+            if not area:
+                continue
+            h["matched"] += 1
+            uid = job["uid"]
+            is_new = uid not in state["jobs"]
+            if is_new:
+                state["jobs"][uid] = today.isoformat()
+            entry = latest.get(uid) or {
+                "uid": uid,
+                "first_seen": iso(now),
+                "baseline": baseline,
+            }
+            entry.update({
+                "source": name,
+                "employer": job.get("employer") or src.get("employer") or name,
+                "title": title,
+                "category": cat,
+                "category_label": cat_labels.get(cat, cat),
+                "area": area,
+                "area_label": cfg["areas"][area]["label"],
+                "location": job.get("location") or src.get("location_label") or cfg["areas"][area]["label"],
+                "url": job.get("url") or src.get("url"),
+                "posted": job.get("posted") or (
+                    (today - dt.timedelta(days=job["posted_days_ago"])).isoformat()
+                    if job.get("posted_days_ago") is not None else None),
+                "posted_label": job.get("posted_label", ""),
+                "extra": job.get("extra", ""),
+                "last_seen": iso(now),
+            })
+            latest[uid] = entry
+            if is_new and not baseline:
+                age = job_age_days(job, today)
+                if age is None or age <= int(settings.get("alert_max_age_days", 3)):
+                    h["new"] += 1
+                    alerts.append(entry)
+        sst.update({"initialized": True, "fails": 0, "last_ok": iso(now)})
+        print(f"  {h['fetched']} jobs, {h['matched']} match, {h['new']} new" + (" (baseline, no alerts)" if baseline else ""))
+        health.append(h)
+
+    # ---- alerts, best area first, newest first
+    def rank(e):
+        return (area_order.index(e["area"]), -(dt.date.fromisoformat(e["posted"]).toordinal() if e.get("posted") else today.toordinal()))
+
+    alerts.sort(key=rank)
+    cap = int(settings.get("max_alerts_per_run", 8))
+    for e in alerts[:cap]:
+        a = cfg["areas"][e["area"]]
+        lines = [f"{e['employer']} · {e['location']}", " · ".join(x for x in (e["category_label"], e["posted_label"], e.get("extra")) if x)]
+        if a.get("note"):
+            lines.append(a["note"])
+        notifier.send(f"{a.get('emoji', '')} {e['title']}".strip(), "\n".join(lines), e["url"], int(a.get("priority", 3)), ["briefcase"])
+    if len(alerts) > cap:
+        rest = alerts[cap:]
+        repo = os.environ.get("GITHUB_REPOSITORY")
+        link = f"https://github.com/{repo}/blob/main/data/latest.json" if repo else None
+        notifier.send(f"+{len(rest)} more new matches",
+                      "\n".join(f"• {e['title']} – {e['employer']} ({e['area_label']})" for e in rest[:15]),
+                      link, 3, ["briefcase"])
+
+    ok = sum(1 for h in health if h["ok"])
+    if not state.get("started") and not only:
+        notifier.send("Job poller is live",
+                      f"Watching {len(health)} sources ({ok} working). Saved {len(latest)} current matches as a baseline; "
+                      "you'll get an alert for each new posting from now on.", priority=3, tags=["white_check_mark"])
+        state["started"] = True
+
+    # ---- prune + save
+    keep_days = int(settings.get("latest_days", 14))
+    cutoff = iso(now - dt.timedelta(days=keep_days))
+    latest_jobs = [e for e in latest.values() if e.get("last_seen", "") >= cutoff or e.get("first_seen", "") >= cutoff]
+    latest_jobs.sort(key=lambda e: e.get("first_seen", ""), reverse=True)
+    latest_jobs.sort(key=lambda e: (area_order.index(e["area"]) if e.get("area") in area_order else 99))
+    old = (today - dt.timedelta(days=int(settings.get("forget_after_days", 365)))).isoformat()
+    state["jobs"] = {k: v for k, v in state["jobs"].items() if v >= old}
+
+    result = {"alerts": alerts, "health": health, "latest": latest_jobs}
+    if dry_run:
+        return result
+    write_json(data_dir / "seen.json", state)
+    write_json(data_dir / "latest.json", {
+        "generated_at": iso(now),
+        "note": "New entry-level IT matches from the last %d days. 'baseline' = already open when the poller "
+                "started watching that source. 'last_seen' = last run the posting was still listed." % keep_days,
+        "jobs": latest_jobs,
+    })
+    write_json(data_dir / "health.json", {"generated_at": iso(now), "sources": health})
+    return result
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--dry-run", action="store_true", help="print matches; send nothing, save nothing")
+    ap.add_argument("--only", help="run only sources whose name contains this text")
+    ap.add_argument("--config", default=str(ROOT / "config.yaml"))
+    args = ap.parse_args(argv)
+    cfg = yaml.safe_load(Path(args.config).read_text())
+    notifier = Notifier(os.environ.get("NTFY_TOPIC"), os.environ.get("NTFY_SERVER", "https://ntfy.sh"), args.dry_run)
+    res = run(cfg, ROOT / "data", Http(), notifier, only=args.only, dry_run=args.dry_run)
+    bad = [h["name"] for h in res["health"] if not h["ok"] and not h["error"].startswith("skipped")]
+    print(f"\nDone: {len(res['alerts'])} new alerts; {len(res['latest'])} matches in latest.json; "
+          f"{len(bad)} source(s) failing{': ' + ', '.join(bad) if bad else ''}.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

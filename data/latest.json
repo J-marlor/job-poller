@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:37:02Z",
+  "generated_at": "2026-12-01T05:39:01Z",
   "note": "New entry-level IT matches from the last 14 days. 'baseline' = already open when the poller started watching that source. 'last_seen' = last run the posting was still listed.",
   "jobs": [
     {
@@ -18,25 +18,7 @@
       "posted": "2026-10-30",
       "posted_label": "Posted 2026-10-30",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
-    },
-    {
-      "uid": "wd:mtb/Campus:R92260",
-      "first_seen": "2026-12-01T05:28:48Z",
-      "baseline": true,
-      "source": "M&T Bank (early career)",
-      "employer": "M&T Bank (early career)",
-      "title": "2027 Management Development Program - Consumer Credit Risk Management (Buffalo, NY)",
-      "category": "iamgrc",
-      "category_label": "Access / GRC",
-      "area": "buf",
-      "area_label": "Buffalo",
-      "location": "Buffalo, NY",
-      "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Management-Development-Program---Consumer-Credit-Risk-Management--Buffalo--NY-_R92260",
-      "posted": "2026-11-24",
-      "posted_label": "Posted 7 Days Ago",
-      "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:mtb/Campus:R91935",
@@ -54,7 +36,7 @@
       "posted": "2026-11-18",
       "posted_label": "Posted 13 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:mtb/Campus:R91938",
@@ -72,7 +54,7 @@
       "posted": "2026-11-18",
       "posted_label": "Posted 13 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:mtb/Campus:R92087",
@@ -90,7 +72,7 @@
       "posted": "2026-11-18",
       "posted_label": "Posted 13 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:mtb/Campus:R91554",
@@ -108,7 +90,7 @@
       "posted": "2026-11-13",
       "posted_label": "Posted 18 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:mtb/Campus:R91480",
@@ -126,7 +108,7 @@
       "posted": "2026-11-13",
       "posted_label": "Posted 18 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:mtb/Campus:R91500",
@@ -144,7 +126,7 @@
       "posted": "2026-11-10",
       "posted_label": "Posted 21 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:mtb/Campus:R91770",
@@ -162,7 +144,7 @@
       "posted": "2026-11-05",
       "posted_label": "Posted 26 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:mtb/Campus:R91745",
@@ -180,7 +162,7 @@
       "posted": "2026-11-05",
       "posted_label": "Posted 26 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:mtb/Campus:R91458",
@@ -198,7 +180,7 @@
       "posted": "2026-11-05",
       "posted_label": "Posted 26 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:mtb/Campus:R91594",
@@ -216,7 +198,7 @@
       "posted": "2026-11-05",
       "posted_label": "Posted 26 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:mtb/Campus:R91350",
@@ -234,7 +216,7 @@
       "posted": "2026-11-01",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:pwc/US_Experienced_Careers:774432WD",
@@ -252,7 +234,7 @@
       "posted": "2026-11-17",
       "posted_label": "Posted 14 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:pwc/US_Experienced_Careers:773194WD",
@@ -270,7 +252,7 @@
       "posted": "2026-11-11",
       "posted_label": "Posted 20 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:csusystem/fortcollins_careers:R2026107779",
@@ -288,7 +270,7 @@
       "posted": "2026-11-04",
       "posted_label": "Posted 27 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R69854",
@@ -306,97 +288,7 @@
       "posted": "2026-11-19",
       "posted_label": "Posted 12 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
-    },
-    {
-      "uid": "wd:motorolasolutions/Careers:R65932",
-      "first_seen": "2026-12-01T05:28:48Z",
-      "baseline": true,
-      "source": "Motorola Solutions",
-      "employer": "Motorola Solutions",
-      "title": "Customer Support Technician I",
-      "category": "helpdesk",
-      "category_label": "Help desk / IT support",
-      "area": "remote",
-      "area_label": "Remote",
-      "location": "Utah Remote Work, More...",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Customer-Support-Technician-I_R65932",
-      "posted": "2026-11-01",
-      "posted_label": "Posted 30+ Days Ago",
-      "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
-    },
-    {
-      "uid": "wd:motorolasolutions/Careers:R69179",
-      "first_seen": "2026-12-01T05:28:48Z",
-      "baseline": true,
-      "source": "Motorola Solutions",
-      "employer": "Motorola Solutions",
-      "title": "Dedicated Field Service Technician",
-      "category": "field",
-      "category_label": "Field tech",
-      "area": "remote",
-      "area_label": "Remote",
-      "location": "Minnesota Remote Work",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Minnesota-Remote-Work/Dedicated-Field-Service-Technician_R69179",
-      "posted": "2026-11-01",
-      "posted_label": "Posted 30+ Days Ago",
-      "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
-    },
-    {
-      "uid": "wd:motorolasolutions/Careers:R64119",
-      "first_seen": "2026-12-01T05:28:48Z",
-      "baseline": true,
-      "source": "Motorola Solutions",
-      "employer": "Motorola Solutions",
-      "title": "Field Service Technician - Midwest Region",
-      "category": "field",
-      "category_label": "Field tech",
-      "area": "remote",
-      "area_label": "Remote",
-      "location": "Minnesota Remote Work, More...",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Minnesota-Remote-Work/Field-Service-Technician---Midwest-Region_R64119",
-      "posted": "2026-11-01",
-      "posted_label": "Posted 30+ Days Ago",
-      "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
-    },
-    {
-      "uid": "wd:motorolasolutions/Careers:R68213-1",
-      "first_seen": "2026-12-01T05:28:48Z",
-      "baseline": true,
-      "source": "Motorola Solutions",
-      "employer": "Motorola Solutions",
-      "title": "Field Service Technician - Northeast Arkansas",
-      "category": "field",
-      "category_label": "Field tech",
-      "area": "remote",
-      "area_label": "Remote",
-      "location": "Arkansas Remote Work",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Arkansas-Remote-Work/Field-Service-Technician---Northeast-Arkansas_R68213-1",
-      "posted": "2026-11-01",
-      "posted_label": "Posted 30+ Days Ago",
-      "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
-    },
-    {
-      "uid": "wd:motorolasolutions/Careers:R68234",
-      "first_seen": "2026-12-01T05:28:48Z",
-      "baseline": true,
-      "source": "Motorola Solutions",
-      "employer": "Motorola Solutions",
-      "title": "Field Service Technician - Navy ELMR Patching",
-      "category": "field",
-      "category_label": "Field tech",
-      "area": "remote",
-      "area_label": "Remote",
-      "location": "Virginia Remote Work, More...",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Virginia-Remote-Work/Field-Service-Technician---Navy-ELMR-Patching_R68234",
-      "posted": "2026-11-01",
-      "posted_label": "Posted 30+ Days Ago",
-      "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R63977",
@@ -414,97 +306,7 @@
       "posted": "2026-11-20",
       "posted_label": "Posted 11 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
-    },
-    {
-      "uid": "wd:motorolasolutions/Careers:R66541",
-      "first_seen": "2026-12-01T05:28:48Z",
-      "baseline": true,
-      "source": "Motorola Solutions",
-      "employer": "Motorola Solutions",
-      "title": "Field Engineer - Arkansas",
-      "category": "field",
-      "category_label": "Field tech",
-      "area": "remote",
-      "area_label": "Remote",
-      "location": "Arkansas Remote Work, More...",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Arkansas-Remote-Work/Field-Engineer---Arkansas_R66541",
-      "posted": "2026-11-01",
-      "posted_label": "Posted 30+ Days Ago",
-      "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
-    },
-    {
-      "uid": "wd:motorolasolutions/Careers:R68209",
-      "first_seen": "2026-12-01T05:28:48Z",
-      "baseline": true,
-      "source": "Motorola Solutions",
-      "employer": "Motorola Solutions",
-      "title": "Field Engineer - US Remote",
-      "category": "field",
-      "category_label": "Field tech",
-      "area": "remote",
-      "area_label": "Remote",
-      "location": "Arizona Remote Work, More...",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Arizona-Remote-Work/Field-Engineer---US-Remote_R68209",
-      "posted": "2026-11-01",
-      "posted_label": "Posted 30+ Days Ago",
-      "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
-    },
-    {
-      "uid": "wd:motorolasolutions/Careers:R67919-1",
-      "first_seen": "2026-12-01T05:28:48Z",
-      "baseline": true,
-      "source": "Motorola Solutions",
-      "employer": "Motorola Solutions",
-      "title": "Field Engineer - Emergency Call Handling - US Remote with Travel",
-      "category": "field",
-      "category_label": "Field tech",
-      "area": "remote",
-      "area_label": "Remote",
-      "location": "Florida Remote Work, More...",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Florida-Remote-Work/Field-Engineer---Emergency-Call-Handling---US-Remote-with-Travel_R67919-1",
-      "posted": "2026-11-01",
-      "posted_label": "Posted 30+ Days Ago",
-      "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
-    },
-    {
-      "uid": "wd:motorolasolutions/Careers:R68023",
-      "first_seen": "2026-12-01T05:28:48Z",
-      "baseline": true,
-      "source": "Motorola Solutions",
-      "employer": "Motorola Solutions",
-      "title": "Field Engineering ECH- Fed",
-      "category": "field",
-      "category_label": "Field tech",
-      "area": "remote",
-      "area_label": "Remote",
-      "location": "Illinois Remote Work, More...",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Illinois-Remote-Work/Field-Engineering-ECH--Fed_R68023",
-      "posted": "2026-11-01",
-      "posted_label": "Posted 30+ Days Ago",
-      "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
-    },
-    {
-      "uid": "wd:motorolasolutions/Careers:R69573",
-      "first_seen": "2026-12-01T05:28:48Z",
-      "baseline": true,
-      "source": "Motorola Solutions",
-      "employer": "Motorola Solutions",
-      "title": "Field Engineer",
-      "category": "field",
-      "category_label": "Field tech",
-      "area": "remote",
-      "area_label": "Remote",
-      "location": "Illinois Remote Work, More...",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Illinois-Remote-Work/Field-Engineer_R69573",
-      "posted": "2026-11-01",
-      "posted_label": "Posted 30+ Days Ago",
-      "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R70233",
@@ -522,43 +324,7 @@
       "posted": "2026-11-01",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
-    },
-    {
-      "uid": "wd:motorolasolutions/Careers:R70352",
-      "first_seen": "2026-12-01T05:28:48Z",
-      "baseline": true,
-      "source": "Motorola Solutions",
-      "employer": "Motorola Solutions",
-      "title": "Technical Support Elite Specialist",
-      "category": "helpdesk",
-      "category_label": "Help desk / IT support",
-      "area": "remote",
-      "area_label": "Remote",
-      "location": "British Columbia Remote Work, More...",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/British-Columbia-Remote-Work/Technical-Support-Elite-Specialist_R70352",
-      "posted": "2026-11-18",
-      "posted_label": "Posted 13 Days Ago",
-      "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
-    },
-    {
-      "uid": "wd:motorolasolutions/Careers:R69802",
-      "first_seen": "2026-12-01T05:28:48Z",
-      "baseline": true,
-      "source": "Motorola Solutions",
-      "employer": "Motorola Solutions",
-      "title": "Onsite WAVE Network Engineer - Washington, D.C.",
-      "category": "network",
-      "category_label": "Network",
-      "area": "remote",
-      "area_label": "Remote",
-      "location": "Washington DC Remote Work, More...",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Washington-DC-Remote-Work/Onsite-WAVE-Network-Engineer---Washington--DC_R69802",
-      "posted": "2026-11-01",
-      "posted_label": "Posted 30+ Days Ago",
-      "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R70315",
@@ -576,25 +342,7 @@
       "posted": "2026-12-01",
       "posted_label": "Posted Today",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
-    },
-    {
-      "uid": "wd:zayo/Zayo_Careers:R0017425",
-      "first_seen": "2026-12-01T05:28:48Z",
-      "baseline": true,
-      "source": "Zayo",
-      "employer": "Zayo",
-      "title": "Field Engineer Specialist",
-      "category": "field",
-      "category_label": "Field tech",
-      "area": "remote",
-      "area_label": "Remote",
-      "location": "Remote - KY",
-      "url": "https://zayo.wd1.myworkdayjobs.com/Zayo_Careers/job/Remote---KY/Field-Engineer-Specialist_R0017425",
-      "posted": "2026-11-24",
-      "posted_label": "Posted 7 Days Ago",
-      "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:crowdstrike/crowdstrikecareers:R29936",
@@ -612,7 +360,7 @@
       "posted": "2026-12-01",
       "posted_label": "Posted Today",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:crowdstrike/crowdstrikecareers:R30535",
@@ -630,43 +378,7 @@
       "posted": "2026-12-01",
       "posted_label": "Posted Today",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
-    },
-    {
-      "uid": "wd:crowdstrike/crowdstrikecareers:R29756",
-      "first_seen": "2026-12-01T05:28:48Z",
-      "baseline": true,
-      "source": "CrowdStrike",
-      "employer": "CrowdStrike",
-      "title": "Technical Support Engineer - Windows OS (Remote, GBR)",
-      "category": "helpdesk",
-      "category_label": "Help desk / IT support",
-      "area": "remote",
-      "area_label": "Remote",
-      "location": "United Kingdom - Remote",
-      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/United-Kingdom---Remote/Technical-Support-Engineer---Cloud--Remote--GBR-_R29756",
-      "posted": "2026-11-26",
-      "posted_label": "Posted 5 Days Ago",
-      "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
-    },
-    {
-      "uid": "wd:crowdstrike/crowdstrikecareers:R30968",
-      "first_seen": "2026-12-01T05:28:48Z",
-      "baseline": true,
-      "source": "CrowdStrike",
-      "employer": "CrowdStrike",
-      "title": "IT Systems Administrator (Ryadh, SAU)",
-      "category": "sysadmin",
-      "category_label": "Sysadmin",
-      "area": "remote",
-      "area_label": "Remote",
-      "location": "Saudi Arabia - Remote",
-      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Saudi-Arabia---Remote/IT-Systems-Administrator--Remote--SAU-_R30968",
-      "posted": "2026-12-01",
-      "posted_label": "Posted Today",
-      "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "gh:habitathealth:5463681008",
@@ -684,7 +396,7 @@
       "posted": "2026-10-26",
       "posted_label": "Posted 2026-10-26",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R69667-1",
@@ -702,25 +414,7 @@
       "posted": "2026-11-13",
       "posted_label": "Posted 18 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-01T05:37:02Z"
-    },
-    {
-      "uid": "wd:motorolasolutions/Careers:R67761",
-      "first_seen": "2026-12-01T05:28:48Z",
-      "baseline": true,
-      "source": "Motorola Solutions",
-      "employer": "Motorola Solutions",
-      "title": "Ecosystem Support Specialist (Hybrid)",
-      "category": "sysadmin",
-      "category_label": "Sysadmin",
-      "area": "den",
-      "area_label": "Denver metro",
-      "location": "Westminster, CO, More...",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Westminster-CO/Ecosystem-Support-Specialist--Hybrid-_R67761",
-      "posted": "2026-11-01",
-      "posted_label": "Posted 30+ Days Ago",
-      "extra": "",
-      "last_seen": "2026-12-01T05:28:48Z"
+      "last_seen": "2026-12-01T05:39:01Z"
     }
   ]
 }

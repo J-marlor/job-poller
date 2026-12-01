@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-01T05:34:45Z",
+  "generated_at": "2026-12-01T05:35:58Z",
   "sources": [
     {
-      "name": "City of Colorado Springs",
-      "type": "page",
+      "name": "Falcon D49",
+      "type": "applitrack",
       "ok": true,
       "fetched": 0,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 79 KB, 30 links, 236 text lines, 20 job links (e.g. Police Logistics Support Manager, HR Business Partner, Community Health Paramedic (CMED)); sample: Job Postings found | Police Logistics Support Manager | Police Department - City of Colorado Springs, CO | At-Will Manager | $45.70 - $54.87 Hourly | Division: Colorado Springs Police Department | Posted today | Closes in 6 days | HR Business Partner"
+      "detail": "HTTP 200, 596 KB, ? openings listed"
     }
   ]
 }

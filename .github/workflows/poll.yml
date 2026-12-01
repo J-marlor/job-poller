@@ -4,7 +4,12 @@ on:
   schedule:
     # Every hour from about 5am to 10pm Mountain (times are UTC; GitHub may start runs a few minutes late)
     - cron: "17 0-5,12-23 * * *"
-  workflow_dispatch: {}   # lets you run it by hand from the Actions tab
+  workflow_dispatch:      # lets you run it by hand from the Actions tab
+    inputs:
+      only:
+        description: "Only check boards whose name contains this text (leave blank for all)"
+        required: false
+        default: ""
 
 permissions:
   contents: write         # needed to save data/ back to the repo
@@ -32,7 +37,8 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
           USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
-        run: python poller.py
+          ONLY: ${{ inputs.only }}
+        run: python poller.py ${ONLY:+--only "$ONLY"}
 
       - name: Save state
         run: |

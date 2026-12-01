@@ -95,6 +95,27 @@ def test_workday_endpoints():
         "https://wd5.myworkdaysite.com/recruiting/asd/ASD20")
 
 
+def test_workday_candidates():
+    assert poller.workday_api_candidates("https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD") == [
+        ("https://wd1.myworkdaysite.com/wday/cxs/usaa/USAAJOBSWD", "https://wd1.myworkdaysite.com/recruiting/usaa/USAAJOBSWD"),
+        ("https://usaa.wd1.myworkdayjobs.com/wday/cxs/usaa/USAAJOBSWD", "https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD"),
+    ]
+    assert len(poller.workday_api_candidates("https://wd5.myworkdaysite.com/recruiting/asd/ASD20")) == 1
+
+
+def test_workday_prefers_myworkdaysite(monkeypatch):
+    monkeypatch.setattr(poller.time, "sleep", lambda s: None)
+    site_api = "https://wd1.myworkdaysite.com/wday/cxs/usaa/USAAJOBSWD"
+    posts = [{"title": "Help Desk Analyst", "externalPath": "/job/x/Help-Desk-Analyst_R9", "locationsText": "Colorado Springs, CO",
+              "postedOn": "Posted Today"}]
+    http = FakeHttp([("POST", site_api + "/jobs", wd_page(posts))])
+    src = {"name": "USAA", "url": "https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD"}
+    jobs = poller.fetch_workday(http, src, M, CFG)
+    assert [j["url"] for j in jobs] == ["https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/x/Help-Desk-Analyst_R9"]
+    assert "myworkdaysite" in src["_diag"]
+    assert all(c[1].startswith(site_api) for c in http.calls)
+
+
 def test_detect_type():
     assert poller.detect_type({"url": "https://job-boards.greenhouse.io/x"}) == "greenhouse"
     assert poller.detect_type({"url": "https://jobs.lever.co/x"}) == "lever"
@@ -105,6 +126,8 @@ def test_detect_type():
 
 # ------------------------------------------------------------------ fake network
 class Resp:
+    status_code = 200
+
     def __init__(self, payload):
         self.payload = payload
         self.text = payload if isinstance(payload, str) else json.dumps(payload)

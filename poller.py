@@ -218,16 +218,47 @@ def workday_endpoints(url: str) -> tuple[str, str]:
     return f"https://{host}/wday/cxs/{tenant}/{site}", public
 
 
+def workday_api_candidates(url: str) -> list[tuple[str, str]]:
+    """(api_base, referer) pairs to try: wdN.myworkdaysite.com first, then the URL's own host."""
+    host = urlparse(url).netloc
+    api, public = workday_endpoints(url)
+    if "myworkdaysite.com" in host:
+        return [(api, public)]
+    tenant, wd = host.split(".")[0], host.split(".")[1]
+    site = api.rsplit("/", 1)[1]
+    alt = f"https://{wd}.myworkdaysite.com"
+    return [(f"{alt}/wday/cxs/{tenant}/{site}", f"{alt}/recruiting/{tenant}/{site}"), (api, public)]
+
+
 def fetch_workday(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]:
     api, public = workday_endpoints(src["url"])
     searches = src.get("search") or [""]
     max_pages = int(src.get("max_pages", 10 if searches == [""] else 3))
+    # Workday's myworkdayjobs.com front door rate-limits cloud servers (HTTP 429), while the
+    # same API on wdN.myworkdaysite.com answers. Try that first, then the usual address.
+    first_body = {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": searches[0]}
+    api, headers, first, last_err = None, {}, None, None
+    for cand_api, referer in workday_api_candidates(src["url"]):
+        h = {"Accept": "application/json", "Content-Type": "application/json",
+             "Origin": f"https://{urlparse(cand_api).netloc}", "Referer": referer}
+        try:
+            first = http.post(f"{cand_api}/jobs", json=first_body, headers=h).json()
+            api, headers = cand_api, h
+            break
+        except requests.RequestException as e:
+            last_err = e
+    if api is None:
+        raise last_err  # type: ignore[misc]
+    src["_diag"] = f"via {urlparse(api).netloc}; {first.get('total', '?')} jobs on board"
     seen, out = set(), []
     for term in searches:
         total = None
         for page in range(max_pages):
             body = {"appliedFacets": {}, "limit": 20, "offset": page * 20, "searchText": term}
-            data = http.post(f"{api}/jobs", json=body, headers={"Accept": "application/json"}).json()
+            if first is not None and term == searches[0] and page == 0:
+                data, first = first, None
+            else:
+                data = http.post(f"{api}/jobs", json=body, headers=headers).json()
             if total is None:
                 total = data.get("total") or 0
             posts = data.get("jobPostings") or []
@@ -244,7 +275,7 @@ def fetch_workday(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[di
                 # Multi-location jobs only say "3 Locations": look up the detail, but only for title matches.
                 if re.fullmatch(r"\d+\s+locations?", location.strip(), re.I) and matcher.category(title):
                     try:
-                        info = http.get(f"{api}{path}", headers={"Accept": "application/json"}).json().get("jobPostingInfo", {})
+                        info = http.get(f"{api}{path}", headers=headers).json().get("jobPostingInfo", {})
                         locs = [info.get("location") or ""] + list(info.get("additionalLocations") or [])
                         location = "; ".join(x for x in locs if x) or location
                         remote = remote or "remote" in (info.get("remoteType") or "").lower()
@@ -329,6 +360,7 @@ def fetch_smartrecruiters(http: Http, src: dict, matcher: Matcher, cfg: dict) ->
                 "posted_label": f"Posted {posted}" if posted else "",
             })
         offset += 100
+        src["_diag"] = f"{data.get('totalFound', '?')} jobs on board"
         if offset >= (data.get("totalFound") or 0):
             break
     return out
@@ -423,6 +455,10 @@ def fetch_page(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]
     base = src.get("link_base") or src["url"]
     board = src.get("board_url") or src["url"]
     pat = re.compile(src["link_pattern"], re.I) if src.get("link_pattern") else None
+    pat_links = [t for h, t in scan.links if pat and pat.search(h)]
+    src["_diag"] = (f"HTTP {r.status_code}, {len(r.text) // 1024} KB, {len(scan.links)} links, {len(scan.texts)} text lines"
+                    + (f"; {len(pat_links)} job links (e.g. {', '.join(pat_links[:3])})" if pat else "")
+                    + f"; sample: {' | '.join(t for t in scan.texts if 6 < len(t) < 80)[:300]}")
     out, seen_titles = [], set()
     for href, text in scan.links:
         if not (4 <= len(text) <= 140):
@@ -535,6 +571,8 @@ def run(cfg: dict, data_dir: Path, http: Http, notifier: Notifier, only: str | N
             continue
 
         h["ok"], h["fetched"] = True, len(jobs)
+        if src.get("_diag"):
+            h["detail"] = src.pop("_diag")
         baseline = not sst.get("initialized")
         for job in jobs:
             title = norm(job.get("title"))
@@ -581,6 +619,8 @@ def run(cfg: dict, data_dir: Path, http: Http, notifier: Notifier, only: str | N
                     alerts.append(entry)
         sst.update({"initialized": True, "fails": 0, "last_ok": iso(now)})
         print(f"  {h['fetched']} jobs, {h['matched']} match, {h['new']} new" + (" (baseline, no alerts)" if baseline else ""))
+        if h.get("detail"):
+            print(f"  {h['detail']}")
         health.append(h)
 
     # ---- alerts, best area first, newest first

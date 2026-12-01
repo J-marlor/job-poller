@@ -39,7 +39,8 @@
     "wd:crowdstrike/crowdstrikecareers:R29936": "2026-12-01",
     "wd:crowdstrike/crowdstrikecareers:R30535": "2026-12-01",
     "wd:crowdstrike/crowdstrikecareers:R29756": "2026-12-01",
-    "wd:crowdstrike/crowdstrikecareers:R30968": "2026-12-01"
+    "wd:crowdstrike/crowdstrikecareers:R30968": "2026-12-01",
+    "taleo:cu.taleo.net:41123": "2026-12-01"
   },
   "sources": {
     "USAJOBS Colorado Springs": {
@@ -180,6 +181,11 @@
       "initialized": true,
       "fails": 0,
       "last_ok": "2026-12-01T05:39:01Z"
+    },
+    "UCCS (CU Careers)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-01T15:49:04Z"
     }
   },
   "started": true

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:22:53Z",
+  "generated_at": "2026-12-01T05:28:48Z",
   "sources": [
     {
       "name": "USAJOBS Colorado Springs",
@@ -62,97 +62,98 @@
       "fetched": 80,
       "matched": 0,
       "new": 0,
-      "error": ""
+      "error": "",
+      "detail": "via wd5.myworkdaysite.com; 162 jobs on board"
     },
     {
       "name": "USAA",
       "type": "workday",
-      "ok": false,
-      "fetched": 0,
+      "ok": true,
+      "fetched": 140,
       "matched": 0,
       "new": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://usaa.wd1.myworkdayjobs.com/wday/cxs/usaa/USAAJOBSWD/jobs",
-      "consecutive_failures": 1
+      "error": "",
+      "detail": "via wd1.myworkdaysite.com; 185 jobs on board"
     },
     {
       "name": "Colorado State University",
       "type": "workday",
-      "ok": false,
-      "fetched": 0,
-      "matched": 0,
+      "ok": true,
+      "fetched": 160,
+      "matched": 1,
       "new": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://csusystem.wd12.myworkdayjobs.com/wday/cxs/csusystem/fortcollins_careers/jobs",
-      "consecutive_failures": 1
+      "error": "",
+      "detail": "via wd12.myworkdaysite.com; 321 jobs on board"
     },
     {
       "name": "M&T Bank (early career)",
       "type": "workday",
-      "ok": false,
-      "fetched": 0,
-      "matched": 0,
+      "ok": true,
+      "fetched": 80,
+      "matched": 12,
       "new": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mtb.wd5.myworkdayjobs.com/wday/cxs/mtb/Campus/jobs",
-      "consecutive_failures": 1
+      "error": "",
+      "detail": "via wd5.myworkdaysite.com; 88 jobs on board"
     },
     {
       "name": "Motorola Solutions",
       "type": "workday",
-      "ok": false,
-      "fetched": 0,
-      "matched": 0,
+      "ok": true,
+      "fetched": 225,
+      "matched": 18,
       "new": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs",
-      "consecutive_failures": 1
+      "error": "",
+      "detail": "via wd5.myworkdaysite.com; 80 jobs on board"
     },
     {
       "name": "Proofpoint",
       "type": "workday",
-      "ok": false,
-      "fetched": 0,
+      "ok": true,
+      "fetched": 100,
       "matched": 0,
       "new": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://proofpoint.wd5.myworkdayjobs.com/wday/cxs/proofpoint/ProofpointCareers/jobs",
-      "consecutive_failures": 1
+      "error": "",
+      "detail": "via wd5.myworkdaysite.com; 123 jobs on board"
     },
     {
       "name": "Zayo",
       "type": "workday",
-      "ok": false,
-      "fetched": 0,
-      "matched": 0,
+      "ok": true,
+      "fetched": 200,
+      "matched": 1,
       "new": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://zayo.wd1.myworkdayjobs.com/wday/cxs/zayo/Zayo_Careers/jobs",
-      "consecutive_failures": 1
+      "error": "",
+      "detail": "via wd1.myworkdaysite.com; 211 jobs on board"
     },
     {
       "name": "Intermountain Health",
       "type": "workday",
-      "ok": false,
-      "fetched": 0,
+      "ok": true,
+      "fetched": 167,
       "matched": 0,
       "new": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://imh.wd108.myworkdayjobs.com/wday/cxs/imh/IntermountainCareers/jobs",
-      "consecutive_failures": 1
+      "error": "",
+      "detail": "via wd108.myworkdaysite.com; 1119 jobs on board"
     },
     {
       "name": "PwC",
       "type": "workday",
-      "ok": false,
-      "fetched": 0,
-      "matched": 0,
+      "ok": true,
+      "fetched": 98,
+      "matched": 2,
       "new": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/US_Experienced_Careers/jobs",
-      "consecutive_failures": 1
+      "error": "",
+      "detail": "via wd3.myworkdaysite.com; 0 jobs on board"
     },
     {
       "name": "CrowdStrike",
       "type": "workday",
-      "ok": false,
-      "fetched": 0,
-      "matched": 0,
+      "ok": true,
+      "fetched": 98,
+      "matched": 4,
       "new": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs",
-      "consecutive_failures": 1
+      "error": "",
+      "detail": "via wd5.myworkdaysite.com; 77 jobs on board"
     },
     {
       "name": "Ent Credit Union",
@@ -161,7 +162,8 @@
       "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": ""
+      "error": "",
+      "detail": "0 jobs on board"
     },
     {
       "name": "Habitat Health",
@@ -197,7 +199,8 @@
       "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": ""
+      "error": "",
+      "detail": "HTTP 200, 77 KB, 16 links, 44 text lines; 0 job links (e.g. ); sample: Skip to main content | Find Your Career in the | Public Sector | Search thousands of government jobs and apply | in minutes | Find Jobs | Find Jobs | The Smarter Way to Get Hired | in Government | Create one free profile and get matched to government | jobs faster. | Personalized Job Matches | One P"
     },
     {
       "name": "Colorado Springs Utilities",
@@ -206,7 +209,8 @@
       "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": ""
+      "error": "",
+      "detail": "HTTP 200, 97 KB, 33 links, 98 text lines; 20 job links (e.g. Construction Coordinator II, View, Electric Distribution Planning Engineer (Hybrid)); sample: New Search | Login Page | Search Results | Set a Job Alert | At least one search criteria is required to create a job alert. | Positions Matched | Sort by: | Working Title | Job Type | Location | Pay Range | Ascending | Descending | Construction Coordinator II | Skilled Trades & Craft | Colorado Spr"
     },
     {
       "name": "Falcon D49",
@@ -215,7 +219,8 @@
       "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": ""
+      "error": "",
+      "detail": "HTTP 200, 57 KB, 64 links, 81 text lines; sample: Frontline Applicant Tracking - | School District 49 | Skip to main content | Our Homepage | School District 49 | Job Search: | Featured Jobs | School Bus Driver | Vacancies | Categories | Locations | Athletics/Activities (10) | Facilities & Maintenance (6) | Para Educator (20) | Para Educator - Titl"
     },
     {
       "name": "Harrison D2",
@@ -224,7 +229,8 @@
       "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": ""
+      "error": "",
+      "detail": "HTTP 200, 52 KB, 62 links, 78 text lines; sample: Frontline Applicant Tracking - | Harrison School District 2 | Skip to main content | Our Homepage | Harrison School District 2 | Job Search: | Vacancies | Categories | Locations | Administration (2) | Adult Education (1) | Athletics/Activities (12) | Elementary School Teaching (1) | High School Teac"
     },
     {
       "name": "Fountain-Fort Carson D8",
@@ -233,7 +239,8 @@
       "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": ""
+      "error": "",
+      "detail": "HTTP 200, 45 KB, 44 links, 60 text lines; sample: Frontline Applicant Tracking - | Fountain-Fort Carson School District 8 | Skip to main content | Our Homepage | Fountain-Fort Carson School District 8 | Job Search: | Vacancies | Categories | Locations | Athletics/Activities (8) | Elementary School Teaching (2) | High School Teaching (1) | Hourly Mo"
     },
     {
       "name": "Cheyenne Mountain D12",
@@ -242,7 +249,8 @@
       "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": ""
+      "error": "",
+      "detail": "HTTP 200, 40 KB, 34 links, 50 text lines; sample: Frontline Applicant Tracking - | Cheyenne Mountain School District 12 | Skip to main content | Our Homepage | Cheyenne Mountain School District 12 | Job Search: | Vacancies | Categories | Locations | Aquatics (1) | Crossing Guards (1) | Elementary and Preschool Teaching (1) | High School Teaching (1"
     },
     {
       "name": "Lewis-Palmer D38",
@@ -251,7 +259,8 @@
       "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": ""
+      "error": "",
+      "detail": "HTTP 200, 41 KB, 37 links, 53 text lines; sample: Frontline Applicant Tracking - | Lewis-Palmer School District 38 | Skip to main content | Our Homepage | Lewis-Palmer School District 38 | Job Search: | Vacancies | Categories | Locations | Athletics/Activities (2) | Custodian & Warehouse (4) | Food/Nutritional Services (1) | High School Teaching (2"
     },
     {
       "name": "Manitou Springs D14",
@@ -260,7 +269,8 @@
       "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": ""
+      "error": "",
+      "detail": "HTTP 200, 37 KB, 31 links, 47 text lines; sample: Frontline Applicant Tracking - | Manitou Springs School District No. 14 | Skip to main content | Our Homepage | Manitou Springs School District No. 14 | Job Search: | Vacancies | Categories | Locations | Administration (1) | Athletics/Activities (1) | Elementary School Teaching (1) | Maintenance/Cus"
     },
     {
       "name": "Pikes Peak BOCES",
@@ -269,7 +279,8 @@
       "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": ""
+      "error": "",
+      "detail": "HTTP 200, 30 KB, 21 links, 35 text lines; sample: Frontline Applicant Tracking - | Pikes Peak BOCES | Skip to main content | Our Homepage | Pikes Peak BOCES | Job Search: | Vacancies | Categories | Locations | General Education (1) | Student Support Services (4) | Search by Zip Code: | Invalid zipcode | Hanover (1) | Member Districts (3) | School o"
     }
   ]
 }

@@ -178,6 +178,7 @@ titles:
 #   area: cos          -> treat every job here as that area (skip location matching)
 #   search: [..]       -> Workday only: search terms (default: newest 200 jobs)
 #   type: page         -> any other board: scans the page for job titles
+#   type: applitrack   -> Frontline/AppliTrack school boards; just give `client` (the part after applitrack.com/)
 sources:
   # --- Federal (needs the free USAJOBS key; skipped until you add it) ---
   - name: USAJOBS Colorado Springs
@@ -252,15 +253,14 @@ sources:
   # --- Local public boards (page scan) ---
   - name: City of Colorado Springs
     type: page
-    url: https://www.governmentjobs.com/careers/coloradosprings
+    url: https://www.governmentjobs.com/careers/cosprings
     urls:
-      - https://www.governmentjobs.com/careers/coloradosprings
-      - https://www.governmentjobs.com/careers/home/index?agency=coloradosprings&sort=PostingDate&isDescendingSort=true
-      - https://www.governmentjobs.com/careers/coloradosprings/jobs?sort=PostingDate%7CDescending
-    headers: {X-Requested-With: XMLHttpRequest, Referer: "https://www.governmentjobs.com/careers/coloradosprings"}
+      - https://www.governmentjobs.com/careers/home/index?agency=cosprings&sort=PostingDate&isDescendingSort=true
+      - https://www.governmentjobs.com/careers/cosprings
+    headers: {X-Requested-With: XMLHttpRequest, Referer: "https://www.governmentjobs.com/careers/cosprings"}
     link_pattern: '/jobs/\d+'
     link_base: https://www.governmentjobs.com
-    board_url: https://www.governmentjobs.com/careers/coloradosprings
+    board_url: https://www.governmentjobs.com/careers/cosprings
     area: cos
   - name: Colorado Springs Utilities
     type: page
@@ -268,30 +268,30 @@ sources:
     link_pattern: 'viewRequisition'
     area: cos
   - name: Falcon D49
-    type: page
-    url: https://www.applitrack.com/d49/onlineapp/default.aspx?all=1
+    type: applitrack
+    client: d49
     area: cos
   - name: Harrison D2
-    type: page
-    url: https://www.applitrack.com/hsd2/onlineapp/default.aspx?all=1
+    type: applitrack
+    client: hsd2
     area: cos
   - name: Fountain-Fort Carson D8
-    type: page
-    url: https://www.applitrack.com/ffc8/onlineapp/default.aspx?all=1
+    type: applitrack
+    client: ffc8
     area: cos
   - name: Cheyenne Mountain D12
-    type: page
-    url: https://www.applitrack.com/CMSD12/onlineapp/default.aspx?all=1
+    type: applitrack
+    client: CMSD12
     area: cos
   - name: Lewis-Palmer D38
-    type: page
-    url: https://www.applitrack.com/lewispalmer/onlineapp/default.aspx?all=1
+    type: applitrack
+    client: lewispalmer
     area: cos
   - name: Manitou Springs D14
-    type: page
-    url: https://www.applitrack.com/ManitouSprings14/onlineapp/default.aspx?all=1
+    type: applitrack
+    client: ManitouSprings14
     area: cos
   - name: Pikes Peak BOCES
-    type: page
-    url: https://www.applitrack.com/ppboces/onlineapp/default.aspx?all=1
+    type: applitrack
+    client: ppboces
     area: cos

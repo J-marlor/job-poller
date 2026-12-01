@@ -24,6 +24,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # newest state, even if another run saved after this one was queued
 
       - uses: actions/setup-python@v5
         with:
@@ -49,6 +51,10 @@ jobs:
             echo "No changes to save."
           else
             git commit -m "poller: update $(date -u +%Y-%m-%dT%H:%MZ)"
-            git pull --rebase --autostash || true
+            if ! git pull --rebase; then
+              git rebase --abort || true
+              echo "::warning::Another run saved first; skipping this save (the next run catches up)."
+              exit 0
+            fi
             git push
           fi

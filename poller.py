@@ -461,10 +461,13 @@ class _PageScan(HTMLParser):
         self._buf.append(data)
 
 
-def _scan(http: Http, url: str, headers: dict):
+def _scan(http: Http, url: str, headers: dict, unescape_js: bool = False):
     r = http.get(url, headers=headers)
+    text = r.text
+    if unescape_js:  # boards that write their list with JavaScript strings
+        text = text.replace('\\"', '"').replace("\\'", "'").replace("\\/", "/")
     scan = _PageScan()
-    scan.feed(r.text)
+    scan.feed(text)
     scan.close()
     return r, scan
 
@@ -477,7 +480,7 @@ def fetch_page(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]
     diags, chosen, last_err = [], None, None
     for url in src.get("urls") or [src["url"]]:
         try:
-            r, scan = _scan(http, url, headers)
+            r, scan = _scan(http, url, headers, bool(src.get("unescape_js")))
         except requests.RequestException as e:
             last_err = e
             diags.append(f"{url}: {type(e).__name__} {str(e)[:80]}")
@@ -540,7 +543,20 @@ def fetch_page(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]
     return out
 
 
+def fetch_applitrack(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]:
+    """Frontline/AppliTrack school-district boards: config needs only `client` (e.g. d49)."""
+    base = f"https://www.applitrack.com/{src['client']}/onlineapp/"
+    sub = {**src, "urls": [base + "jobpostings/Output.asp?all=1", base + "default.aspx?all=1"],
+           "link_pattern": r"AppliTrackJobID=\d+", "link_base": base,
+           "board_url": base + "default.aspx?all=1", "unescape_js": True}
+    jobs = fetch_page(http, sub, matcher, cfg)
+    if sub.get("_diag"):
+        src["_diag"] = sub["_diag"]
+    return jobs
+
+
 FETCHERS = {
+    "applitrack": fetch_applitrack,
     "workday": fetch_workday,
     "greenhouse": fetch_greenhouse,
     "lever": fetch_lever,

@@ -544,15 +544,42 @@ def fetch_page(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]
 
 
 def fetch_applitrack(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]:
-    """Frontline/AppliTrack school-district boards: config needs only `client` (e.g. d49)."""
+    """Frontline/AppliTrack school-district boards: config needs only `client` (e.g. d49).
+    The list page shows each posting's title as text followed by 'JobID: 12345' and 'Date Posted: m/d/yyyy'."""
     base = f"https://www.applitrack.com/{src['client']}/onlineapp/"
-    sub = {**src, "urls": [base + "jobpostings/Output.asp?all=1", base + "default.aspx?all=1"],
-           "link_pattern": r"AppliTrackJobID=\d+", "link_base": base,
-           "board_url": base + "default.aspx?all=1", "unescape_js": True}
-    jobs = fetch_page(http, sub, matcher, cfg)
-    if sub.get("_diag"):
-        src["_diag"] = sub["_diag"]
-    return jobs
+    board = base + "default.aspx?all=1"
+    r, scan = _scan(http, base + "jobpostings/Output.asp?all=1", {}, unescape_js=True)
+    texts = scan.texts
+    if os.environ.get("POLLER_DEBUG"):
+        i = next((k for k, t in enumerate(texts) if "jobid" in t.lower()), 0)
+        print("  DEBUG text lines around the first JobID:")
+        for t in texts[max(0, i - 12):i + 20]:
+            print(f"    | {t[:100]}")
+    n_open = re.search(r"\((\d+) openings?\)", " ".join(texts[:40]))
+    src["_diag"] = f"HTTP {r.status_code}, {len(r.text) // 1024} KB, {n_open.group(1) if n_open else '?'} openings listed"
+    out, seen = [], set()
+    for i, t in enumerate(texts):
+        if not (4 <= len(t) <= 120) or not matcher.category(t):
+            continue
+        window = " ".join(texts[i + 1:i + 16])
+        jid = re.search(r"JobID:?\s*(\d+)", window, re.I)
+        if not jid or jid.group(1) in seen:
+            continue
+        seen.add(jid.group(1))
+        posted = None
+        d = re.search(r"Date Posted:?\s*(\d{1,2})/(\d{1,2})/(\d{4})", window, re.I)
+        if d:
+            posted = f"{d.group(3)}-{int(d.group(1)):02d}-{int(d.group(2)):02d}"
+        out.append({
+            "uid": f"at:{src['client'].lower()}:{jid.group(1)}",
+            "title": t,
+            "location": "",
+            "remote": False,
+            "url": f"{base}default.aspx?AppliTrackJobID={jid.group(1)}&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1",
+            "posted": posted,
+            "posted_label": f"Posted {posted}" if posted else "",
+        })
+    return out
 
 
 FETCHERS = {

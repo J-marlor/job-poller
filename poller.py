@@ -583,7 +583,50 @@ def fetch_applitrack(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list
     return out
 
 
+def fetch_taleo(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]:
+    """Oracle Taleo Enterprise career sections (e.g. CU Careers). Config: host, section, portal, optional location id."""
+    host, section, portal = src["host"], str(src.get("section", "2")), src["portal"]
+    api = f"https://{host}/careersection/rest/jobboard/searchjobs?lang=en&portal={portal}"
+    headers = {"Content-Type": "application/json", "Accept": "application/json", "X-Requested-With": "XMLHttpRequest",
+               "tz": "GMT-07:00", "tzname": "America/Denver",
+               "Referer": f"https://{host}/careersection/{section}/jobsearch.ftl?lang=en&portal={portal}"}
+    sel = lambda ids: {"searchFilterSelections": [{"id": i, "selectedValues": []} for i in ids]}
+    out, total = [], None
+    for page in range(1, int(src.get("max_pages", 8)) + 1):
+        body = {"multilineEnabled": False,
+                "sortingSelection": {"sortBySelectionParam": "3", "ascendingSortingOrder": "false"},
+                "fieldData": {"fields": {"KEYWORD": src.get("keyword", ""), "LOCATION": str(src.get("location", "")),
+                                         "ORGANIZATION": ""}, "valid": True},
+                "filterSelectionParam": sel(["POSTING_DATE", "LOCATION", "JOB_FIELD"]),
+                "advancedSearchFiltersSelectionParam": sel(["ORGANIZATION", "LOCATION", "JOB_FIELD", "JOB_NUMBER",
+                                                            "URGENT_JOB", "EMPLOYEE_STATUS", "STUDY_LEVEL",
+                                                            "WILL_TRAVEL", "JOB_SHIFT"]),
+                "pageNo": page}
+        data = http.post(api, json=body, headers=headers).json()
+        reqs = data.get("requisitionList") or []
+        if total is None:
+            total = (data.get("pagingData") or {}).get("totalCount")
+            if os.environ.get("POLLER_DEBUG"):
+                print(f"  DEBUG taleo keys={list(data)[:10]} total={total} first={reqs[:1]}")
+        for q in reqs:
+            cols = q.get("column") or []
+            num = q.get("contestNo") or q.get("jobId")
+            out.append({
+                "uid": f"taleo:{host}:{num}",
+                "title": cols[0] if cols else "",
+                "location": cols[1] if len(cols) > 1 else "",
+                "remote": False,
+                "url": f"https://{host}/careersection/{section}/jobdetail.ftl?job={num}&lang=en",
+                "posted_label": next((c for c in cols[2:] if isinstance(c, str) and re.search(r"\d{4}", c)), ""),
+            })
+        if not reqs or (total and page * max(len(reqs), 1) >= total):
+            break
+    src["_diag"] = f"{total} jobs in search"
+    return out
+
+
 FETCHERS = {
+    "taleo": fetch_taleo,
     "applitrack": fetch_applitrack,
     "workday": fetch_workday,
     "greenhouse": fetch_greenhouse,

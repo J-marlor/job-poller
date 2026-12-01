@@ -295,3 +295,36 @@ sources:
     type: applitrack
     client: ppboces
     area: cos
+
+  # --- Local colleges ---
+  - name: UCCS (CU Careers)
+    type: taleo
+    host: cu.taleo.net
+    section: "2"
+    portal: "101430233"
+    location: "6300103016"      # UCCS campus location filter
+    area: cos
+  - name: Pikes Peak State College
+    type: page
+    url: https://careers.pikespeak.edu/en-us/listing/?page=1&page-items=200
+    urls:
+      - https://careers.pikespeak.edu/en-us/listing/?page=1&page-items=200
+      - https://careers.pikespeak.edu/en-us/listing
+    link_pattern: '/job/\d+'
+    area: cos
+  - name: Colorado College
+    type: page
+    url: https://jobs.coloradocollege.edu/jobs
+    urls:
+      - https://jobs.coloradocollege.edu/jobs
+      - https://jobs.coloradocollege.edu/
+    link_pattern: '/jobs/[a-z0-9-]{8,}'
+    area: cos
+  - name: Colorado Technical University (Perdoceo)
+    type: page
+    url: https://careered.referrals.selectminds.com/jobs/search
+    urls:
+      - https://careered.referrals.selectminds.com/jobs/search
+      - https://careered.referrals.selectminds.com/
+    link_pattern: '/jobs/[a-z0-9-]+-\d+'
+    area: cos

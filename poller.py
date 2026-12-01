@@ -644,6 +644,8 @@ def run(cfg: dict, data_dir: Path, http: Http, notifier: Notifier, only: str | N
 
     alerts: list[dict] = []
     health: list[dict] = []
+    ok_sources: set[str] = set()
+    still_listed: set[str] = set()
     for src in cfg["sources"]:
         name = src["name"]
         if only and only.lower() not in name.lower():
@@ -711,11 +713,13 @@ def run(cfg: dict, data_dir: Path, http: Http, notifier: Notifier, only: str | N
                 "last_seen": iso(now),
             })
             latest[uid] = entry
+            still_listed.add(uid)
             if is_new and not baseline:
                 age = job_age_days(job, today)
                 if age is None or age <= int(settings.get("alert_max_age_days", 3)):
                     h["new"] += 1
                     alerts.append(entry)
+        ok_sources.add(name)
         sst.update({"initialized": True, "fails": 0, "last_ok": iso(now)})
         print(f"  {h['fetched']} jobs, {h['matched']} match, {h['new']} new" + (" (baseline, no alerts)" if baseline else ""))
         if h.get("detail"):
@@ -748,6 +752,9 @@ def run(cfg: dict, data_dir: Path, http: Http, notifier: Notifier, only: str | N
                       f"Watching {len(health)} sources ({ok} working). Saved {len(latest)} current matches as a baseline; "
                       "you'll get an alert for each new posting from now on.", priority=3, tags=["white_check_mark"])
         state["started"] = True
+
+    # ---- drop entries a working board no longer lists (closed, or no longer matching the rules)
+    latest = {u: e for u, e in latest.items() if e.get("source") not in ok_sources or u in still_listed}
 
     # ---- prune + save
     keep_days = int(settings.get("latest_days", 14))

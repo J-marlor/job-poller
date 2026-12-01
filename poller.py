@@ -151,6 +151,16 @@ class Matcher:
             self.areas.append((code, [re.compile(_expand(p), re.I) for p in a["match"]]))
         self.area_cfg = cfg["areas"]
         self.include_denver = cfg.get("settings", {}).get("include_denver", True)
+        rem = cfg["areas"].get("remote", {})
+        self.remote_ok = re.compile(rem.get("ok_if", r"$^"), re.I)
+        self.remote_filler = re.compile(rem.get("filler", r"$^"), re.I)
+
+    def _remote_allowed(self, loc: str) -> bool:
+        """Remote counts only if it's U.S.-wide/one of his states, or names no other place."""
+        if self.remote_ok.search(loc):
+            return True
+        rest = re.sub(r"[^a-z ]", " ", self.remote_filler.sub(" ", loc))
+        return not rest.strip()
 
     @staticmethod
     def _clean_title(title: str) -> str:
@@ -173,8 +183,10 @@ class Matcher:
     def area(self, location: str, remote: bool = False) -> str | None:
         loc = norm(re.sub(r"[_:|/\\]+", " ", location or "")).lower()
         for code, pats in self.areas:
-            if code == "remote" and remote:
-                return "remote"
+            if code == "remote" and (remote or any(p.search(loc) for p in pats)):
+                if self._remote_allowed(loc):
+                    return "remote"
+                continue
             if any(p.search(loc) for p in pats):
                 if code == "den" and not self.include_denver:
                     return None
@@ -409,6 +421,7 @@ class _PageScan(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.links: list[tuple[str, str]] = []
         self.texts: list[str] = []
+        self.frames: list[str] = []
         self._a: list | None = None
         self._buf: list[str] = []
         self._skip = 0
@@ -424,6 +437,8 @@ class _PageScan(HTMLParser):
             self._skip += 1
         if tag == "a":
             self._a = [dict(attrs).get("href") or "", []]
+        if tag in ("iframe", "frame") and dict(attrs).get("src"):
+            self.frames.append(dict(attrs)["src"])
         if tag not in self.INLINE:
             self._flush()
 
@@ -446,19 +461,59 @@ class _PageScan(HTMLParser):
         self._buf.append(data)
 
 
-def fetch_page(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]:
-    """Generic board page: job titles that are links (or plain text lines) matching your title rules."""
-    r = http.get(src["url"], headers=src.get("headers") or {})
+def _scan(http: Http, url: str, headers: dict):
+    r = http.get(url, headers=headers)
     scan = _PageScan()
     scan.feed(r.text)
     scan.close()
-    base = src.get("link_base") or src["url"]
-    board = src.get("board_url") or src["url"]
+    return r, scan
+
+
+def fetch_page(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]:
+    """Generic board page: job titles that are links (or plain text lines) matching your title rules."""
+    headers = src.get("headers") or {}
     pat = re.compile(src["link_pattern"], re.I) if src.get("link_pattern") else None
-    pat_links = [t for h, t in scan.links if pat and pat.search(h)]
-    src["_diag"] = (f"HTTP {r.status_code}, {len(r.text) // 1024} KB, {len(scan.links)} links, {len(scan.texts)} text lines"
-                    + (f"; {len(pat_links)} job links (e.g. {', '.join(pat_links[:3])})" if pat else "")
-                    + f"; sample: {' | '.join(t for t in scan.texts if 6 < len(t) < 80)[:300]}")
+    debug = bool(os.environ.get("POLLER_DEBUG"))
+    diags, chosen, last_err = [], None, None
+    for url in src.get("urls") or [src["url"]]:
+        try:
+            r, scan = _scan(http, url, headers)
+        except requests.RequestException as e:
+            last_err = e
+            diags.append(f"{url}: {type(e).__name__} {str(e)[:80]}")
+            continue
+        if debug:
+            print(f"  DEBUG {url} -> HTTP {r.status_code}, {len(r.text)} bytes")
+            for h, t in scan.links[:80]:
+                print(f"    link: {h[:110]} | {t[:60]}")
+            print(f"    frames: {scan.frames[:10]}")
+            refs = re.findall(r"[\w./?=&%:-]*(?:jobpostings|Output\.asp|AppliTrackJobId|/jobs/\d+|rss)[\w./?=&%:-]*", r.text, re.I)
+            print(f"    refs: {list(dict.fromkeys(refs))[:20]}")
+        # Follow same-site frames (some boards load the list in an iframe).
+        for f in [urljoin(url, f) for f in scan.frames][:2]:
+            if urlparse(f).netloc != urlparse(url).netloc or not src.get("follow_frames", True):
+                continue
+            try:
+                _, s2 = _scan(http, f, headers)
+                scan.links += [(urljoin(f, h), t) for h, t in s2.links]
+                scan.texts += s2.texts
+                diags.append(f"followed frame {f}")
+            except requests.RequestException:
+                pass
+        pat_links = [t for h, t in scan.links if pat and pat.search(h)]
+        diags.append(f"{url[:70]}: HTTP {r.status_code}, {len(r.text) // 1024} KB, {len(scan.links)} links, "
+                     f"{len(scan.texts)} text lines"
+                     + (f", {len(pat_links)} job links (e.g. {', '.join(pat_links[:3])})" if pat else ""))
+        chosen = (url, scan)
+        if pat is None or pat_links:
+            break
+    if chosen is None:
+        raise last_err  # type: ignore[misc]
+    url, scan = chosen
+    sample = " | ".join(t for t in scan.texts if 6 < len(t) < 80)[:250]
+    src["_diag"] = "; ".join(diags) + f"; sample: {sample}"
+    base = src.get("link_base") or url
+    board = src.get("board_url") or url
     out, seen_titles = [], set()
     for href, text in scan.links:
         if not (4 <= len(text) <= 140):
@@ -679,6 +734,8 @@ def main(argv=None) -> int:
     ap.add_argument("--only", help="run only sources whose name contains this text")
     ap.add_argument("--config", default=str(ROOT / "config.yaml"))
     args = ap.parse_args(argv)
+    if args.only:
+        os.environ.setdefault("POLLER_DEBUG", "1")  # single-board runs print page details for troubleshooting
     cfg = yaml.safe_load(Path(args.config).read_text())
     notifier = Notifier(os.environ.get("NTFY_TOPIC"), os.environ.get("NTFY_SERVER", "https://ntfy.sh"), args.dry_run)
     res = run(cfg, ROOT / "data", Http(), notifier, only=args.only, dry_run=args.dry_run)

@@ -55,6 +55,7 @@ def test_title_matches(title, cat):
     "Business Systems Analyst", "Electric Distribution System Operator", "Substation Technician",
     "IT Intern", "Account Executive", "Security Officer", "Surgical Technician", "Teacher - Computer Science",
     "Supervisory IT Specialist", "Network Architect", "Fire Alarm Technician",
+    "2027 Management Development Program - Consumer Credit Risk", "Ecosystem Support Specialist (Hybrid)",
 ])
 def test_title_rejects(title):
     assert M.category(title) is None
@@ -71,7 +72,12 @@ def test_title_rejects(title):
     ("Helena, MT", False, "hel"),
     ("JBSA Lackland, Texas", False, "sa"),
     ("Remote - United States", False, "remote"),
-    ("Chicago, IL", True, "remote"),
+    ("Chicago, IL", True, None),                         # remote flag but tied to another state
+    ("USA - Remote", False, "remote"),
+    ("Colorado Remote Work, More...", False, "remote"),
+    ("Minnesota Remote Work, More...", False, None),
+    ("United Kingdom - Remote", False, None),
+    ("Remote", True, "remote"),
     ("Aurora, CO", False, "den"),
     ("US:CO:Aurora", False, "den"),
     ("Westminster, Colorado", False, "den"),

@@ -53,6 +53,9 @@ areas:
     priority: 3
     emoji: "🏠"
     match: ['\bremote\b', 'telework', 'work(s)? from home', '\bvirtual\b', 'anywhere in the u']
+    # Remote only counts when it's U.S.-wide or tied to one of your states (not "Utah Remote", "Remote - UK").
+    ok_if: '\b(us|usa|u\.s\.?|united states|nationwide|anywhere in the u|colorado|co|new york|ny|texas|tx|montana|mt)\b'
+    filler: '\b(remote|work|works|from|home|more|telework|teleworking|virtual|position|job|based|eligible|in|the|or|and|of|role|full|time|only|option)\b'
   den:
     label: Denver metro
     priority: 2
@@ -116,7 +119,7 @@ titles:
       - 'access (management|provisioning|administrator|analyst|control)'
       - 'provisioning (analyst|specialist)'
       - '\bgrc\b'
-      - '(cyber|security|it) (risk|compliance|audit)'
+      - '\b(cyber|security|it) (risk|compliance|audit)'
       - 'vulnerability'
     network:
       - 'network (technician|tech|administrator|admin|engineer|analyst|specialist|support|associate)'
@@ -124,12 +127,12 @@ titles:
       - '\bvoip\b'
       - 'unified communications'
     sysadmin:
-      - 'systems? administrator'
+      - '\bsystems? administrator'
       - 'sysadmin'
       - 'system admin'
       - '\bit administrator'
       - 'infrastructure (technician|analyst|specialist|associate)'
-      - 'systems? (technician|support|specialist)'
+      - '\bsystems? (technician|support|specialist)'
       - '(linux|windows|server) (administrator|technician|support)'
     field:
       - '\b(it|network|computer|technical) field (technician|tech|engineer|support|service)'
@@ -249,8 +252,12 @@ sources:
   # --- Local public boards (page scan) ---
   - name: City of Colorado Springs
     type: page
-    url: https://www.governmentjobs.com/careers/home/index?agency=coloradosprings&sort=PostingDate&isDescendingSort=true
-    headers: {X-Requested-With: XMLHttpRequest}
+    url: https://www.governmentjobs.com/careers/coloradosprings
+    urls:
+      - https://www.governmentjobs.com/careers/coloradosprings
+      - https://www.governmentjobs.com/careers/home/index?agency=coloradosprings&sort=PostingDate&isDescendingSort=true
+      - https://www.governmentjobs.com/careers/coloradosprings/jobs?sort=PostingDate%7CDescending
+    headers: {X-Requested-With: XMLHttpRequest, Referer: "https://www.governmentjobs.com/careers/coloradosprings"}
     link_pattern: '/jobs/\d+'
     link_base: https://www.governmentjobs.com
     board_url: https://www.governmentjobs.com/careers/coloradosprings

@@ -195,6 +195,11 @@
       "initialized": true,
       "fails": 0,
       "last_ok": "2026-12-01T15:51:14Z"
+    },
+    "Colorado College": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-01T15:51:50Z"
     }
   },
   "started": true

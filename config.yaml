@@ -304,15 +304,22 @@ sources:
     portal: "101430233"
     location: "6300103016"      # UCCS campus location filter
     area: cos
-  - name: Pikes Peak State College
+  - name: Pikes Peak State College (CCCS board)
     type: page
-    url: https://careers.pageuppeople.com/962/cw/en-us/listing/
+    url: https://hr.cccs.edu/jobs/search
     urls:
-      - https://careers.pageuppeople.com/962/cw/en-us/listing/?page=1&page-items=200
-      - https://careers.pageuppeople.com/962/cw/en-us/listing/
-      - https://careers.pageuppeople.com/962/mob/en-us/listing/
-    link_pattern: '/job/\d+'
+      - https://hr.cccs.edu/jobs/search
+      - https://hr.cccs.edu/
+    link_pattern: '/jobs/[a-z0-9-]*colorado-springs'
     area: cos
+  - name: Front Range CC Larimer (CCCS board)
+    type: page
+    url: https://hr.cccs.edu/jobs/search
+    urls:
+      - https://hr.cccs.edu/jobs/search
+      - https://hr.cccs.edu/
+    link_pattern: '/jobs/[a-z0-9-]*(fort-collins|loveland)'
+    area: foco
   - name: Colorado College
     type: page
     url: https://jobs.coloradocollege.edu/jobs/search

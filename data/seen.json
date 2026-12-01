@@ -186,6 +186,10 @@
       "initialized": true,
       "fails": 0,
       "last_ok": "2026-12-01T15:49:04Z"
+    },
+    "Colorado Technical University (Perdoceo)": {
+      "initialized": false,
+      "fails": 1
     }
   },
   "started": true

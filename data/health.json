@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-01T15:49:04Z",
+  "generated_at": "2026-12-01T15:49:24Z",
   "sources": [
     {
-      "name": "UCCS (CU Careers)",
-      "type": "taleo",
-      "ok": true,
-      "fetched": 101,
-      "matched": 1,
+      "name": "Colorado Technical University (Perdoceo)",
+      "type": "page",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
       "new": 0,
-      "error": "",
-      "detail": "103 jobs in search"
+      "error": "ConnectionError: HTTPSConnectionPool(host='careered.referrals.selectminds.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='careered.referrals.selectminds.com', po",
+      "consecutive_failures": 1
     }
   ]
 }

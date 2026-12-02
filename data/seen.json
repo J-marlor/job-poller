@@ -40,7 +40,9 @@
     "wd:crowdstrike/crowdstrikecareers:R30535": "2026-12-01",
     "wd:crowdstrike/crowdstrikecareers:R29756": "2026-12-01",
     "wd:crowdstrike/crowdstrikecareers:R30968": "2026-12-01",
-    "taleo:cu.taleo.net:41123": "2026-12-01"
+    "taleo:cu.taleo.net:41123": "2026-12-01",
+    "wd:usaa/USAAJOBSWD:R0121148": "2026-12-02",
+    "wd:motorolasolutions/Careers:R70696": "2026-12-02"
   },
   "sources": {
     "USAJOBS Colorado Springs": {
@@ -70,122 +72,122 @@
     "Academy District 20": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "USAA": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "Colorado State University": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "M&T Bank (early career)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "Motorola Solutions": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "Proofpoint": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "Zayo": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "Intermountain Health": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "PwC": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "CrowdStrike": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "Ent Credit Union": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "Habitat Health": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "Telnyx": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "Bluestaq": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "City of Colorado Springs": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "Colorado Springs Utilities": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "Falcon D49": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "Harrison D2": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "Fountain-Fort Carson D8": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "Cheyenne Mountain D12": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "Lewis-Palmer D38": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "Manitou Springs D14": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "Pikes Peak BOCES": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T05:39:01Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "UCCS (CU Careers)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T15:49:04Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "Colorado Technical University (Perdoceo)": {
       "initialized": false,
@@ -199,17 +201,17 @@
     "Colorado College": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T15:53:26Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "Pikes Peak State College (CCCS board)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T15:54:16Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     },
     "Front Range CC Larimer (CCCS board)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-01T15:54:16Z"
+      "last_ok": "2026-12-02T10:51:29Z"
     }
   },
   "started": true

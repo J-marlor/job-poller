@@ -42,152 +42,164 @@
     "wd:crowdstrike/crowdstrikecareers:R30968": "2026-12-01",
     "taleo:cu.taleo.net:41123": "2026-12-01",
     "wd:usaa/USAAJOBSWD:R0121148": "2026-12-02",
-    "wd:motorolasolutions/Careers:R70696": "2026-12-02"
+    "wd:motorolasolutions/Careers:R70696": "2026-12-02",
+    "usajobs:895029400": "2026-12-03",
+    "usajobs:894682900": "2026-12-03",
+    "usajobs:892681700": "2026-12-03",
+    "usajobs:894864300": "2026-12-03",
+    "wd:mtb/Campus:R92529": "2026-12-03",
+    "wd:motorolasolutions/Careers:R70834": "2026-12-03"
   },
   "sources": {
     "USAJOBS Colorado Springs": {
-      "initialized": false,
-      "fails": 0
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "USAJOBS Buffalo": {
-      "initialized": false,
-      "fails": 0
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "USAJOBS Fort Collins": {
-      "initialized": false,
-      "fails": 0
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "USAJOBS Helena": {
-      "initialized": false,
-      "fails": 0
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "USAJOBS San Antonio": {
-      "initialized": false,
-      "fails": 0
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "USAJOBS Remote": {
-      "initialized": false,
-      "fails": 0
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Academy District 20": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "USAA": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Colorado State University": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "M&T Bank (early career)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Motorola Solutions": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Proofpoint": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Zayo": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Intermountain Health": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "PwC": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "CrowdStrike": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Ent Credit Union": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Habitat Health": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Telnyx": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Bluestaq": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "City of Colorado Springs": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Colorado Springs Utilities": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Falcon D49": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Harrison D2": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Fountain-Fort Carson D8": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Cheyenne Mountain D12": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Lewis-Palmer D38": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Manitou Springs D14": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Pikes Peak BOCES": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "UCCS (CU Careers)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Colorado Technical University (Perdoceo)": {
       "initialized": false,
@@ -201,17 +213,17 @@
     "Colorado College": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Pikes Peak State College (CCCS board)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     },
     "Front Range CC Larimer (CCCS board)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-02T10:51:29Z"
+      "last_ok": "2026-12-03T05:49:55Z"
     }
   },
   "started": true

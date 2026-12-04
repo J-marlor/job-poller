@@ -1,8 +1,44 @@
 {
-  "generated_at": "2026-12-03T15:03:40Z",
+  "generated_at": "2026-12-04T08:44:30Z",
   "sources": [
     {
       "name": "USAJOBS Colorado Springs",
+      "type": "usajobs",
+      "ok": true,
+      "fetched": 1,
+      "matched": 1,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "USAJOBS Buffalo",
+      "type": "usajobs",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "USAJOBS Fort Collins",
+      "type": "usajobs",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "USAJOBS Helena",
+      "type": "usajobs",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "USAJOBS San Antonio",
       "type": "usajobs",
       "ok": true,
       "fetched": 2,
@@ -11,47 +47,11 @@
       "error": ""
     },
     {
-      "name": "USAJOBS Buffalo",
-      "type": "usajobs",
-      "ok": true,
-      "fetched": 1,
-      "matched": 1,
-      "new": 0,
-      "error": ""
-    },
-    {
-      "name": "USAJOBS Fort Collins",
-      "type": "usajobs",
-      "ok": true,
-      "fetched": 1,
-      "matched": 1,
-      "new": 0,
-      "error": ""
-    },
-    {
-      "name": "USAJOBS Helena",
-      "type": "usajobs",
-      "ok": true,
-      "fetched": 1,
-      "matched": 1,
-      "new": 0,
-      "error": ""
-    },
-    {
-      "name": "USAJOBS San Antonio",
-      "type": "usajobs",
-      "ok": true,
-      "fetched": 3,
-      "matched": 3,
-      "new": 0,
-      "error": ""
-    },
-    {
       "name": "USAJOBS Remote",
       "type": "usajobs",
       "ok": true,
-      "fetched": 1,
-      "matched": 1,
+      "fetched": 0,
+      "matched": 0,
       "new": 0,
       "error": ""
     },
@@ -63,17 +63,17 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 163 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 164 jobs on board"
     },
     {
       "name": "USAA",
       "type": "workday",
       "ok": true,
       "fetched": 160,
-      "matched": 1,
+      "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 196 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 198 jobs on board"
     },
     {
       "name": "Colorado State University",
@@ -83,7 +83,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd12.myworkdaysite.com; 310 jobs on board"
+      "detail": "via wd12.myworkdaysite.com; 312 jobs on board"
     },
     {
       "name": "M&T Bank (early career)",
@@ -93,17 +93,17 @@
       "matched": 12,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 96 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 95 jobs on board"
     },
     {
       "name": "Motorola Solutions",
       "type": "workday",
       "ok": true,
       "fetched": 218,
-      "matched": 7,
+      "matched": 6,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 75 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 71 jobs on board"
     },
     {
       "name": "Proofpoint",
@@ -113,33 +113,33 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 122 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 127 jobs on board"
     },
     {
       "name": "Zayo",
       "type": "workday",
       "ok": true,
-      "fetched": 199,
+      "fetched": 200,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 212 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 210 jobs on board"
     },
     {
       "name": "Intermountain Health",
       "type": "workday",
       "ok": true,
-      "fetched": 157,
+      "fetched": 142,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd108.myworkdaysite.com; 1157 jobs on board"
+      "detail": "via wd108.myworkdaysite.com; 1149 jobs on board"
     },
     {
       "name": "PwC",
       "type": "workday",
       "ok": true,
-      "fetched": 101,
+      "fetched": 102,
       "matched": 2,
       "new": 0,
       "error": "",
@@ -149,8 +149,8 @@
       "name": "CrowdStrike",
       "type": "workday",
       "ok": true,
-      "fetched": 92,
-      "matched": 2,
+      "fetched": 90,
+      "matched": 1,
       "new": 0,
       "error": "",
       "detail": "via wd5.myworkdaysite.com; 76 jobs on board"
@@ -169,7 +169,7 @@
       "name": "Habitat Health",
       "type": "greenhouse",
       "ok": true,
-      "fetched": 17,
+      "fetched": 20,
       "matched": 0,
       "new": 0,
       "error": ""
@@ -187,7 +187,7 @@
       "name": "Bluestaq",
       "type": "greenhouse",
       "ok": true,
-      "fetched": 15,
+      "fetched": 16,
       "matched": 0,
       "new": 0,
       "error": ""
@@ -200,7 +200,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/cosprings (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443)",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     {
       "name": "Colorado Springs Utilities",
@@ -240,7 +240,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "HTTP 200, 350 KB, 38 openings listed"
+      "detail": "HTTP 200, 370 KB, 40 openings listed"
     },
     {
       "name": "Cheyenne Mountain D12",
@@ -250,7 +250,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "HTTP 200, 69 KB, 9 openings listed"
+      "detail": "HTTP 200, 74 KB, 10 openings listed"
     },
     {
       "name": "Lewis-Palmer D38",
@@ -300,7 +300,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 204 KB, 65 links, 500 text lines, 0 job links (e.g. ); https://hr.cccs.edu/: HTTP 200, 92 KB, 24 links, 55 text lines, 0 job links (e.g. ); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join a Team That Transforms Lives | Your next opportunity starts here | Search by job title, location, department, category, etc. | "
+      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 204 KB, 65 links, 502 text lines, 0 job links (e.g. ); https://hr.cccs.edu/: HTTP 200, 92 KB, 24 links, 55 text lines, 0 job links (e.g. ); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join a Team That Transforms Lives | Your next opportunity starts here | Search by job title, location, department, category, etc. | "
     },
     {
       "name": "Front Range CC Larimer (CCCS board)",
@@ -310,7 +310,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 204 KB, 65 links, 500 text lines, 2 job links (e.g. Facilities Maintenance Director, English as a Second Language (ESL) Instructor); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join A Team That Transforms Lives | Skip to jobs search results | Category | Search categories | 8 filter options found | Category |"
+      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 204 KB, 65 links, 502 text lines, 5 job links (e.g. Restorative Practices Specialist, Facilities Maintenance Director, Donor Relations & Stewardship Manager); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join A Team That Transforms Lives | Skip to jobs search results | Category | Search categories | 8 filter options found | Category |"
     },
     {
       "name": "Colorado College",
@@ -320,7 +320,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.coloradocollege.edu/jobs/search: HTTP 200, 146 KB, 52 links, 197 text lines, 34 job links (e.g. Associate Director, Student Financial Services Counseling, Read more, Visiting Assistant Professor of Mathematics, Computer Science and Statistics); sample: View All Jobs | Human Resources | My Benefits | Why Colorado College | Applicant Login | Kiosk mode | Ignite Your Passion, Unleash Your Potential | Skip to jobs search results | Clear Filters | Category | Search categories | 11 filter options found |"
+      "detail": "https://jobs.coloradocollege.edu/jobs/search: HTTP 200, 144 KB, 50 links, 191 text lines, 32 job links (e.g. Associate Director, Student Financial Services Counseling, Read more, Visiting Assistant Professor of Mathematics, Computer Science and Statistics); sample: View All Jobs | Human Resources | My Benefits | Why Colorado College | Applicant Login | Kiosk mode | Ignite Your Passion, Unleash Your Potential | Skip to jobs search results | Clear Filters | Category | Search categories | 11 filter options found |"
     }
   ]
 }

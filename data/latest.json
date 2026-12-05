@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:54:23Z",
+  "generated_at": "2026-12-05T11:56:40Z",
   "note": "New entry-level IT matches from the last 14 days. 'baseline' = already open when the poller started watching that source. 'last_seen' = last run the posting was still listed.",
   "jobs": [
     {
@@ -18,7 +18,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "usajobs:894682900",
@@ -36,7 +36,7 @@
       "posted": "2026-12-02",
       "posted_label": "Opened 2026-12-02, closes 2026-12-08",
       "extra": "NH-3 · fed-transition, fed-competitive, fed-excepted, land, mspouse, vet",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "taleo:cu.taleo.net:41123",
@@ -54,7 +54,7 @@
       "posted": null,
       "posted_label": "Sep 24, 2026",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:mtb/Campus:R92529",
@@ -69,10 +69,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Enterprise-Resilience-Services_R92529",
-      "posted": "2026-12-03",
-      "posted_label": "Posted 2 Days Ago",
+      "posted": "2026-12-02",
+      "posted_label": "Posted 3 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:mtb/Campus:R91935",
@@ -87,10 +87,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Application-Observability_R91935",
-      "posted": "2026-11-18",
-      "posted_label": "Posted 17 Days Ago",
+      "posted": "2026-11-17",
+      "posted_label": "Posted 18 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:mtb/Campus:R91938",
@@ -105,10 +105,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Capacity-Management_R91938",
-      "posted": "2026-11-18",
-      "posted_label": "Posted 17 Days Ago",
+      "posted": "2026-11-17",
+      "posted_label": "Posted 18 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:mtb/Campus:R92087",
@@ -123,10 +123,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Infrastructure-Automation_R92087",
-      "posted": "2026-11-18",
-      "posted_label": "Posted 17 Days Ago",
+      "posted": "2026-11-17",
+      "posted_label": "Posted 18 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:mtb/Campus:R91554",
@@ -141,10 +141,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Cybersecurity--Encryption-Services-_R91554",
-      "posted": "2026-11-13",
-      "posted_label": "Posted 22 Days Ago",
+      "posted": "2026-11-12",
+      "posted_label": "Posted 23 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:mtb/Campus:R91480",
@@ -159,10 +159,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Cybersecurity--Vulnerability-Risk-Management-_R91480",
-      "posted": "2026-11-13",
-      "posted_label": "Posted 22 Days Ago",
+      "posted": "2026-11-12",
+      "posted_label": "Posted 23 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:mtb/Campus:R91500",
@@ -177,10 +177,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Cybersecurity--Insider-Threat-_R91500",
-      "posted": "2026-11-10",
-      "posted_label": "Posted 25 Days Ago",
+      "posted": "2026-11-09",
+      "posted_label": "Posted 26 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:mtb/Campus:R91770",
@@ -196,9 +196,9 @@
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Operating-Systems-Engineer_R91770",
       "posted": "2026-11-05",
-      "posted_label": "Posted 30 Days Ago",
+      "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:mtb/Campus:R91745",
@@ -214,9 +214,9 @@
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Cloud-Storage---Data-Protection-Engineer_R91745",
       "posted": "2026-11-05",
-      "posted_label": "Posted 30 Days Ago",
+      "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:mtb/Campus:R91458",
@@ -232,9 +232,9 @@
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Cybersecurity--Workforce-Identity---Access-Management-_R91458",
       "posted": "2026-11-05",
-      "posted_label": "Posted 30 Days Ago",
+      "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:mtb/Campus:R91594",
@@ -250,9 +250,9 @@
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Cybersecurity--Cloud-Security-Operations-_R91594",
       "posted": "2026-11-05",
-      "posted_label": "Posted 30 Days Ago",
+      "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:mtb/Campus:R91350",
@@ -270,7 +270,7 @@
       "posted": "2026-11-05",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:pwc/US_Experienced_Careers:774432WD",
@@ -285,10 +285,10 @@
       "area_label": "Buffalo",
       "location": "IL-Chicago; NC-Raleigh; NC-Charlotte; OH-Cincinnati; OH-Cleveland; SC-Columbia; OH-Columbus; TX-Dallas; MD-Baltimore; VA-Richmond; NY-Rochester; IL-Rosemont; CA-Sacramento; MA-Boston; MO-St. Louis; UT-Salt Lake City; TX-San Antonio; CA-San Diego; CA-San Francisco; CA-Silicon Valley; WA-Seattle; SC-Spartanburg; CT-Stamford; FL-Tampa; GA-Atlanta; OH-Toledo; TX-Austin; OK-Tulsa; DC-Washington; CO-Denver; IA-Des Moines; MI-Detroit; FL-Boca Raton; NY-Buffalo; NJ-Florham Park; TX-Fort Worth; NC-Greensboro; CT-Hartford; TX-Houston; MI-Grand Rapids; IN-Indianapolis; CA-Irvine; FL-Jacksonville; MO-Kansas City; NV-Las Vegas; AR-Little Rock; CA-Los Angeles; KY-Louisville; AL-Birmingham; AR-Fayetteville; NY-Melville; FL-Miami; WI-Milwaukee; MN-Minneapolis; VT-Montpelier; TN-Nashville; LA-New Orleans; NY-New York; OK-Oklahoma City; FL-Orlando; PA-Philadelphia; AZ-Phoenix; PA-Pittsburgh; OR-Portland",
       "url": "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/IL-Chicago/Google-Cloud-Engineer--Experienced-Associate_774432WD",
-      "posted": "2026-11-17",
-      "posted_label": "Posted 18 Days Ago",
+      "posted": "2026-11-16",
+      "posted_label": "Posted 19 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:pwc/US_Experienced_Careers:773194WD",
@@ -303,10 +303,10 @@
       "area_label": "Buffalo",
       "location": "IL-Chicago; NC-Raleigh; NC-Charlotte; OH-Cincinnati; OH-Cleveland; SC-Columbia; OH-Columbus; TX-Dallas; MD-Baltimore; VA-Richmond; NY-Rochester; IL-Rosemont; CA-Sacramento; MA-Boston; MO-St. Louis; UT-Salt Lake City; TX-San Antonio; CA-San Diego; CA-San Francisco; CA-Silicon Valley; WA-Seattle; SC-Spartanburg; CT-Stamford; FL-Tampa; GA-Atlanta; OH-Toledo; TX-Austin; OK-Tulsa; DC-Washington; CO-Denver; IA-Des Moines; MI-Detroit; FL-Boca Raton; NY-Buffalo; NJ-Florham Park; TX-Fort Worth; NC-Greensboro; CT-Hartford; TX-Houston; MI-Grand Rapids; IN-Indianapolis; CA-Irvine; FL-Jacksonville; MO-Kansas City; NV-Las Vegas; AR-Little Rock; CA-Los Angeles; KY-Louisville; AL-Birmingham; AR-Fayetteville; NY-Melville; FL-Miami; WI-Milwaukee; MN-Minneapolis; VT-Montpelier; TN-Nashville; LA-New Orleans; NY-New York; OK-Oklahoma City; FL-Orlando; PA-Philadelphia; AZ-Phoenix; PA-Pittsburgh; OR-Portland",
       "url": "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/IL-Chicago/Google-Cloud-Engineer--Experienced-Associate_773194WD",
-      "posted": "2026-11-11",
-      "posted_label": "Posted 24 Days Ago",
+      "posted": "2026-11-10",
+      "posted_label": "Posted 25 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:csusystem/fortcollins_careers:R2026107779",
@@ -324,7 +324,7 @@
       "posted": "2026-11-05",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "usajobs:892681700",
@@ -342,7 +342,7 @@
       "posted": "2026-12-02",
       "posted_label": "Opened 2026-12-02, closes 2026-12-22",
       "extra": "AD-0 · fed-competitive, fed-excepted, public, vet",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "usajobs:894864300",
@@ -360,7 +360,7 @@
       "posted": "2026-12-02",
       "posted_label": "Opened 2026-12-02, closes 2026-12-16",
       "extra": "NF-4 · public",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R70834",
@@ -375,10 +375,10 @@
       "area_label": "San Antonio",
       "location": "San Antonio, TX",
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/San-Antonio-TX/Security-Operations-Center--SOC--Analyst-I_R70834",
-      "posted": "2026-12-03",
-      "posted_label": "Posted 2 Days Ago",
+      "posted": "2026-12-02",
+      "posted_label": "Posted 3 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R69854",
@@ -393,10 +393,10 @@
       "area_label": "San Antonio",
       "location": "San Antonio, TX",
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/San-Antonio-TX/Security-Operations-Center--SOC--Analyst-I--Night-Shift-_R69854",
-      "posted": "2026-11-19",
-      "posted_label": "Posted 16 Days Ago",
+      "posted": "2026-11-18",
+      "posted_label": "Posted 17 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R70696",
@@ -411,10 +411,10 @@
       "area_label": "Remote",
       "location": "Texas Remote Work",
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Texas-Remote-Work/Field-Engineer---DFW_R70696",
-      "posted": "2026-11-20",
-      "posted_label": "Posted 15 Days Ago",
+      "posted": "2026-11-19",
+      "posted_label": "Posted 16 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R63977",
@@ -429,10 +429,10 @@
       "area_label": "Remote",
       "location": "Colorado Remote Work, More...",
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Colorado-Remote-Work/Field-Engineer---Emergency-Call-Handling_R63977",
-      "posted": "2026-12-02",
-      "posted_label": "Posted 3 Days Ago",
+      "posted": "2026-12-01",
+      "posted_label": "Posted 4 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R70233",
@@ -450,7 +450,7 @@
       "posted": "2026-11-05",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R70315",
@@ -465,10 +465,10 @@
       "area_label": "Remote",
       "location": "New York Remote Work",
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/New-York-Remote-Work/Network-Engineer---Eastern-Region---US-Remote_R70315",
-      "posted": "2026-12-01",
-      "posted_label": "Posted 4 Days Ago",
+      "posted": "2026-11-30",
+      "posted_label": "Posted 5 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     },
     {
       "uid": "wd:crowdstrike/crowdstrikecareers:R30535",
@@ -483,10 +483,10 @@
       "area_label": "Remote",
       "location": "USA - Remote",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Incident-Response-Consultant--Remote-_R30535",
-      "posted": "2026-12-04",
-      "posted_label": "Posted Yesterday",
+      "posted": "2026-12-03",
+      "posted_label": "Posted 2 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-05T02:54:23Z"
+      "last_seen": "2026-12-05T11:56:40Z"
     }
   ]
 }

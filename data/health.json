@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:50:18Z",
+  "generated_at": "2026-12-05T02:54:23Z",
   "sources": [
     {
       "name": "USAJOBS Colorado Springs",
@@ -63,17 +63,17 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 159 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 168 jobs on board"
     },
     {
       "name": "USAA",
       "type": "workday",
       "ok": true,
-      "fetched": 160,
+      "fetched": 180,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 209 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 215 jobs on board"
     },
     {
       "name": "Colorado State University",
@@ -83,7 +83,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd12.myworkdaysite.com; 315 jobs on board"
+      "detail": "via wd12.myworkdaysite.com; 317 jobs on board"
     },
     {
       "name": "M&T Bank (early career)",
@@ -93,7 +93,7 @@
       "matched": 12,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 90 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 91 jobs on board"
     },
     {
       "name": "Motorola Solutions",
@@ -113,7 +113,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 127 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 126 jobs on board"
     },
     {
       "name": "Zayo",
@@ -123,17 +123,17 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 210 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 211 jobs on board"
     },
     {
       "name": "Intermountain Health",
       "type": "workday",
       "ok": true,
-      "fetched": 168,
+      "fetched": 160,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd108.myworkdaysite.com; 1191 jobs on board"
+      "detail": "via wd108.myworkdaysite.com; 1222 jobs on board"
     },
     {
       "name": "PwC",
@@ -149,7 +149,7 @@
       "name": "CrowdStrike",
       "type": "workday",
       "ok": true,
-      "fetched": 87,
+      "fetched": 86,
       "matched": 1,
       "new": 0,
       "error": "",
@@ -187,7 +187,7 @@
       "name": "Bluestaq",
       "type": "greenhouse",
       "ok": true,
-      "fetched": 15,
+      "fetched": 14,
       "matched": 0,
       "new": 0,
       "error": ""
@@ -208,7 +208,7 @@
       "ok": true,
       "fetched": 1,
       "matched": 1,
-      "new": 1,
+      "new": 0,
       "error": "",
       "detail": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/searchResults?org=CSU&c: HTTP 200, 96 KB, 32 links, 97 text lines, 20 job links (e.g. Apprenticeship - Utility Service Specialist, View, Electrical Engineer (Early Career)); sample: New Search | Login Page | Search Results | Set a Job Alert | At least one search criteria is required to create a job alert. | Positions Matched | Sort by: | Working Title | Job Type | Location | Pay Range | Ascending | Descending | Apprenticeship - "
     },
@@ -220,7 +220,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "HTTP 200, 586 KB, 73 openings listed"
+      "detail": "HTTP 200, 577 KB, 72 openings listed"
     },
     {
       "name": "Harrison D2",

@@ -344,7 +344,7 @@ sources:
   # obtain" or "clearable" is fine; "active Secret/TS required" is not (yet).
   # Big national boards: the poller reads the newest postings plus a "Colorado Springs"
   # search and keeps jobs in your areas (Schriever, Peterson, Fort Carson count as COS).
-  # Boards marked "unconfirmed" are best guesses; check data/health.json after a run.
+  # Not added: CACI (JavaScript-only board), BAE Systems (Denver-area sites). SAIC, Jacobs: board address unconfirmed (marked below).
   - name: Northrop Grumman (defense)
     employer: Northrop Grumman
     url: https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site
@@ -380,7 +380,7 @@ sources:
     max_pages: 6
     software: true
     extra: "Check clearance: OK if 'ability to obtain'"
-  - name: SAIC (defense)
+  - name: SAIC (defense)          # unconfirmed
     employer: SAIC
     url: https://saic.wd1.myworkdayjobs.com/saic
     search: ["", "Colorado Springs"]
@@ -401,20 +401,6 @@ sources:
     max_pages: 6
     software: true
     extra: "Check clearance: OK if 'ability to obtain'"
-  - name: MITRE (defense)
-    employer: MITRE
-    url: https://mitre.wd5.myworkdayjobs.com/MITRE
-    search: ["", "Colorado Springs"]
-    max_pages: 6
-    software: true
-    extra: "Check clearance: OK if 'ability to obtain'"
-  - name: BAE Systems (defense)
-    employer: BAE Systems
-    url: https://baesystems.wd1.myworkdayjobs.com/BAE_Systems_External_Career_Site
-    search: ["", "Colorado Springs"]
-    max_pages: 6
-    software: true
-    extra: "Check clearance: OK if 'ability to obtain'"
   - name: Parsons (defense)
     employer: Parsons
     url: https://parsons.wd5.myworkdayjobs.com/Search
@@ -422,23 +408,16 @@ sources:
     max_pages: 6
     software: true
     extra: "Check clearance: OK if 'ability to obtain'"
-  - name: Jacobs (defense)
+  - name: Jacobs (defense)        # unconfirmed
     employer: Jacobs
     url: https://jacobs.wd1.myworkdayjobs.com/External
     search: ["", "Colorado Springs"]
     max_pages: 6
     software: true
     extra: "Check clearance: OK if 'ability to obtain'"
-  - name: Peraton (defense)        # unconfirmed
-    employer: Peraton
-    url: https://peraton.wd1.myworkdayjobs.com/Peraton_Careers
-    search: ["", "Colorado Springs"]
-    max_pages: 6
-    software: true
-    extra: "Check clearance: OK if 'ability to obtain'"
-  - name: Amentum (defense)        # unconfirmed
+  - name: Amentum (defense)
     employer: Amentum
-    url: https://amentum.wd1.myworkdayjobs.com/Amentum_Careers
+    url: https://pae.wd1.myworkdayjobs.com/Amentum_Careers
     search: ["", "Colorado Springs"]
     max_pages: 6
     software: true
@@ -446,26 +425,6 @@ sources:
   - name: Torch Technologies (defense)
     employer: Torch Technologies
     url: https://starfish.wd501.myworkdayjobs.com/Careers
-    software: true
-    extra: "Check clearance: OK if 'ability to obtain'"
-  - name: Sierra Space (defense)   # unconfirmed
-    employer: Sierra Space
-    url: https://sierraspace.wd1.myworkdayjobs.com/SierraSpaceCareers
-    software: true
-    extra: "Check clearance: OK if 'ability to obtain'"
-  - name: Aerospace Corp (defense) # unconfirmed
-    employer: The Aerospace Corporation
-    url: https://aerospace.wd5.myworkdayjobs.com/External
-    software: true
-    extra: "Check clearance: OK if 'ability to obtain'"
-  - name: V2X (defense)            # unconfirmed
-    employer: V2X
-    url: https://v2x.wd1.myworkdayjobs.com/V2X
-    software: true
-    extra: "Check clearance: OK if 'ability to obtain'"
-  - name: Kratos (defense)         # unconfirmed
-    employer: Kratos
-    url: https://kratosdefense.wd1.myworkdayjobs.com/KratosCareers
     software: true
     extra: "Check clearance: OK if 'ability to obtain'"
   - name: Trace3 (defense)
@@ -476,7 +435,10 @@ sources:
   - name: Lockheed Martin (defense)
     employer: Lockheed Martin
     type: page
-    url: https://www.lockheedmartinjobs.com/search-jobs/Colorado%20Springs%2C%20CO
+    url: https://www.lockheedmartinjobs.com/location/colorado-springs-jobs/694/6252001-5417618-5417598/4
+    urls:
+      - https://www.lockheedmartinjobs.com/location/colorado-springs-jobs/694/6252001-5417618-5417598/4
+      - https://www.lockheedmartinjobs.com/search-jobs/Colorado%20Springs%2C%20CO/694/1
     link_pattern: '/job/colorado-springs/'
     area: cos
     software: true
@@ -493,6 +455,9 @@ sources:
     employer: Serco
     type: page
     url: https://careers-sercous.icims.com/jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1
+    urls:
+      - https://careers-sercous.icims.com/jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1
+      - https://careers-sercous.icims.com/jobs/search?pr=0&searchRelation=keyword_all&searchKeyword=Colorado%20Springs&in_iframe=1
     link_pattern: '/jobs/\d+/'
     area: cos
     software: true
@@ -513,4 +478,20 @@ sources:
     area: cos
     software: true
     extra: "Check clearance: OK if 'ability to obtain'"
+  - name: MITRE (defense)
+    employer: MITRE
+    type: page
+    url: https://jobs.mitre.org/colorado-springs-co/jobs/
+    link_pattern: '/colorado-springs-co/[^/]+/[0-9A-F]{32}/job'
+    area: cos
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: Peraton (defense)
+    employer: Peraton
+    type: page
+    url: https://careers-peraton.icims.com/jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1
+    link_pattern: '/jobs/\d+/'
+    area: cos
+    software: true
+    extra: "Keyword search: confirm it's in Colorado Springs. Check clearance."
   # CACI (caci.eightfold.ai) builds its job list with JavaScript, so the poller can't read it; the Claude run covers it by search.

@@ -260,7 +260,7 @@ def fetch_workday(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[di
     # Workday's myworkdayjobs.com front door rate-limits cloud servers (HTTP 429), while the
     # same API on wdN.myworkdaysite.com answers. Try that first, then the usual address.
     first_body = {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": searches[0]}
-    api, headers, first, last_err = None, {}, None, None
+    api, headers, first, errs = None, {}, None, []
     for cand_api, referer in workday_api_candidates(src["url"]):
         h = {"Accept": "application/json", "Content-Type": "application/json",
              "Origin": f"https://{urlparse(cand_api).netloc}", "Referer": referer}
@@ -269,9 +269,11 @@ def fetch_workday(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[di
             api, headers = cand_api, h
             break
         except requests.RequestException as e:
-            last_err = e
+            code = getattr(getattr(e, "response", None), "status_code", None)
+            errs.append(f"{urlparse(cand_api).netloc}: {code or type(e).__name__}")
     if api is None:
-        raise last_err  # type: ignore[misc]
+        # e.g. "wd1.myworkdaysite.com: 404; x.wd1.myworkdayjobs.com: 429" -> 404 means the board address is wrong
+        raise requests.RequestException("; ".join(errs))
     src["_diag"] = f"via {urlparse(api).netloc}; {first.get('total', '?')} jobs on board"
     seen, out = set(), []
     for term in searches:

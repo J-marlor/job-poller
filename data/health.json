@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:14:38Z",
+  "generated_at": "2026-12-06T17:19:46Z",
   "sources": [
     {
       "name": "Northrop Grumman (defense)",
@@ -9,7 +9,7 @@
       "matched": 3,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 3565 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 3564 jobs on board"
     },
     {
       "name": "RTX / Raytheon (defense)",
@@ -58,8 +58,8 @@
       "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://saic.wd1.myworkdayjobs.com/wday/cxs/saic/saic/jobs",
-      "consecutive_failures": 1
+      "error": "RequestException: wd1.myworkdaysite.com: 422; saic.wd1.myworkdayjobs.com: 422",
+      "consecutive_failures": 2
     },
     {
       "name": "GDIT (defense)",
@@ -82,26 +82,6 @@
       "detail": "via wd5.myworkdaysite.com; 896 jobs on board"
     },
     {
-      "name": "MITRE (defense)",
-      "type": "workday",
-      "ok": true,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "",
-      "detail": "via wd5.myworkdaysite.com; 0 jobs on board"
-    },
-    {
-      "name": "BAE Systems (defense)",
-      "type": "workday",
-      "ok": false,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://baesystems.wd1.myworkdayjobs.com/wday/cxs/baesystems/BAE_Systems_External_Career_Site/jobs",
-      "consecutive_failures": 1
-    },
-    {
       "name": "Parsons (defense)",
       "type": "workday",
       "ok": true,
@@ -118,28 +98,18 @@
       "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jacobs.wd1.myworkdayjobs.com/wday/cxs/jacobs/External/jobs",
-      "consecutive_failures": 1
-    },
-    {
-      "name": "Peraton (defense)",
-      "type": "workday",
-      "ok": false,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://peraton.wd1.myworkdayjobs.com/wday/cxs/peraton/Peraton_Careers/jobs",
-      "consecutive_failures": 1
+      "error": "RequestException: wd1.myworkdaysite.com: 422; jacobs.wd1.myworkdayjobs.com: 429",
+      "consecutive_failures": 2
     },
     {
       "name": "Amentum (defense)",
       "type": "workday",
-      "ok": false,
-      "fetched": 0,
-      "matched": 0,
+      "ok": true,
+      "fetched": 129,
+      "matched": 1,
       "new": 0,
-      "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://amentum.wd1.myworkdayjobs.com/wday/cxs/amentum/Amentum_Careers/jobs",
-      "consecutive_failures": 1
+      "error": "",
+      "detail": "via wd1.myworkdaysite.com; 2768 jobs on board"
     },
     {
       "name": "Torch Technologies (defense)",
@@ -150,46 +120,6 @@
       "new": 0,
       "error": "",
       "detail": "via wd501.myworkdaysite.com; 173 jobs on board"
-    },
-    {
-      "name": "Sierra Space (defense)",
-      "type": "workday",
-      "ok": false,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "HTTPError: 404 Client Error: Not Found for url: https://sierraspace.wd1.myworkdayjobs.com/wday/cxs/sierraspace/SierraSpaceCareers/jobs",
-      "consecutive_failures": 1
-    },
-    {
-      "name": "Aerospace Corp (defense)",
-      "type": "workday",
-      "ok": false,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aerospace.wd5.myworkdayjobs.com/wday/cxs/aerospace/External/jobs",
-      "consecutive_failures": 1
-    },
-    {
-      "name": "V2X (defense)",
-      "type": "workday",
-      "ok": false,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://v2x.wd1.myworkdayjobs.com/wday/cxs/v2x/V2X/jobs",
-      "consecutive_failures": 1
-    },
-    {
-      "name": "Kratos (defense)",
-      "type": "workday",
-      "ok": false,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://kratosdefense.wd1.myworkdayjobs.com/wday/cxs/kratosdefense/KratosCareers/jobs",
-      "consecutive_failures": 1
     },
     {
       "name": "Trace3 (defense)",
@@ -208,7 +138,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://www.lockheedmartinjobs.com/search-jobs/Colorado%20Springs%2C%2: HTTP 200, 62 KB, 248 links, 181 text lines, 0 job links (e.g. ); sample: Who we are What we do News Careers Investors Suppliers | Global Activity | United States | English | Global Activity | Featured | Global Presence, Local Impact | Australia | English | English Français | Denmark | English Danish | Germany | English De"
+      "detail": "https://www.lockheedmartinjobs.com/location/colorado-springs-jobs/694/: HTTP 200, 62 KB, 248 links, 181 text lines, 0 job links (e.g. ); https://www.lockheedmartinjobs.com/search-jobs/Colorado%20Springs%2C%2: HTTP 200, 62 KB, 248 links, 181 text lines, 0 job links (e.g. ); sample: Who we are What we do News Careers Investors Suppliers | Global Activity | United States | English | Global Activity | Featured | Global Presence, Local Impact | Australia | English | English Français | Denmark | English Danish | Germany | English De"
     },
     {
       "name": "L3Harris (defense)",
@@ -227,8 +157,8 @@
       "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": "HTTPError: 404 Client Error: Not Found for url: https://careers-sercous.icims.com/jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1",
-      "consecutive_failures": 1
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://careers-sercous.icims.com/jobs/search?pr=0&searchRelation=keyword_all&searchKeyword=Colorado%20Springs&in_iframe=1",
+      "consecutive_failures": 2
     },
     {
       "name": "Apogee Engineering (defense)",
@@ -249,6 +179,26 @@
       "new": 0,
       "error": "",
       "detail": "https://careers-entarian.icims.com/jobs/search?ss=1&searchKeyword=Colo: HTTP 200, 32 KB, 6 links, 140 text lines, 1 job links (e.g. Title NOC Technician); sample: Please Enable Cookies to Continue | Welcome page | Returning Candidate? | Log back in! | Job Listings | Use this form to perform another job search | The system cannot access your location for 1 of 2 reasons: | Start your job search here | Category |"
+    },
+    {
+      "name": "MITRE (defense)",
+      "type": "page",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "https://jobs.mitre.org/colorado-springs-co/jobs/: HTTP 202, 0 KB, 0 links, 0 text lines, 0 job links (e.g. ); sample: "
+    },
+    {
+      "name": "Peraton (defense)",
+      "type": "page",
+      "ok": true,
+      "fetched": 2,
+      "matched": 2,
+      "new": 0,
+      "error": "",
+      "detail": "https://careers-peraton.icims.com/jobs/search?ss=1&searchKeyword=Color: HTTP 200, 76 KB, 26 links, 553 text lines, 20 job links (e.g. External Job Posting Title Inspector, External Job Posting Title SITEC - PC Technician - Colorado Springs, CO, External Job Posting Title Platform Engineer (AWS)); sample: Please Enable Cookies to Continue | Welcome page | Returning candidate? | Log back in! | Job Listings | Click here to view telework/hybrid opportunities. | Click here for full remote opportunities. | Use this form to perform another job search | The "
     }
   ]
 }

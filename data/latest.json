@@ -1,7 +1,61 @@
 {
-  "generated_at": "2026-12-06T17:14:38Z",
+  "generated_at": "2026-12-06T17:19:46Z",
   "note": "New entry-level IT matches from the last 14 days. 'baseline' = already open when the poller started watching that source. 'last_seen' = last run the posting was still listed.",
   "jobs": [
+    {
+      "uid": "wd:pae/Amentum_Careers:R0176571",
+      "first_seen": "2026-12-06T17:19:46Z",
+      "baseline": true,
+      "source": "Amentum (defense)",
+      "employer": "Amentum",
+      "title": "Telecommunications Technician - NISSC - CMSFS",
+      "category": "network",
+      "category_label": "Network",
+      "area": "cos",
+      "area_label": "Colorado Springs",
+      "location": "US-CO-Colorado Springs",
+      "url": "https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-CO-Colorado-Springs/Telecommunications-Technician---NISSC---CMSFS_R0176571",
+      "posted": "2026-12-01",
+      "posted_label": "Posted 5 Days Ago",
+      "extra": "Check clearance: OK if 'ability to obtain'",
+      "last_seen": "2026-12-06T17:19:46Z"
+    },
+    {
+      "uid": "pg:6f7aef14eb99e792",
+      "first_seen": "2026-12-06T17:19:46Z",
+      "baseline": true,
+      "source": "Peraton (defense)",
+      "employer": "Peraton",
+      "title": "External Job Posting Title SITEC - PC Technician - Colorado Springs, CO",
+      "category": "helpdesk",
+      "category_label": "Help desk / IT support",
+      "area": "cos",
+      "area_label": "Colorado Springs",
+      "location": "Colorado Springs",
+      "url": "https://careers-peraton.icims.com/jobs/173620/sitec---pc-technician---colorado-springs%2c-co/job?in_iframe=1",
+      "posted": null,
+      "posted_label": "",
+      "extra": "Keyword search: confirm it's in Colorado Springs. Check clearance.",
+      "last_seen": "2026-12-06T17:19:46Z"
+    },
+    {
+      "uid": "pg:12f024c0cb5bc114",
+      "first_seen": "2026-12-06T17:19:46Z",
+      "baseline": true,
+      "source": "Peraton (defense)",
+      "employer": "Peraton",
+      "title": "External Job Posting Title Cyber Operations/Offensive Cyber Planning",
+      "category": "soc",
+      "category_label": "SOC / security",
+      "area": "cos",
+      "area_label": "Colorado Springs",
+      "location": "Colorado Springs",
+      "url": "https://careers-peraton.icims.com/jobs/170284/cyber-operations-offensive-cyber-planning/job?in_iframe=1",
+      "posted": null,
+      "posted_label": "",
+      "extra": "Keyword search: confirm it's in Colorado Springs. Check clearance.",
+      "last_seen": "2026-12-06T17:19:46Z"
+    },
     {
       "uid": "wd:ngc/Northrop_Grumman_External_Site:R10257389",
       "first_seen": "2026-12-06T17:14:38Z",
@@ -18,7 +72,7 @@
       "posted": "2026-11-16",
       "posted_label": "Posted 20 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "wd:ngc/Northrop_Grumman_External_Site:R10260816",
@@ -36,7 +90,7 @@
       "posted": "2026-11-16",
       "posted_label": "Posted 20 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "wd:ngc/Northrop_Grumman_External_Site:R10260505",
@@ -54,7 +108,7 @@
       "posted": "2026-11-16",
       "posted_label": "Posted 20 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "wd:boeing/EXTERNAL_CAREERS:JR2026530221",
@@ -72,7 +126,7 @@
       "posted": "2026-12-02",
       "posted_label": "Posted 4 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "wd:bah/BAH_Jobs:R0251731",
@@ -90,7 +144,7 @@
       "posted": "2026-11-06",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "wd:bah/BAH_Jobs:R0247470",
@@ -108,7 +162,7 @@
       "posted": "2026-11-12",
       "posted_label": "Posted 24 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "wd:bah/BAH_Jobs:R0249863",
@@ -126,7 +180,7 @@
       "posted": "2026-11-06",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "wd:bah/BAH_Jobs:R0251755",
@@ -144,7 +198,7 @@
       "posted": "2026-11-06",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ232104-1",
@@ -162,7 +216,7 @@
       "posted": "2026-12-02",
       "posted_label": "Posted 4 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ232274-1",
@@ -180,7 +234,7 @@
       "posted": "2026-12-02",
       "posted_label": "Posted 4 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ233294-1",
@@ -198,7 +252,7 @@
       "posted": "2026-12-04",
       "posted_label": "Posted 2 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ224143-1",
@@ -216,7 +270,7 @@
       "posted": "2026-12-02",
       "posted_label": "Posted 4 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ233480-1",
@@ -234,7 +288,7 @@
       "posted": "2026-12-05",
       "posted_label": "Posted Yesterday",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ228330-1",
@@ -252,7 +306,7 @@
       "posted": "2026-12-02",
       "posted_label": "Posted 4 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ222120-1",
@@ -270,7 +324,7 @@
       "posted": "2026-12-02",
       "posted_label": "Posted 4 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "wd:starfish/Careers:R2267",
@@ -288,7 +342,7 @@
       "posted": "2026-12-04",
       "posted_label": "Posted 2 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "gh:trace3:8282501",
@@ -306,7 +360,7 @@
       "posted": "2026-10-14",
       "posted_label": "Posted 2026-10-14",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "pg:584cbad77580c52e",
@@ -324,7 +378,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "pg:d23ed53acf462f96",
@@ -342,7 +396,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "pg:9a5f4147d5b10d26",
@@ -360,7 +414,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "pg:74c2c5e368505971",
@@ -702,7 +756,7 @@
       "posted": "2026-12-04",
       "posted_label": "Posted 2 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "wd:bah/BAH_Jobs:R0249152",
@@ -720,7 +774,7 @@
       "posted": "2026-12-04",
       "posted_label": "Posted 2 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "wd:bah/BAH_Jobs:R0249402",
@@ -738,7 +792,7 @@
       "posted": "2026-12-04",
       "posted_label": "Posted 2 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     },
     {
       "uid": "usajobs:892681700",
@@ -918,7 +972,7 @@
       "posted": "2026-12-03",
       "posted_label": "Posted 2026-12-03",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-06T17:14:38Z"
+      "last_seen": "2026-12-06T17:19:46Z"
     }
   ]
 }

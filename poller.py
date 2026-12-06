@@ -542,7 +542,10 @@ def fetch_page(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]
         absu = urljoin(base, href) if real_link else board
         clean = urlunparse(urlparse(absu)._replace(fragment=""))
         seen_titles.add(text.lower())
-        out.append({"uid": f"pg:{sha(clean, text)}", "title": text, "location": "", "remote": False,
+        # iCIMS lists read "Title Network Engineer" / "External Job Posting Title ..."; drop the label
+        # from the title shown (the uid keeps the raw text so already-seen jobs don't re-alert).
+        shown = re.sub(r"^(external job posting )?title\s+", "", text, flags=re.I)
+        out.append({"uid": f"pg:{sha(clean, text)}", "title": shown, "location": "", "remote": False,
                     "url": clean, "posted_label": ""})
     if not pat and src.get("text_lines", True):
         for text in scan.texts:

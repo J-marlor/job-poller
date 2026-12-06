@@ -97,7 +97,7 @@ def test_run_uses_software_flag(tmp_path, monkeypatch):
 
 def test_defense_sources_flagged():
     defense = [s for s in CFG["sources"] if "(defense)" in s["name"]]
-    assert len(defense) >= 20
+    assert len(defense) >= 15
     assert all(s.get("software") for s in defense)
 
 
@@ -344,3 +344,14 @@ def test_alert_cap_digest(tmp_path, monkeypatch):
     res = poller.run(cfg, tmp_path, FakeHttp(routes(more, [], [])), n)
     assert len(res["alerts"]) == 4
     assert len(n.sent) == 3 and n.sent[-1]["title"] == "+2 more new matches"
+
+
+def test_icims_title_label_is_stripped(monkeypatch):
+    html = '<a href="/jobs/123/x/job">Title Network Engineer</a><a href="/jobs/124/y/job">External Job Posting Title SITEC - PC Technician</a>'
+    class R:
+        status_code, text = 200, html
+    class H:
+        def get(self, url, **kw): return R()
+    src = {"name": "t", "type": "page", "url": "https://x.icims.com/jobs/search", "link_pattern": r"/jobs/\d+/"}
+    titles = [j["title"] for j in poller.fetch_page(H(), src, M, CFG)]
+    assert titles == ["Network Engineer", "SITEC - PC Technician"]

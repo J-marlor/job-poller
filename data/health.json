@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:20:51Z",
+  "generated_at": "2026-12-06T11:52:35Z",
   "sources": [
     {
       "name": "USAJOBS Colorado Springs",
@@ -73,7 +73,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 207 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 200 jobs on board"
     },
     {
       "name": "Colorado State University",
@@ -83,7 +83,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd12.myworkdaysite.com; 312 jobs on board"
+      "detail": "via wd12.myworkdaysite.com; 311 jobs on board"
     },
     {
       "name": "M&T Bank (early career)",
@@ -129,11 +129,11 @@
       "name": "Intermountain Health",
       "type": "workday",
       "ok": true,
-      "fetched": 162,
+      "fetched": 163,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd108.myworkdaysite.com; 1180 jobs on board"
+      "detail": "via wd108.myworkdaysite.com; 1165 jobs on board"
     },
     {
       "name": "PwC",
@@ -200,7 +200,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 79 KB, 30 links, 230 text lines, 20 job links (e.g. Senior Maintenance Technician – Parks, Rec & Cultural Services, Finance Technician I - Payroll & Pension, Inspector I or II); sample: Job Postings found | Senior Maintenance Technician – Parks, Rec & Cultural Services | Recreation and Cultural Services - City of Colorado Springs, CO | Classified - Full Time | $25.87 - $31.06 Hourly | Division: Parks, Rec & Cultural Svc | Posted 3 d"
+      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 79 KB, 30 links, 232 text lines, 20 job links (e.g. Photo Enforcement Technician, Senior Maintenance Technician – Parks, Rec & Cultural Services, Finance Technician I - Payroll & Pension); sample: Job Postings found | Photo Enforcement Technician | Police Department - City of Colorado Springs, CO | Classified - Full Time | $26.19 - $31.44 Hourly | Category: Law Enforcement / Investigative / Criminology | Division: Colorado Springs Police Depar"
     },
     {
       "name": "Colorado Springs Utilities",

@@ -1,326 +1,254 @@
 {
-  "generated_at": "2026-12-06T11:52:35Z",
+  "generated_at": "2026-12-06T17:14:38Z",
   "sources": [
     {
-      "name": "USAJOBS Colorado Springs",
-      "type": "usajobs",
+      "name": "Northrop Grumman (defense)",
+      "type": "workday",
       "ok": true,
-      "fetched": 1,
+      "fetched": 198,
+      "matched": 3,
+      "new": 0,
+      "error": "",
+      "detail": "via wd1.myworkdaysite.com; 3565 jobs on board"
+    },
+    {
+      "name": "RTX / Raytheon (defense)",
+      "type": "workday",
+      "ok": true,
+      "fetched": 126,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "via wd5.myworkdaysite.com; 3785 jobs on board"
+    },
+    {
+      "name": "Boeing (defense)",
+      "type": "workday",
+      "ok": true,
+      "fetched": 135,
       "matched": 1,
       "new": 0,
-      "error": ""
+      "error": "",
+      "detail": "via wd1.myworkdaysite.com; 762 jobs on board"
     },
     {
-      "name": "USAJOBS Buffalo",
-      "type": "usajobs",
+      "name": "Booz Allen (defense)",
+      "type": "workday",
+      "ok": true,
+      "fetched": 157,
+      "matched": 7,
+      "new": 0,
+      "error": "",
+      "detail": "via wd1.myworkdaysite.com; 2000 jobs on board"
+    },
+    {
+      "name": "Leidos (defense)",
+      "type": "workday",
+      "ok": true,
+      "fetched": 158,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "via wd5.myworkdaysite.com; 2000 jobs on board"
+    },
+    {
+      "name": "SAIC (defense)",
+      "type": "workday",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://saic.wd1.myworkdayjobs.com/wday/cxs/saic/saic/jobs",
+      "consecutive_failures": 1
+    },
+    {
+      "name": "GDIT (defense)",
+      "type": "workday",
+      "ok": true,
+      "fetched": 142,
+      "matched": 7,
+      "new": 0,
+      "error": "",
+      "detail": "via wd5.myworkdaysite.com; 1358 jobs on board"
+    },
+    {
+      "name": "KBR (defense)",
+      "type": "workday",
+      "ok": true,
+      "fetched": 126,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "via wd5.myworkdaysite.com; 896 jobs on board"
+    },
+    {
+      "name": "MITRE (defense)",
+      "type": "workday",
       "ok": true,
       "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": ""
+      "error": "",
+      "detail": "via wd5.myworkdaysite.com; 0 jobs on board"
     },
     {
-      "name": "USAJOBS Fort Collins",
-      "type": "usajobs",
-      "ok": true,
+      "name": "BAE Systems (defense)",
+      "type": "workday",
+      "ok": false,
       "fetched": 0,
       "matched": 0,
+      "new": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://baesystems.wd1.myworkdayjobs.com/wday/cxs/baesystems/BAE_Systems_External_Career_Site/jobs",
+      "consecutive_failures": 1
+    },
+    {
+      "name": "Parsons (defense)",
+      "type": "workday",
+      "ok": true,
+      "fetched": 136,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "via wd5.myworkdaysite.com; 1826 jobs on board"
+    },
+    {
+      "name": "Jacobs (defense)",
+      "type": "workday",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jacobs.wd1.myworkdayjobs.com/wday/cxs/jacobs/External/jobs",
+      "consecutive_failures": 1
+    },
+    {
+      "name": "Peraton (defense)",
+      "type": "workday",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://peraton.wd1.myworkdayjobs.com/wday/cxs/peraton/Peraton_Careers/jobs",
+      "consecutive_failures": 1
+    },
+    {
+      "name": "Amentum (defense)",
+      "type": "workday",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://amentum.wd1.myworkdayjobs.com/wday/cxs/amentum/Amentum_Careers/jobs",
+      "consecutive_failures": 1
+    },
+    {
+      "name": "Torch Technologies (defense)",
+      "type": "workday",
+      "ok": true,
+      "fetched": 120,
+      "matched": 1,
+      "new": 0,
+      "error": "",
+      "detail": "via wd501.myworkdaysite.com; 173 jobs on board"
+    },
+    {
+      "name": "Sierra Space (defense)",
+      "type": "workday",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://sierraspace.wd1.myworkdayjobs.com/wday/cxs/sierraspace/SierraSpaceCareers/jobs",
+      "consecutive_failures": 1
+    },
+    {
+      "name": "Aerospace Corp (defense)",
+      "type": "workday",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aerospace.wd5.myworkdayjobs.com/wday/cxs/aerospace/External/jobs",
+      "consecutive_failures": 1
+    },
+    {
+      "name": "V2X (defense)",
+      "type": "workday",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://v2x.wd1.myworkdayjobs.com/wday/cxs/v2x/V2X/jobs",
+      "consecutive_failures": 1
+    },
+    {
+      "name": "Kratos (defense)",
+      "type": "workday",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://kratosdefense.wd1.myworkdayjobs.com/wday/cxs/kratosdefense/KratosCareers/jobs",
+      "consecutive_failures": 1
+    },
+    {
+      "name": "Trace3 (defense)",
+      "type": "greenhouse",
+      "ok": true,
+      "fetched": 100,
+      "matched": 2,
       "new": 0,
       "error": ""
     },
     {
-      "name": "USAJOBS Helena",
-      "type": "usajobs",
+      "name": "Lockheed Martin (defense)",
+      "type": "page",
       "ok": true,
       "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": ""
+      "error": "",
+      "detail": "https://www.lockheedmartinjobs.com/search-jobs/Colorado%20Springs%2C%2: HTTP 200, 62 KB, 248 links, 181 text lines, 0 job links (e.g. ); sample: Who we are What we do News Careers Investors Suppliers | Global Activity | United States | English | Global Activity | Featured | Global Presence, Local Impact | Australia | English | English Français | Denmark | English Danish | Germany | English De"
     },
     {
-      "name": "USAJOBS San Antonio",
-      "type": "usajobs",
+      "name": "L3Harris (defense)",
+      "type": "page",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "https://careers.l3harris.com/en/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 105 KB, 60 links, 359 text lines, 14 job links (e.g. Associate, Systems Engineering (Colorado Springs, CO) Engineering|New, Grads Colorado Springs, CO, Senior Specialist, Systems Engineer (Colorado Springs, CO) Engineering Colorado Springs, CO, Senior Specialist, Systems Engineer (Colorado Springs, CO) Engineering Colorado Springs, CO); sample: Skip to main content Skip to Search Results Skip to Search Filters | L3Harris | Search L3Harris.com | Search L3Harris | Portals | English | Français | United States | English | All Jobs | Working Here | Life at L3Harris | Working at L3Harris | Benefi"
+    },
+    {
+      "name": "Serco (defense)",
+      "type": "page",
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://careers-sercous.icims.com/jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1",
+      "consecutive_failures": 1
+    },
+    {
+      "name": "Apogee Engineering (defense)",
+      "type": "page",
       "ok": true,
       "fetched": 2,
       "matched": 2,
       "new": 0,
-      "error": ""
-    },
-    {
-      "name": "USAJOBS Remote",
-      "type": "usajobs",
-      "ok": true,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": ""
-    },
-    {
-      "name": "Academy District 20",
-      "type": "workday",
-      "ok": true,
-      "fetched": 80,
-      "matched": 0,
-      "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 168 jobs on board"
+      "detail": "https://careers-apogeeusa.icims.com/jobs/search?ss=1&searchKeyword=Col: HTTP 200, 36 KB, 7 links, 177 text lines, 4 job links (e.g. Title Network Engineer, Title Systems Engineer, Title C-SSE Commercial Watch Office Analysts); sample: Please Enable Cookies to Continue | Returning Candidate? | Log back in! | Job Listings | Use this form to perform another job search | The system cannot access your location for 1 of 2 reasons: | Start your job search here | All Keywords | Any Keywor"
     },
     {
-      "name": "USAA",
-      "type": "workday",
-      "ok": true,
-      "fetched": 160,
-      "matched": 0,
-      "new": 0,
-      "error": "",
-      "detail": "via wd1.myworkdaysite.com; 200 jobs on board"
-    },
-    {
-      "name": "Colorado State University",
-      "type": "workday",
-      "ok": true,
-      "fetched": 140,
-      "matched": 1,
-      "new": 0,
-      "error": "",
-      "detail": "via wd12.myworkdaysite.com; 311 jobs on board"
-    },
-    {
-      "name": "M&T Bank (early career)",
-      "type": "workday",
-      "ok": true,
-      "fetched": 80,
-      "matched": 12,
-      "new": 0,
-      "error": "",
-      "detail": "via wd5.myworkdaysite.com; 91 jobs on board"
-    },
-    {
-      "name": "Motorola Solutions",
-      "type": "workday",
-      "ok": true,
-      "fetched": 218,
-      "matched": 6,
-      "new": 0,
-      "error": "",
-      "detail": "via wd5.myworkdaysite.com; 71 jobs on board"
-    },
-    {
-      "name": "Proofpoint",
-      "type": "workday",
-      "ok": true,
-      "fetched": 100,
-      "matched": 0,
-      "new": 0,
-      "error": "",
-      "detail": "via wd5.myworkdaysite.com; 126 jobs on board"
-    },
-    {
-      "name": "Zayo",
-      "type": "workday",
-      "ok": true,
-      "fetched": 180,
-      "matched": 0,
-      "new": 0,
-      "error": "",
-      "detail": "via wd1.myworkdaysite.com; 211 jobs on board"
-    },
-    {
-      "name": "Intermountain Health",
-      "type": "workday",
-      "ok": true,
-      "fetched": 163,
-      "matched": 0,
-      "new": 0,
-      "error": "",
-      "detail": "via wd108.myworkdaysite.com; 1165 jobs on board"
-    },
-    {
-      "name": "PwC",
-      "type": "workday",
-      "ok": true,
-      "fetched": 104,
-      "matched": 2,
-      "new": 0,
-      "error": "",
-      "detail": "via wd3.myworkdaysite.com; 0 jobs on board"
-    },
-    {
-      "name": "CrowdStrike",
-      "type": "workday",
-      "ok": true,
-      "fetched": 86,
-      "matched": 1,
-      "new": 0,
-      "error": "",
-      "detail": "via wd5.myworkdaysite.com; 71 jobs on board"
-    },
-    {
-      "name": "Ent Credit Union",
-      "type": "smartrecruiters",
-      "ok": true,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "",
-      "detail": "0 jobs on board"
-    },
-    {
-      "name": "Habitat Health",
-      "type": "greenhouse",
-      "ok": true,
-      "fetched": 23,
-      "matched": 0,
-      "new": 0,
-      "error": ""
-    },
-    {
-      "name": "Telnyx",
-      "type": "greenhouse",
-      "ok": true,
-      "fetched": 57,
-      "matched": 0,
-      "new": 0,
-      "error": ""
-    },
-    {
-      "name": "Bluestaq",
-      "type": "greenhouse",
-      "ok": true,
-      "fetched": 14,
-      "matched": 0,
-      "new": 0,
-      "error": ""
-    },
-    {
-      "name": "City of Colorado Springs",
-      "type": "page",
-      "ok": true,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "",
-      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 79 KB, 30 links, 232 text lines, 20 job links (e.g. Photo Enforcement Technician, Senior Maintenance Technician – Parks, Rec & Cultural Services, Finance Technician I - Payroll & Pension); sample: Job Postings found | Photo Enforcement Technician | Police Department - City of Colorado Springs, CO | Classified - Full Time | $26.19 - $31.44 Hourly | Category: Law Enforcement / Investigative / Criminology | Division: Colorado Springs Police Depar"
-    },
-    {
-      "name": "Colorado Springs Utilities",
+      "name": "Entarian (defense)",
       "type": "page",
       "ok": true,
       "fetched": 1,
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/searchResults?org=CSU&c: HTTP 200, 96 KB, 32 links, 97 text lines, 20 job links (e.g. Apprenticeship - Utility Service Specialist, View, Electrical Engineer (Early Career)); sample: New Search | Login Page | Search Results | Set a Job Alert | At least one search criteria is required to create a job alert. | Positions Matched | Sort by: | Working Title | Job Type | Location | Pay Range | Ascending | Descending | Apprenticeship - "
-    },
-    {
-      "name": "Falcon D49",
-      "type": "applitrack",
-      "ok": true,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "",
-      "detail": "HTTP 200, 577 KB, 72 openings listed"
-    },
-    {
-      "name": "Harrison D2",
-      "type": "applitrack",
-      "ok": true,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "",
-      "detail": "HTTP 200, 457 KB, 55 openings listed"
-    },
-    {
-      "name": "Fountain-Fort Carson D8",
-      "type": "applitrack",
-      "ok": true,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "",
-      "detail": "HTTP 200, 371 KB, 40 openings listed"
-    },
-    {
-      "name": "Cheyenne Mountain D12",
-      "type": "applitrack",
-      "ok": true,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "",
-      "detail": "HTTP 200, 74 KB, 10 openings listed"
-    },
-    {
-      "name": "Lewis-Palmer D38",
-      "type": "applitrack",
-      "ok": true,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "",
-      "detail": "HTTP 200, 147 KB, 20 openings listed"
-    },
-    {
-      "name": "Manitou Springs D14",
-      "type": "applitrack",
-      "ok": true,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "",
-      "detail": "HTTP 200, 144 KB, 9 openings listed"
-    },
-    {
-      "name": "Pikes Peak BOCES",
-      "type": "applitrack",
-      "ok": true,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "",
-      "detail": "HTTP 200, 91 KB, 5 openings listed"
-    },
-    {
-      "name": "UCCS (CU Careers)",
-      "type": "taleo",
-      "ok": true,
-      "fetched": 96,
-      "matched": 1,
-      "new": 0,
-      "error": "",
-      "detail": "101 jobs in search"
-    },
-    {
-      "name": "Pikes Peak State College (CCCS board)",
-      "type": "page",
-      "ok": true,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "",
-      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 203 KB, 65 links, 501 text lines, 0 job links (e.g. ); https://hr.cccs.edu/: HTTP 200, 92 KB, 24 links, 55 text lines, 0 job links (e.g. ); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join a Team That Transforms Lives | Your next opportunity starts here | Search by job title, location, department, category, etc. | "
-    },
-    {
-      "name": "Front Range CC Larimer (CCCS board)",
-      "type": "page",
-      "ok": true,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "",
-      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 203 KB, 65 links, 501 text lines, 5 job links (e.g. Behavioral Health Instructor, Restorative Practices Specialist, Facilities Maintenance Director); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join A Team That Transforms Lives | Skip to jobs search results | Category | Search categories | 8 filter options found | Category |"
-    },
-    {
-      "name": "Colorado College",
-      "type": "page",
-      "ok": true,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "",
-      "detail": "https://jobs.coloradocollege.edu/jobs/search: HTTP 200, 140 KB, 48 links, 184 text lines, 30 job links (e.g. Associate Director, Student Financial Services Counseling, Read more, Visiting Assistant Professor of Mathematics, Computer Science and Statistics); sample: View All Jobs | Human Resources | My Benefits | Why Colorado College | Applicant Login | Kiosk mode | Ignite Your Passion, Unleash Your Potential | Skip to jobs search results | Clear Filters | Category | Search categories | 11 filter options found |"
+      "detail": "https://careers-entarian.icims.com/jobs/search?ss=1&searchKeyword=Colo: HTTP 200, 32 KB, 6 links, 140 text lines, 1 job links (e.g. Title NOC Technician); sample: Please Enable Cookies to Continue | Welcome page | Returning Candidate? | Log back in! | Job Listings | Use this form to perform another job search | The system cannot access your location for 1 of 2 reasons: | Start your job search here | Category |"
     }
   ]
 }

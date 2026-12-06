@@ -49,7 +49,31 @@
     "usajobs:894864300": "2026-12-03",
     "wd:mtb/Campus:R92529": "2026-12-03",
     "wd:motorolasolutions/Careers:R70834": "2026-12-03",
-    "pg:74c2c5e368505971": "2026-12-04"
+    "pg:74c2c5e368505971": "2026-12-04",
+    "wd:ngc/Northrop_Grumman_External_Site:R10257389": "2026-12-06",
+    "wd:ngc/Northrop_Grumman_External_Site:R10260816": "2026-12-06",
+    "wd:ngc/Northrop_Grumman_External_Site:R10260505": "2026-12-06",
+    "wd:boeing/EXTERNAL_CAREERS:JR2026530221": "2026-12-06",
+    "wd:bah/BAH_Jobs:R0254826-1": "2026-12-06",
+    "wd:bah/BAH_Jobs:R0249152": "2026-12-06",
+    "wd:bah/BAH_Jobs:R0249402": "2026-12-06",
+    "wd:bah/BAH_Jobs:R0251731": "2026-12-06",
+    "wd:bah/BAH_Jobs:R0247470": "2026-12-06",
+    "wd:bah/BAH_Jobs:R0249863": "2026-12-06",
+    "wd:bah/BAH_Jobs:R0251755": "2026-12-06",
+    "wd:gdit/External_Career_Site:RQ232104-1": "2026-12-06",
+    "wd:gdit/External_Career_Site:RQ232274-1": "2026-12-06",
+    "wd:gdit/External_Career_Site:RQ233294-1": "2026-12-06",
+    "wd:gdit/External_Career_Site:RQ224143-1": "2026-12-06",
+    "wd:gdit/External_Career_Site:RQ233480-1": "2026-12-06",
+    "wd:gdit/External_Career_Site:RQ228330-1": "2026-12-06",
+    "wd:gdit/External_Career_Site:RQ222120-1": "2026-12-06",
+    "wd:starfish/Careers:R2267": "2026-12-06",
+    "gh:trace3:8444460": "2026-12-06",
+    "gh:trace3:8282501": "2026-12-06",
+    "pg:584cbad77580c52e": "2026-12-06",
+    "pg:d23ed53acf462f96": "2026-12-06",
+    "pg:9a5f4147d5b10d26": "2026-12-06"
   },
   "sources": {
     "USAJOBS Colorado Springs": {
@@ -225,6 +249,121 @@
       "initialized": true,
       "fails": 0,
       "last_ok": "2026-12-06T11:52:35Z"
+    },
+    "Northrop Grumman (defense)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-06T17:14:38Z"
+    },
+    "RTX / Raytheon (defense)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-06T17:14:38Z"
+    },
+    "Boeing (defense)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-06T17:14:38Z"
+    },
+    "Booz Allen (defense)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-06T17:14:38Z"
+    },
+    "Leidos (defense)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-06T17:14:38Z"
+    },
+    "SAIC (defense)": {
+      "initialized": false,
+      "fails": 1
+    },
+    "GDIT (defense)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-06T17:14:38Z"
+    },
+    "KBR (defense)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-06T17:14:38Z"
+    },
+    "MITRE (defense)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-06T17:14:38Z"
+    },
+    "BAE Systems (defense)": {
+      "initialized": false,
+      "fails": 1
+    },
+    "Parsons (defense)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-06T17:14:38Z"
+    },
+    "Jacobs (defense)": {
+      "initialized": false,
+      "fails": 1
+    },
+    "Peraton (defense)": {
+      "initialized": false,
+      "fails": 1
+    },
+    "Amentum (defense)": {
+      "initialized": false,
+      "fails": 1
+    },
+    "Torch Technologies (defense)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-06T17:14:38Z"
+    },
+    "Sierra Space (defense)": {
+      "initialized": false,
+      "fails": 1
+    },
+    "Aerospace Corp (defense)": {
+      "initialized": false,
+      "fails": 1
+    },
+    "V2X (defense)": {
+      "initialized": false,
+      "fails": 1
+    },
+    "Kratos (defense)": {
+      "initialized": false,
+      "fails": 1
+    },
+    "Trace3 (defense)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-06T17:14:38Z"
+    },
+    "Lockheed Martin (defense)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-06T17:14:38Z"
+    },
+    "L3Harris (defense)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-06T17:14:38Z"
+    },
+    "Serco (defense)": {
+      "initialized": false,
+      "fails": 1
+    },
+    "Apogee Engineering (defense)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-06T17:14:38Z"
+    },
+    "Entarian (defense)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-06T17:14:38Z"
     }
   },
   "started": true

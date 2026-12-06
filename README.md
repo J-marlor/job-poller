@@ -4,6 +4,7 @@ A free, hourly checker for new entry-level IT postings. It runs on GitHub Action
 
 - **Areas** (in priority order): Colorado Springs, Buffalo, Fort Collins/Loveland, Helena, San Antonio, remote, then Denver metro (low priority).
 - **Titles**: help desk, NOC, network, SOC, OT/SCADA, data center, cloud, access/GRC, sysadmin, field tech and IT analyst. Senior, Level III, manager, intern, software, clinical and other off-target titles are skipped.
+- **Colorado Springs defense contractors** (Northrop, RTX, Boeing, Booz Allen, Leidos, SAIC, GDIT, Lockheed, L3Harris and more; see the end of `config.yaml`): same IT titles, plus **entry-level software** titles (Associate / Junior / Entry / I). These are marked `software: true`. Most need a clearance: "ability to obtain" is fine, "active clearance required" is not.
 - **Freshness**: you only get an alert the first time a posting appears, and only if it is 3 days old or less (when the board shows a date).
 - **Cost**: free. A public repo gets unlimited GitHub Actions minutes, and ntfy.sh is free.
 

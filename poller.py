@@ -144,6 +144,10 @@ class Matcher:
             (name, [re.compile(p, re.I) for p in pats]) for name, pats in t["include"].items()
         ]
         self.exclude = [re.compile(p, re.I) for p in t.get("exclude", [])]
+        # Software titles are skipped everywhere except sources marked `software: true`
+        # (clearable defense contractors), where entry-level ones match the "software" category.
+        self.software_exclude = [re.compile(p, re.I) for p in t.get("software_exclude", [])]
+        self.software_include = [re.compile(p, re.I) for p in t.get("software_include", [])]
         self.level2 = re.compile(t.get("level2", r"$^"), re.I)
         self.level2_ok = set(t.get("level2_allowed_in", ["helpdesk"]))
         self.areas = []
@@ -169,15 +173,22 @@ class Matcher:
         t = re.sub(r"\bi\s*(/|-|or)\s*ii\b", "i", t)
         return t
 
-    def category(self, title: str) -> str | None:
+    def category(self, title: str, software: bool = False) -> str | None:
         t = self._clean_title(title)
         if any(p.search(t) for p in self.exclude):
+            return None
+        is_software = any(p.search(t) for p in self.software_exclude)
+        if is_software and not software:
             return None
         for name, pats in self.categories:
             if any(p.search(t) for p in pats):
                 if self.level2.search(t) and name not in self.level2_ok:
                     return None
                 return name
+        if software and any(p.search(t) for p in self.software_include):
+            if self.level2.search(t):
+                return None
+            return "software"
         return None
 
     def area(self, location: str, remote: bool = False) -> str | None:
@@ -285,7 +296,7 @@ def fetch_workday(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[di
                 location = p.get("locationsText") or ""
                 remote = "remote" in (p.get("remoteType") or "").lower()
                 # Multi-location jobs only say "3 Locations": look up the detail, but only for title matches.
-                if re.fullmatch(r"\d+\s+locations?", location.strip(), re.I) and matcher.category(title):
+                if re.fullmatch(r"\d+\s+locations?", location.strip(), re.I) and matcher.category(title, bool(src.get("software"))):
                     try:
                         info = http.get(f"{api}{path}", headers=headers).json().get("jobPostingInfo", {})
                         locs = [info.get("location") or ""] + list(info.get("additionalLocations") or [])
@@ -523,7 +534,7 @@ def fetch_page(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]
             continue
         if pat and not pat.search(href):
             continue
-        if not matcher.category(text):
+        if not matcher.category(text, bool(src.get("software"))):
             continue
         real_link = href and not href.lower().startswith(("javascript:", "mailto:", "#"))
         absu = urljoin(base, href) if real_link else board
@@ -535,7 +546,7 @@ def fetch_page(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]
         for text in scan.texts:
             if not (4 <= len(text) <= 120) or text.lower() in seen_titles:
                 continue
-            if not matcher.category(text):
+            if not matcher.category(text, bool(src.get("software"))):
                 continue
             seen_titles.add(text.lower())
             out.append({"uid": f"pg:{sha(src['name'], text.lower())}", "title": text, "location": "",
@@ -720,7 +731,7 @@ def run(cfg: dict, data_dir: Path, http: Http, notifier: Notifier, only: str | N
         baseline = not sst.get("initialized")
         for job in jobs:
             title = norm(job.get("title"))
-            cat = matcher.category(title)
+            cat = matcher.category(title, bool(src.get("software")))
             if not cat and src.get("title_filter", True) is False:
                 cat = src.get("default_category", "itanalyst")
             if not cat:
@@ -752,7 +763,7 @@ def run(cfg: dict, data_dir: Path, http: Http, notifier: Notifier, only: str | N
                     (today - dt.timedelta(days=job["posted_days_ago"])).isoformat()
                     if job.get("posted_days_ago") is not None else None),
                 "posted_label": job.get("posted_label", ""),
-                "extra": job.get("extra", ""),
+                "extra": job.get("extra") or src.get("extra", ""),
                 "last_seen": iso(now),
             })
             latest[uid] = entry

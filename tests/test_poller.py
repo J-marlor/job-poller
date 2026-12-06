@@ -61,6 +61,46 @@ def test_title_rejects(title):
     assert M.category(title) is None
 
 
+@pytest.mark.parametrize("title,cat", [
+    ("Junior Software Engineer - Colorado Springs", "software"),
+    ("Software Engineer Associate - Secret Clearance", "software"),
+    ("Early Career Software Developer", "software"),
+    ("Software Engineer I", "software"),
+    ("Entry Level Software Developer", "software"),
+    ("Help Desk Technician", "helpdesk"),                 # IT titles still match on defense boards
+    ("Software Engineer II", None),                       # level 2 skipped
+    ("Senior Software Engineer", None),
+    ("Software Engineer", None),                          # no entry-level word
+    ("Principal Software Architect", None),
+    ("Software Test Engineer I", None),                   # test engineering stays excluded
+])
+def test_software_titles_on_defense_boards(title, cat):
+    assert M.category(title, software=True) == cat
+
+
+def test_software_titles_still_skipped_elsewhere():
+    assert M.category("Junior Software Engineer") is None
+    assert M.category("Software Engineer I") is None
+
+
+def test_run_uses_software_flag(tmp_path, monkeypatch):
+    jobs = [{"uid": "x:1", "title": "Junior Software Engineer", "location": "Colorado Springs, CO", "url": "u"}]
+    monkeypatch.setitem(poller.FETCHERS, "fake", lambda *a: [dict(j) for j in jobs])
+    cfg = copy.deepcopy(CFG)
+    cfg["sources"] = [{"name": "A (defense)", "type": "fake", "software": True, "extra": "Check clearance"},
+                      {"name": "B", "type": "fake"}]
+    res = poller.run(cfg, tmp_path, None, poller.Notifier(None, dry_run=True), dry_run=True)
+    got = {e["source"]: e for e in res["latest"]}
+    assert set(got) == {"A (defense)"}
+    assert got["A (defense)"]["category"] == "software" and got["A (defense)"]["extra"] == "Check clearance"
+
+
+def test_defense_sources_flagged():
+    defense = [s for s in CFG["sources"] if "(defense)" in s["name"]]
+    assert len(defense) >= 20
+    assert all(s.get("software") for s in defense)
+
+
 @pytest.mark.parametrize("loc,remote,area", [
     ("Colorado Springs, CO", False, "cos"),
     ("Peterson SFB, Colorado", False, "cos"),

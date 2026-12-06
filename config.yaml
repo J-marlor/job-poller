@@ -79,6 +79,7 @@ titles:
     field: Field tech
     helpdesk: Help desk / IT support
     itanalyst: IT analyst / specialist
+    software: Software (entry, clearable)
   # Checked in this order; the first category that matches wins.
   include:
     soc:
@@ -156,7 +157,7 @@ titles:
     - '\b(senior|sr\.?|lead|principal|staff|chief|head|director|manager|mgr|supervisor|supervisory|superintendent|vp|vice president|architect|executive)\b'
     - '\b(iii|iv|level ?(3|4)|tier ?(3|iii)|l3)\b'
     - '\b(intern|interns|internship|co-?op|student|summer)\b'
-    - 'software (engineer|developer)|\bdeveloper\b|programmer|full ?stack|front ?end|back ?end|\bqa\b|quality assurance|test engineer|data scientist|data engineer|machine learning'
+    - '\bqa\b|quality assurance|test engineer|data scientist|data engineer|machine learning'
     - '\bsales\b|account (executive|manager)|business development|recruiter|marketing'
     - 'nurse|\brn\b|\blpn\b|physician|therapist|pharmac|surgical|sterile|patient|medical assistant|radiolog|sonograph|ultrasound|phlebotom|laborator|\blab\b|dental|veterinar|clinical|imaging tech'
     - 'hvac|electrician|electrical (technician|engineer)|plumb|mechanic|automotive|diesel|welder|machinist|maintenance (technician|tech|worker)|facilities (technician|maintenance)|custodian|janitor|grounds'
@@ -168,6 +169,13 @@ titles:
     - 'lineworker|lineman|line worker|substation|meter (technician|reader)|plant operator|system operator|water operator'
     - 'security (officer|guard)|police|corrections|loss prevention'
     - 'building (systems|automation|engineer)|\bfire\b|alarm|avionics|radar|weapons|aircraft|elevator|irrigation'
+  # Software titles: skipped on every board EXCEPT sources marked `software: true`
+  # (the Colorado Springs defense contractors). There, only entry-level ones alert.
+  software_exclude:
+    - 'software (engineer|developer)|\bdeveloper\b|programmer|full ?stack|front ?end|back ?end'
+  software_include:
+    # a software word AND an entry-level word (associate, junior, entry, new grad, "I", "1"...)
+    - '^(?=.*\b(software|developers?|programmers?|devsecops|full ?stack)\b)(?=.*\b(associate|junior|jr|entry|early[- ]career|new grad|graduate|apprentice|i|1|level ?(1|i))\b)'
   # "II" / "Level 2" / "Tier 2" titles are skipped except in these categories (you take Tier 2 only when it accepts 0 years).
   level2: '\b(ii|level ?(2|ii)|tier ?(2|ii)|l2)\b|(technician|specialist|analyst|administrator|engineer|tech) 2\b'
   level2_allowed_in: [helpdesk]
@@ -329,3 +337,180 @@ sources:
     link_pattern: '/jobs/[a-z0-9-]{8,}'
     area: cos
   # Colorado Technical University: its old job site (selectminds) no longer resolves; the Claude morning run covers CTU by search.
+
+  # --- Colorado Springs defense contractors ---
+  # `software: true` lets ENTRY-LEVEL software titles through on these boards only
+  # (Associate / Junior / Entry / I / 1). Most of these need a clearance: "ability to
+  # obtain" or "clearable" is fine; "active Secret/TS required" is not (yet).
+  # Big national boards: the poller reads the newest postings plus a "Colorado Springs"
+  # search and keeps jobs in your areas (Schriever, Peterson, Fort Carson count as COS).
+  # Boards marked "unconfirmed" are best guesses; check data/health.json after a run.
+  - name: Northrop Grumman (defense)
+    employer: Northrop Grumman
+    url: https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site
+    search: ["", "Colorado Springs"]
+    max_pages: 6
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: RTX / Raytheon (defense)
+    employer: RTX (Raytheon)
+    url: https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway
+    search: ["", "Colorado Springs"]
+    max_pages: 6
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: Boeing (defense)
+    employer: Boeing
+    url: https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS
+    search: ["", "Colorado Springs"]
+    max_pages: 6
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: Booz Allen (defense)
+    employer: Booz Allen Hamilton
+    url: https://bah.wd1.myworkdayjobs.com/BAH_Jobs
+    search: ["", "Colorado Springs"]
+    max_pages: 6
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: Leidos (defense)
+    employer: Leidos
+    url: https://leidos.wd5.myworkdayjobs.com/External
+    search: ["", "Colorado Springs"]
+    max_pages: 6
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: SAIC (defense)
+    employer: SAIC
+    url: https://saic.wd1.myworkdayjobs.com/saic
+    search: ["", "Colorado Springs"]
+    max_pages: 6
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: GDIT (defense)
+    employer: GDIT
+    url: https://gdit.wd5.myworkdayjobs.com/External_Career_Site
+    search: ["", "Colorado Springs"]
+    max_pages: 6
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: KBR (defense)
+    employer: KBR
+    url: https://kbr.wd5.myworkdayjobs.com/KBR_Careers
+    search: ["", "Colorado Springs"]
+    max_pages: 6
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: MITRE (defense)
+    employer: MITRE
+    url: https://mitre.wd5.myworkdayjobs.com/MITRE
+    search: ["", "Colorado Springs"]
+    max_pages: 6
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: BAE Systems (defense)
+    employer: BAE Systems
+    url: https://baesystems.wd1.myworkdayjobs.com/BAE_Systems_External_Career_Site
+    search: ["", "Colorado Springs"]
+    max_pages: 6
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: Parsons (defense)
+    employer: Parsons
+    url: https://parsons.wd5.myworkdayjobs.com/Search
+    search: ["", "Colorado Springs"]
+    max_pages: 6
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: Jacobs (defense)
+    employer: Jacobs
+    url: https://jacobs.wd1.myworkdayjobs.com/External
+    search: ["", "Colorado Springs"]
+    max_pages: 6
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: Peraton (defense)        # unconfirmed
+    employer: Peraton
+    url: https://peraton.wd1.myworkdayjobs.com/Peraton_Careers
+    search: ["", "Colorado Springs"]
+    max_pages: 6
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: Amentum (defense)        # unconfirmed
+    employer: Amentum
+    url: https://amentum.wd1.myworkdayjobs.com/Amentum_Careers
+    search: ["", "Colorado Springs"]
+    max_pages: 6
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: Torch Technologies (defense)
+    employer: Torch Technologies
+    url: https://starfish.wd501.myworkdayjobs.com/Careers
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: Sierra Space (defense)   # unconfirmed
+    employer: Sierra Space
+    url: https://sierraspace.wd1.myworkdayjobs.com/SierraSpaceCareers
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: Aerospace Corp (defense) # unconfirmed
+    employer: The Aerospace Corporation
+    url: https://aerospace.wd5.myworkdayjobs.com/External
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: V2X (defense)            # unconfirmed
+    employer: V2X
+    url: https://v2x.wd1.myworkdayjobs.com/V2X
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: Kratos (defense)         # unconfirmed
+    employer: Kratos
+    url: https://kratosdefense.wd1.myworkdayjobs.com/KratosCareers
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: Trace3 (defense)
+    employer: Trace3
+    url: https://job-boards.greenhouse.io/trace3
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: Lockheed Martin (defense)
+    employer: Lockheed Martin
+    type: page
+    url: https://www.lockheedmartinjobs.com/search-jobs/Colorado%20Springs%2C%20CO
+    link_pattern: '/job/colorado-springs/'
+    area: cos
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: L3Harris (defense)
+    employer: L3Harris
+    type: page
+    url: https://careers.l3harris.com/en/search-jobs/Colorado%20Springs%2C%20CO
+    link_pattern: '/job/colorado-springs/'
+    area: cos
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: Serco (defense)
+    employer: Serco
+    type: page
+    url: https://careers-sercous.icims.com/jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1
+    link_pattern: '/jobs/\d+/'
+    area: cos
+    software: true
+    extra: "Keyword search: confirm it's in Colorado Springs. Check clearance."
+  - name: Apogee Engineering (defense)
+    employer: Apogee Engineering
+    type: page
+    url: https://careers-apogeeusa.icims.com/jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1
+    link_pattern: '/jobs/\d+/'
+    area: cos
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: Entarian (defense)
+    employer: Entarian
+    type: page
+    url: https://careers-entarian.icims.com/jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1
+    link_pattern: '/jobs/\d+/'
+    area: cos
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  # CACI (caci.eightfold.ai) builds its job list with JavaScript, so the poller can't read it; the Claude run covers it by search.

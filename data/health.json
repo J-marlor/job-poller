@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:29:47Z",
+  "generated_at": "2026-12-07T02:33:09Z",
   "sources": [
     {
       "name": "USAJOBS Colorado Springs",
@@ -73,7 +73,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 200 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 201 jobs on board"
     },
     {
       "name": "Colorado State University",
@@ -195,12 +195,12 @@
     {
       "name": "City of Colorado Springs",
       "type": "page",
-      "ok": true,
+      "ok": false,
       "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": "",
-      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 79 KB, 30 links, 232 text lines, 20 job links (e.g. Photo Enforcement Technician, Senior Maintenance Technician – Parks, Rec & Cultural Services, Finance Technician I - Payroll & Pension); sample: Job Postings found | Photo Enforcement Technician | Police Department - City of Colorado Springs, CO | Classified - Full Time | $26.19 - $31.44 Hourly | Category: Law Enforcement / Investigative / Criminology | Division: Colorado Springs Police Depar"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/cosprings (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443)",
+      "consecutive_failures": 1
     },
     {
       "name": "Colorado Springs Utilities",
@@ -330,7 +330,7 @@
       "matched": 3,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 3561 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 3558 jobs on board"
     },
     {
       "name": "RTX / Raytheon (defense)",
@@ -340,7 +340,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 3783 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 3781 jobs on board"
     },
     {
       "name": "Boeing (defense)",
@@ -350,7 +350,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 761 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 759 jobs on board"
     },
     {
       "name": "Booz Allen (defense)",
@@ -410,7 +410,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 2768 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 2766 jobs on board"
     },
     {
       "name": "Torch Technologies (defense)",

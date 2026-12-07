@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:33:09Z",
+  "generated_at": "2026-12-07T13:22:23Z",
   "sources": [
     {
       "name": "USAJOBS Colorado Springs",
@@ -69,11 +69,11 @@
       "name": "USAA",
       "type": "workday",
       "ok": true,
-      "fetched": 160,
+      "fetched": 140,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 201 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 191 jobs on board"
     },
     {
       "name": "Colorado State University",
@@ -83,7 +83,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd12.myworkdaysite.com; 311 jobs on board"
+      "detail": "via wd12.myworkdaysite.com; 307 jobs on board"
     },
     {
       "name": "M&T Bank (early career)",
@@ -113,7 +113,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 126 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 127 jobs on board"
     },
     {
       "name": "Zayo",
@@ -123,17 +123,17 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 211 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 210 jobs on board"
     },
     {
       "name": "Intermountain Health",
       "type": "workday",
       "ok": true,
-      "fetched": 163,
+      "fetched": 157,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd108.myworkdaysite.com; 1165 jobs on board"
+      "detail": "via wd108.myworkdaysite.com; 1127 jobs on board"
     },
     {
       "name": "PwC",
@@ -149,11 +149,11 @@
       "name": "CrowdStrike",
       "type": "workday",
       "ok": true,
-      "fetched": 86,
+      "fetched": 84,
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 71 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 72 jobs on board"
     },
     {
       "name": "Ent Credit Union",
@@ -195,12 +195,12 @@
     {
       "name": "City of Colorado Springs",
       "type": "page",
-      "ok": false,
+      "ok": true,
       "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/cosprings (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443)",
-      "consecutive_failures": 1
+      "error": "",
+      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 79 KB, 30 links, 232 text lines, 20 job links (e.g. Photo Enforcement Technician, Senior Maintenance Technician – Parks, Rec & Cultural Services, Finance Technician I - Payroll & Pension); sample: Job Postings found | Photo Enforcement Technician | Police Department - City of Colorado Springs, CO | Classified - Full Time | $26.19 - $31.44 Hourly | Category: Law Enforcement / Investigative / Criminology | Division: Colorado Springs Police Depar"
     },
     {
       "name": "Colorado Springs Utilities",
@@ -210,7 +210,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/searchResults?org=CSU&c: HTTP 200, 96 KB, 32 links, 97 text lines, 20 job links (e.g. Apprenticeship - Utility Service Specialist, View, Electrical Engineer (Early Career)); sample: New Search | Login Page | Search Results | Set a Job Alert | At least one search criteria is required to create a job alert. | Positions Matched | Sort by: | Working Title | Job Type | Location | Pay Range | Ascending | Descending | Apprenticeship - "
+      "detail": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/searchResults?org=CSU&c: HTTP 200, 92 KB, 29 links, 89 text lines, 18 job links (e.g. Apprenticeship - Utility Service Specialist, View, Electrical Engineer (Early Career)); sample: New Search | Login Page | Search Results | Set a Job Alert | At least one search criteria is required to create a job alert. | Positions Matched | Sort by: | Working Title | Job Type | Location | Pay Range | Ascending | Descending | Apprenticeship - "
     },
     {
       "name": "Falcon D49",
@@ -326,11 +326,11 @@
       "name": "Northrop Grumman (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 198,
+      "fetched": 199,
       "matched": 3,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 3558 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 3536 jobs on board"
     },
     {
       "name": "RTX / Raytheon (defense)",
@@ -340,17 +340,17 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 3781 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 3760 jobs on board"
     },
     {
       "name": "Boeing (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 135,
+      "fetched": 134,
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 759 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 704 jobs on board"
     },
     {
       "name": "Booz Allen (defense)",
@@ -380,7 +380,7 @@
       "matched": 7,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1358 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 1360 jobs on board"
     },
     {
       "name": "KBR (defense)",
@@ -390,7 +390,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 896 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 903 jobs on board"
     },
     {
       "name": "Parsons (defense)",
@@ -400,17 +400,17 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1825 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 1817 jobs on board"
     },
     {
       "name": "Amentum (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 129,
+      "fetched": 130,
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 2766 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 2770 jobs on board"
     },
     {
       "name": "Torch Technologies (defense)",

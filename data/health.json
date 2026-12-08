@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:31:51Z",
+  "generated_at": "2026-12-08T15:29:29Z",
   "sources": [
     {
       "name": "USAJOBS Colorado Springs",
@@ -73,7 +73,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 199 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 189 jobs on board"
     },
     {
       "name": "Colorado State University",
@@ -83,7 +83,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd12.myworkdaysite.com; 311 jobs on board"
+      "detail": "via wd12.myworkdaysite.com; 307 jobs on board"
     },
     {
       "name": "M&T Bank (early career)",
@@ -93,15 +93,15 @@
       "matched": 12,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 92 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 93 jobs on board"
     },
     {
       "name": "Motorola Solutions",
       "type": "workday",
       "ok": true,
-      "fetched": 218,
+      "fetched": 217,
       "matched": 7,
-      "new": 1,
+      "new": 0,
       "error": "",
       "detail": "via wd5.myworkdaysite.com; 68 jobs on board"
     },
@@ -109,7 +109,7 @@
       "name": "Proofpoint",
       "type": "workday",
       "ok": true,
-      "fetched": 100,
+      "fetched": 120,
       "matched": 0,
       "new": 0,
       "error": "",
@@ -123,23 +123,23 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 198 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 200 jobs on board"
     },
     {
       "name": "Intermountain Health",
       "type": "workday",
       "ok": true,
-      "fetched": 169,
+      "fetched": 168,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd108.myworkdaysite.com; 1187 jobs on board"
+      "detail": "via wd108.myworkdaysite.com; 1162 jobs on board"
     },
     {
       "name": "PwC",
       "type": "workday",
       "ok": true,
-      "fetched": 104,
+      "fetched": 103,
       "matched": 2,
       "new": 0,
       "error": "",
@@ -149,11 +149,11 @@
       "name": "CrowdStrike",
       "type": "workday",
       "ok": true,
-      "fetched": 83,
+      "fetched": 84,
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 69 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 71 jobs on board"
     },
     {
       "name": "Ent Credit Union",
@@ -200,7 +200,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 79 KB, 30 links, 234 text lines, 20 job links (e.g. Facilities Manager, Photo Enforcement Technician, Senior Maintenance Technician – Parks, Rec & Cultural Services); sample: Job Postings found | Facilities Manager | Innovation and Sustainability - City of Colorado Springs, CO | At-Will Manager | $95,063.48 - $114,121.83 Annually | Division: Support Services | Posted today | Closes in 2 weeks | Photo Enforcement Technicia"
+      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 79 KB, 30 links, 234 text lines, 20 job links (e.g. Facilities Manager, Photo Enforcement Technician, Senior Maintenance Technician – Parks, Rec & Cultural Services); sample: Job Postings found | Facilities Manager | Innovation and Sustainability - City of Colorado Springs, CO | At-Will Manager | $95,063.48 - $114,121.83 Annually | Division: Support Services | Posted 1 day ago | Closes in 1 week | Photo Enforcement Techni"
     },
     {
       "name": "Colorado Springs Utilities",
@@ -210,7 +210,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/searchResults?org=CSU&c: HTTP 200, 96 KB, 32 links, 97 text lines, 20 job links (e.g. Apprenticeship - Utility Service Specialist, View, Electrical Engineer (Early Career)); sample: New Search | Login Page | Search Results | Set a Job Alert | At least one search criteria is required to create a job alert. | Positions Matched | Sort by: | Working Title | Job Type | Location | Pay Range | Ascending | Descending | Apprenticeship - "
+      "detail": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/searchResults?org=CSU&c: HTTP 200, 92 KB, 29 links, 89 text lines, 18 job links (e.g. Apprenticeship - Utility Service Specialist, View, Electrical Engineer (Early Career)); sample: New Search | Login Page | Search Results | Set a Job Alert | At least one search criteria is required to create a job alert. | Positions Matched | Sort by: | Working Title | Job Type | Location | Pay Range | Ascending | Descending | Apprenticeship - "
     },
     {
       "name": "Falcon D49",
@@ -218,9 +218,9 @@
       "ok": true,
       "fetched": 1,
       "matched": 1,
-      "new": 1,
+      "new": 0,
       "error": "",
-      "detail": "HTTP 200, 584 KB, 73 openings listed"
+      "detail": "HTTP 200, 597 KB, 75 openings listed"
     },
     {
       "name": "Harrison D2",
@@ -230,7 +230,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "HTTP 200, 447 KB, 54 openings listed"
+      "detail": "HTTP 200, 454 KB, 55 openings listed"
     },
     {
       "name": "Fountain-Fort Carson D8",
@@ -300,7 +300,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 204 KB, 65 links, 506 text lines, 0 job links (e.g. ); https://hr.cccs.edu/: HTTP 200, 92 KB, 24 links, 55 text lines, 0 job links (e.g. ); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join a Team That Transforms Lives | Your next opportunity starts here | Search by job title, location, department, category, etc. | "
+      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 203 KB, 65 links, 501 text lines, 0 job links (e.g. ); https://hr.cccs.edu/: HTTP 200, 92 KB, 24 links, 55 text lines, 0 job links (e.g. ); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join a Team That Transforms Lives | Your next opportunity starts here | Search by job title, location, department, category, etc. | "
     },
     {
       "name": "Front Range CC Larimer (CCCS board)",
@@ -310,7 +310,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 204 KB, 65 links, 506 text lines, 6 job links (e.g. Librarian, Behavioral Health Instructor, Restorative Practices Specialist); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join A Team That Transforms Lives | Skip to jobs search results | Category | Search categories | 8 filter options found | Category |"
+      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 203 KB, 65 links, 501 text lines, 6 job links (e.g. Librarian, Behavioral Health Instructor, Restorative Practices Specialist); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join A Team That Transforms Lives | Skip to jobs search results | Category | Search categories | 8 filter options found | Category |"
     },
     {
       "name": "Colorado College",
@@ -330,7 +330,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 3521 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 3514 jobs on board"
     },
     {
       "name": "RTX / Raytheon (defense)",
@@ -340,23 +340,23 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 3677 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 3654 jobs on board"
     },
     {
       "name": "Boeing (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 136,
+      "fetched": 135,
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 771 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 741 jobs on board"
     },
     {
       "name": "Booz Allen (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 158,
+      "fetched": 156,
       "matched": 5,
       "new": 0,
       "error": "",
@@ -380,7 +380,7 @@
       "matched": 7,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1332 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 1337 jobs on board"
     },
     {
       "name": "KBR (defense)",
@@ -390,7 +390,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 905 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 909 jobs on board"
     },
     {
       "name": "Parsons (defense)",
@@ -400,17 +400,17 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1795 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 1800 jobs on board"
     },
     {
       "name": "Amentum (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 132,
+      "fetched": 133,
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 2819 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 2830 jobs on board"
     },
     {
       "name": "Torch Technologies (defense)",
@@ -420,7 +420,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd501.myworkdaysite.com; 173 jobs on board"
+      "detail": "via wd501.myworkdaysite.com; 176 jobs on board"
     },
     {
       "name": "Trace3 (defense)",
@@ -469,7 +469,7 @@
       "matched": 2,
       "new": 0,
       "error": "",
-      "detail": "https://careers-peraton.icims.com/jobs/search?ss=1&searchKeyword=Color: HTTP 200, 76 KB, 26 links, 553 text lines, 20 job links (e.g. External Job Posting Title Inspector, External Job Posting Title SITEC - PC Technician - Colorado Springs, CO, External Job Posting Title Platform Engineer (AWS)); sample: Please Enable Cookies to Continue | Welcome page | Returning candidate? | Log back in! | Job Listings | Click here to view telework/hybrid opportunities. | Click here for full remote opportunities. | Use this form to perform another job search | The "
+      "detail": "https://careers-peraton.icims.com/jobs/search?ss=1&searchKeyword=Color: HTTP 200, 76 KB, 26 links, 551 text lines, 20 job links (e.g. External Job Posting Title Inspector, External Job Posting Title SITEC - PC Technician - Colorado Springs, CO, External Job Posting Title Platform Engineer (AWS)); sample: Please Enable Cookies to Continue | Welcome page | Returning candidate? | Log back in! | Job Listings | Click here to view telework/hybrid opportunities. | Click here for full remote opportunities. | Use this form to perform another job search | The "
     }
   ]
 }

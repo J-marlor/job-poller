@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:15:03Z",
+  "generated_at": "2026-12-10T00:17:44Z",
   "note": "New entry-level IT matches from the last 14 days. 'baseline' = already open when the poller started watching that source. 'last_seen' = last run the posting was still listed.",
   "jobs": [
     {
@@ -18,7 +18,7 @@
       "posted": "2026-11-20",
       "posted_label": "Posted Nov 19",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T00:17:44Z"
     },
     {
       "uid": "ef:caci.com:1443154745252",
@@ -957,6 +957,42 @@
       "last_seen": "2026-12-09T14:51:24Z"
     },
     {
+      "uid": "pg:8676110fd9218c59",
+      "first_seen": "2026-12-10T00:17:44Z",
+      "baseline": true,
+      "source": "Comcast Denver metro (CSU employer)",
+      "employer": "Comcast",
+      "title": "Data Center Critical Infrastructure Engineer Centennial, CO Computer Engineering 12/04/2026",
+      "category": "datacenter",
+      "category_label": "Data center",
+      "area": "den",
+      "area_label": "Denver metro",
+      "location": "Denver metro",
+      "url": "https://jobs.comcast.com/job/centennial/data-center-critical-infrastructure-engineer/45483/98575453568",
+      "posted": null,
+      "posted_label": "",
+      "extra": "Denver metro: check office days.",
+      "last_seen": "2026-12-10T00:17:44Z"
+    },
+    {
+      "uid": "pg:b15f377b61c4f3a4",
+      "first_seen": "2026-12-10T00:17:44Z",
+      "baseline": true,
+      "source": "Comcast Denver metro (CSU employer)",
+      "employer": "Comcast",
+      "title": "Site Reliabilty Engineer Centennial, CO Site Reliability Engineering Computer Engineering 12/08/2026",
+      "category": "cloud",
+      "category_label": "Cloud / DevOps",
+      "area": "den",
+      "area_label": "Denver metro",
+      "location": "Denver metro",
+      "url": "https://jobs.comcast.com/job/centennial/site-reliabilty-engineer/45483/104356209984",
+      "posted": null,
+      "posted_label": "",
+      "extra": "Denver metro: check office days.",
+      "last_seen": "2026-12-10T00:17:44Z"
+    },
+    {
       "uid": "ef:lockheedmartin.com:996478408132",
       "first_seen": "2026-12-10T00:15:03Z",
       "baseline": false,
@@ -972,25 +1008,7 @@
       "posted": "2026-12-10",
       "posted_label": "Posted Dec 09",
       "extra": "Check clearance: OK if 'ability to obtain'. Denver metro: check office days.",
-      "last_seen": "2026-12-10T00:15:03Z"
-    },
-    {
-      "uid": "pg:85e7740017848fd3",
-      "first_seen": "2026-12-10T00:11:45Z",
-      "baseline": true,
-      "source": "United Launch Alliance (CSU employer)",
-      "employer": "United Launch Alliance",
-      "title": "Network Administrator 3",
-      "category": "network",
-      "category_label": "Network",
-      "area": "den",
-      "area_label": "Denver metro",
-      "location": "Denver metro",
-      "url": "https://jobs.ulalaunch.com/job/Centennial-Network-Administrator-3-CO-80112/1420714000/",
-      "posted": null,
-      "posted_label": "",
-      "extra": "Check clearance. Denver metro: check office days.",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T00:17:44Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R71081",

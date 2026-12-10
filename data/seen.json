@@ -80,7 +80,8 @@
     "wd:motorolasolutions/Careers:R71081": "2026-12-08",
     "at:d49:20698": "2026-12-08",
     "wd:pae/Amentum_Careers:R0174101": "2026-12-09",
-    "pg:91b03f6334b32be2": "2026-12-09"
+    "pg:91b03f6334b32be2": "2026-12-09",
+    "pg:85e7740017848fd3": "2026-12-10"
   },
   "sources": {
     "USAJOBS Colorado Springs": {
@@ -373,6 +374,55 @@
       "initialized": true,
       "fails": 0,
       "last_ok": "2026-12-09T14:51:24Z"
+    },
+    "Lockheed Martin Colorado Springs (CSU employer)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-10T00:11:45Z"
+    },
+    "Lockheed Martin Denver metro (CSU employer)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-10T00:11:45Z"
+    },
+    "United Launch Alliance (CSU employer)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-10T00:11:45Z"
+    },
+    "Comcast (CSU employer)": {
+      "initialized": false,
+      "fails": 1
+    },
+    "Charles Schwab (CSU employer)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-10T00:11:45Z"
+    },
+    "HPE Fort Collins (CSU employer)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-10T00:11:45Z"
+    },
+    "HPE Colorado Springs (CSU employer)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-10T00:11:45Z"
+    },
+    "Spectrum Colorado Springs (CSU employer)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-10T00:11:45Z"
+    },
+    "Spectrum Buffalo (CSU employer)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-10T00:11:45Z"
+    },
+    "Spectrum San Antonio (CSU employer)": {
+      "initialized": true,
+      "fails": 0,
+      "last_ok": "2026-12-10T00:11:45Z"
     }
   },
   "started": true

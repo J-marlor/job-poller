@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:51:24Z",
+  "generated_at": "2026-12-10T00:11:45Z",
   "note": "New entry-level IT matches from the last 14 days. 'baseline' = already open when the poller started watching that source. 'last_seen' = last run the posting was still listed.",
   "jobs": [
     {
@@ -901,6 +901,24 @@
       "posted_label": "Posted 6 Days Ago",
       "extra": "",
       "last_seen": "2026-12-09T14:51:24Z"
+    },
+    {
+      "uid": "pg:85e7740017848fd3",
+      "first_seen": "2026-12-10T00:11:45Z",
+      "baseline": true,
+      "source": "United Launch Alliance (CSU employer)",
+      "employer": "United Launch Alliance",
+      "title": "Network Administrator 3",
+      "category": "network",
+      "category_label": "Network",
+      "area": "den",
+      "area_label": "Denver metro",
+      "location": "Denver metro",
+      "url": "https://jobs.ulalaunch.com/job/Centennial-Network-Administrator-3-CO-80112/1420714000/",
+      "posted": null,
+      "posted_label": "",
+      "extra": "Check clearance. Denver metro: check office days.",
+      "last_seen": "2026-12-10T00:11:45Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R71081",

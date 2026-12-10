@@ -382,6 +382,8 @@ def test_csu_employer_sources():
     ("Cyber Systems Security Engineering - E2", False, None),
     ("Cyber Security Engineer Asc - E1", False, "soc"),
     ("Software Engineer Sr Stf - E5", True, None),
+    ("Network Administrator 3", False, None),
+    ("CI/CD Infrastructure Software Engineer 1", True, "software"),
 ])
 def test_lockheed_level_codes(title, software, expected):
     assert M.category(title, software) == expected

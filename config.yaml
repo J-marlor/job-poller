@@ -158,6 +158,7 @@ titles:
   exclude:
     - '\b(senior|sr\.?|lead|principal|staff|chief|head|director|manager|mgr|supervisor|supervisory|superintendent|vp|vice president|architect|executive)\b'
     - '\b(iii|iv|level ?(3|4)|tier ?(3|iii)|l3|e[3-6])\b'
+    - '\b(administrator|engineer|analyst|specialist|technician|developer|architect) [3-6]\b'   # ULA-style levels
     - '\b(intern|interns|internship|co-?op|student|summer)\b'
     - '\bqa\b|quality assurance|test engineer|data scientist|data engineer|machine learning'
     - '\bsales\b|account (executive|manager)|business development|recruiter|marketing'
@@ -507,11 +508,19 @@ sources:
     area: den
     software: true
     extra: "Check clearance. Denver metro: check office days."
-  - name: Comcast (CSU employer)
+  - name: Comcast Denver metro (CSU employer)
     employer: Comcast
-    url: https://comcast.wd5.myworkdayjobs.com/Comcast_Careers
-    search: ["", "Colorado", "Remote"]
-    max_pages: 4
+    type: page
+    url: https://jobs.comcast.com/search-jobs/Centennial%2C%20CO
+    link_pattern: '/job/(centennial|englewood|denver|lakewood|littleton|aurora|greenwood-village)/'
+    area: den
+    extra: "Denver metro: check office days."
+  - name: Comcast Colorado Springs (CSU employer)
+    employer: Comcast
+    type: page
+    url: https://jobs.comcast.com/search-jobs/Colorado%20Springs%2C%20CO
+    link_pattern: '/job/colorado-springs/'
+    area: cos
   - name: Charles Schwab (CSU employer)
     employer: Charles Schwab
     type: page

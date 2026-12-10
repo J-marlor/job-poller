@@ -89,7 +89,8 @@
     "ef:caci.com:1443154058988": "2026-12-10",
     "ef:caci.com:1443153738432": "2026-12-10",
     "pg:8676110fd9218c59": "2026-12-10",
-    "pg:b15f377b61c4f3a4": "2026-12-10"
+    "pg:b15f377b61c4f3a4": "2026-12-10",
+    "pg:4397719307f7a520": "2026-12-10"
   },
   "sources": {
     "USAJOBS Colorado Springs": {
@@ -386,17 +387,17 @@
     "Lockheed Martin Colorado Springs (CSU employer)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-10T00:17:44Z"
+      "last_ok": "2026-12-10T00:20:23Z"
     },
     "Lockheed Martin Denver metro (CSU employer)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-10T00:17:44Z"
+      "last_ok": "2026-12-10T00:20:23Z"
     },
     "United Launch Alliance (CSU employer)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-10T00:17:44Z"
+      "last_ok": "2026-12-10T00:20:23Z"
     },
     "Comcast (CSU employer)": {
       "initialized": false,
@@ -405,7 +406,7 @@
     "Charles Schwab (CSU employer)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-10T00:17:44Z"
+      "last_ok": "2026-12-10T00:20:23Z"
     },
     "HPE Fort Collins (CSU employer)": {
       "initialized": true,
@@ -420,22 +421,22 @@
     "Spectrum Colorado Springs (CSU employer)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-10T00:17:44Z"
+      "last_ok": "2026-12-10T00:20:23Z"
     },
     "Spectrum Buffalo (CSU employer)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-10T00:17:44Z"
+      "last_ok": "2026-12-10T00:20:23Z"
     },
     "Spectrum San Antonio (CSU employer)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-10T00:17:44Z"
+      "last_ok": "2026-12-10T00:20:23Z"
     },
     "Lockheed Martin San Antonio (CSU employer)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-10T00:17:44Z"
+      "last_ok": "2026-12-10T00:20:23Z"
     },
     "CACI Colorado Springs (defense)": {
       "initialized": true,
@@ -445,12 +446,12 @@
     "Comcast Denver metro (CSU employer)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-10T00:17:44Z"
+      "last_ok": "2026-12-10T00:20:23Z"
     },
     "Comcast Colorado Springs (CSU employer)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-10T00:17:44Z"
+      "last_ok": "2026-12-10T00:20:23Z"
     }
   },
   "started": true

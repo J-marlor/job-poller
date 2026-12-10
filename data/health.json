@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:17:44Z",
+  "generated_at": "2026-12-10T00:20:23Z",
   "sources": [
     {
       "name": "Lockheed Martin Colorado Springs (CSU employer)",
@@ -45,9 +45,9 @@
       "name": "Comcast Denver metro (CSU employer)",
       "type": "page",
       "ok": true,
-      "fetched": 2,
-      "matched": 2,
-      "new": 0,
+      "fetched": 1,
+      "matched": 1,
+      "new": 1,
       "error": "",
       "detail": "https://jobs.comcast.com/search-jobs/Centennial%2C%20CO: HTTP 200, 138 KB, 76 links, 481 text lines, 10 job links (e.g. Critical Facilities Engineer Centennial, CO Computer Engineering 12/04/2026, Data Center Critical Infrastructure Engineer Centennial, CO Computer Engineering 12/04/2026, AI Content Specialist Centennial, CO Creative AI 12/08/2026); sample: Skip to main content Skip to Search Results Skip to Search Filters | Saved Jobs | Current Employees | Candidates | Search Jobs | Job Opportunities | Life @ Comcast | Benefits | Early Career | Saved Jobs | Current Employees | Candidates | Search Jobs "
     },
@@ -99,7 +99,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/San%20Antonio%2C%20TX: HTTP 200, 1148 KB, 267 links, 2670 text lines, 15 job links (e.g. Full Time Customer Service Collections Professional (Recovery) - $20.00/hr. + Commission Billing Operations, Credit Services, Customer Operations San Antonio, TX VIEW JOB, Full Time Quality Assurance Specialist – Bilingual Credit Services, Customer Operations, Customer Service San Antonio, TX VIEW JOB, Full Time Business Account Executive Outside Sales, Sales San Antonio, TX VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/San%20Antonio%2C%20TX: HTTP 200, 1145 KB, 266 links, 2667 text lines, 15 job links (e.g. Full Time Customer Service Collections Professional (Recovery) - $20.00/hr. + Commission Billing Operations, Credit Services, Customer Operations San Antonio, TX VIEW JOB, Full Time Quality Assurance Specialist – Bilingual Credit Services, Customer Operations, Customer Service San Antonio, TX VIEW JOB, Full Time Business Account Executive Outside Sales, Sales San Antonio, TX VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     }
   ]
 }

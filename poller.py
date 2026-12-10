@@ -641,6 +641,54 @@ def fetch_taleo(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict
     return out
 
 
+def fetch_eightfold(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]:
+    """Eightfold career sites (e.g. lockheedmartin.eightfold.ai, caci.eightfold.ai).
+    Config: url (site root), domain (e.g. lockheedmartin.com), locations (searches near each),
+    optional distance (miles, default 50), query, max_pages (10 jobs per page, newest first)."""
+    base = src["url"].rstrip("/")
+    domain = src["domain"]
+    headers = {"Accept": "application/json", "Referer": f"{base}/careers?domain={domain}"}
+    max_pages = int(src.get("max_pages", 15))
+    now = time.time()
+    seen, out, totals = set(), [], []
+    for loc in src.get("locations") or [""]:
+        start, total = 0, None
+        for _ in range(max_pages):
+            params = {"domain": domain, "query": src.get("query", ""), "location": loc, "start": start,
+                      "sort_by": "timestamp", "filter_distance": src.get("distance", 50),
+                      "filter_include_remote": 1 if src.get("include_remote") else 0}
+            data = (http.get(f"{base}/api/pcsx/search", params=params, headers=headers).json() or {}).get("data") or {}
+            posts = data.get("positions") or []
+            if total is None:
+                total = data.get("count") or 0
+                totals.append(f"{loc or 'all'}: {total}")
+            if not posts:
+                break
+            for p in posts:
+                pid = p.get("id")
+                if pid in seen:
+                    continue
+                seen.add(pid)
+                locs = p.get("locations") or []
+                ts = p.get("postedTs") or p.get("creationTs")
+                ago = int((now - ts) // 86400) if ts else None
+                out.append({
+                    "uid": f"ef:{domain}:{pid}",
+                    "title": p.get("name") or "",
+                    "location": "; ".join(locs),
+                    "remote": "remote" in (p.get("workLocationOption") or "").lower()
+                              or any("remote" in l.lower() for l in locs),
+                    "url": base + (p.get("positionUrl") or f"/careers/job/{pid}"),
+                    "posted_days_ago": ago,
+                    "posted_label": "Posted " + dt.datetime.fromtimestamp(ts, dt.timezone.utc).strftime("%b %d") if ts else "",
+                })
+            start += len(posts)
+            if start >= total or all(((now - (p.get("postedTs") or now)) / 86400) >= 30 for p in posts):
+                break
+    src["_diag"] = "jobs in search: " + ", ".join(totals)
+    return out
+
+
 FETCHERS = {
     "taleo": fetch_taleo,
     "applitrack": fetch_applitrack,
@@ -650,6 +698,7 @@ FETCHERS = {
     "smartrecruiters": fetch_smartrecruiters,
     "usajobs": fetch_usajobs,
     "page": fetch_page,
+    "eightfold": fetch_eightfold,
 }
 
 

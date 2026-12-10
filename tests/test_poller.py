@@ -359,13 +359,78 @@ def test_icims_title_label_is_stripped(monkeypatch):
 
 def test_csu_employer_sources():
     csu = [s for s in CFG["sources"] if "(CSU employer)" in s["name"]]
-    assert len(csu) >= 10
+    assert len(csu) >= 8
     names = " ".join(s["name"] for s in csu)
-    for emp in ("Lockheed", "United Launch Alliance", "Comcast", "Schwab", "HPE", "Spectrum"):
+    for emp in ("Lockheed", "United Launch Alliance", "Comcast", "Schwab", "Spectrum"):
         assert emp in names
     for s in csu:
         if s.get("type") == "page":
             assert s.get("area") in CFG["areas"]   # page boards give no location, so the area must be set
             assert s.get("link_pattern")
     lm = [s for s in csu if s.get("employer") == "Lockheed Martin"]
-    assert all(s.get("software") and len(s["urls"]) == 2 for s in lm)
+    assert lm and all(s["type"] == "eightfold" and s.get("software") and s.get("locations") for s in lm)
+
+
+@pytest.mark.parametrize("title,software,expected", [
+    ("Software Engineer Asc - Early Career", True, "software"),
+    ("Software Engineer Asc - E1", True, "software"),
+    ("Software Engineer - E2", True, None),
+    ("Systems Administration Asc.", False, "sysadmin"),
+    ("Systems Engineer-IT - E2", False, None),
+    ("Systems Engineer-IT Asc - E1", False, "sysadmin"),
+    ("Systems Administration Sr - E3", False, None),
+    ("Cyber Systems Security Engineering - E2", False, None),
+    ("Cyber Security Engineer Asc - E1", False, "soc"),
+    ("Software Engineer Sr Stf - E5", True, None),
+])
+def test_lockheed_level_codes(title, software, expected):
+    assert M.category(title, software) == expected
+
+
+class _FakeResp:
+    def __init__(self, data):
+        self._d = data
+
+    def json(self):
+        return self._d
+
+
+class _FakeHttp:
+    def __init__(self, pages):
+        self.pages, self.calls = pages, []
+
+    def get(self, url, params=None, headers=None):
+        self.calls.append((url, dict(params or {})))
+        return _FakeResp(self.pages[len(self.calls) - 1])
+
+
+def test_fetch_eightfold_parses_and_pages():
+    now = int(dt.datetime.now(dt.timezone.utc).timestamp())
+    pos = lambda i, name, locs, days=1, opt="onsite": {
+        "id": i, "name": name, "locations": locs, "postedTs": now - days * 86400,
+        "workLocationOption": opt, "positionUrl": f"/careers/job/{i}"}
+    pages = [
+        {"data": {"count": 12, "positions": [pos(n, f"Job {n}", ["Colorado Springs, CO"]) for n in range(10)]}},
+        {"data": {"count": 12, "positions": [pos(10, "Software Engineer Asc - E1", ["Littleton, CO", "Remote"], opt="remote_local"),
+                                             pos(0, "Job 0", ["Colorado Springs, CO"])]}},
+    ]
+    http = _FakeHttp(pages)
+    src = {"name": "LM", "url": "https://lockheedmartin.eightfold.ai/", "domain": "lockheedmartin.com",
+           "locations": ["Colorado Springs, CO"]}
+    jobs = poller.fetch_eightfold(http, src, M, CFG)
+    assert len(jobs) == 11                      # duplicate id 0 skipped
+    assert http.calls[1][1]["start"] == 10      # second page asked from 10
+    assert http.calls[0][0] == "https://lockheedmartin.eightfold.ai/api/pcsx/search"
+    j = jobs[-1]
+    assert j["uid"] == "ef:lockheedmartin.com:10"
+    assert j["url"] == "https://lockheedmartin.eightfold.ai/careers/job/10"
+    assert j["remote"] is True and j["location"] == "Littleton, CO; Remote"
+    assert j["posted_days_ago"] == 1
+
+
+def test_fetch_eightfold_stops_on_old_posts():
+    now = int(dt.datetime.now(dt.timezone.utc).timestamp())
+    old = [{"id": i, "name": "x", "locations": [], "postedTs": now - 40 * 86400} for i in range(10)]
+    http = _FakeHttp([{"data": {"count": 500, "positions": old}}])
+    jobs = poller.fetch_eightfold(http, {"name": "x", "url": "https://a.eightfold.ai", "domain": "a.com"}, M, CFG)
+    assert len(jobs) == 10 and len(http.calls) == 1

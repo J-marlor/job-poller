@@ -1,7 +1,97 @@
 {
-  "generated_at": "2026-12-10T00:11:45Z",
+  "generated_at": "2026-12-10T00:15:03Z",
   "note": "New entry-level IT matches from the last 14 days. 'baseline' = already open when the poller started watching that source. 'last_seen' = last run the posting was still listed.",
   "jobs": [
+    {
+      "uid": "ef:lockheedmartin.com:996476200445",
+      "first_seen": "2026-12-10T00:15:03Z",
+      "baseline": false,
+      "source": "Lockheed Martin Colorado Springs (CSU employer)",
+      "employer": "Lockheed Martin",
+      "title": "Associate Software Engineer",
+      "category": "software",
+      "category_label": "Software (entry, clearable)",
+      "area": "cos",
+      "area_label": "Colorado Springs",
+      "location": "Colorado Springs, CO; Huntsville, AL",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996476200445",
+      "posted": "2026-11-20",
+      "posted_label": "Posted Nov 19",
+      "extra": "Check clearance: OK if 'ability to obtain'",
+      "last_seen": "2026-12-10T00:15:03Z"
+    },
+    {
+      "uid": "ef:caci.com:1443154745252",
+      "first_seen": "2026-12-10T00:15:03Z",
+      "baseline": true,
+      "source": "CACI Colorado Springs (defense)",
+      "employer": "CACI",
+      "title": "Tier 2 IT Technician",
+      "category": "helpdesk",
+      "category_label": "Help desk / IT support",
+      "area": "cos",
+      "area_label": "Colorado Springs",
+      "location": "Peterson AFB, CO, US",
+      "url": "https://caci.eightfold.ai/careers/job/1443154745252",
+      "posted": "2026-12-08",
+      "posted_label": "Posted Dec 08",
+      "extra": "Check clearance: OK if 'ability to obtain'",
+      "last_seen": "2026-12-10T00:15:03Z"
+    },
+    {
+      "uid": "ef:caci.com:1443154885461",
+      "first_seen": "2026-12-10T00:15:03Z",
+      "baseline": true,
+      "source": "CACI Colorado Springs (defense)",
+      "employer": "CACI",
+      "title": "Field Technician",
+      "category": "field",
+      "category_label": "Field tech",
+      "area": "cos",
+      "area_label": "Colorado Springs",
+      "location": "Colorado Springs, CO, US",
+      "url": "https://caci.eightfold.ai/careers/job/1443154885461",
+      "posted": "2026-12-02",
+      "posted_label": "Posted Dec 02",
+      "extra": "Check clearance: OK if 'ability to obtain'",
+      "last_seen": "2026-12-10T00:15:03Z"
+    },
+    {
+      "uid": "ef:caci.com:1443154058988",
+      "first_seen": "2026-12-10T00:15:03Z",
+      "baseline": true,
+      "source": "CACI Colorado Springs (defense)",
+      "employer": "CACI",
+      "title": "Satellite Control Network Modifications Network Engineer",
+      "category": "network",
+      "category_label": "Network",
+      "area": "cos",
+      "area_label": "Colorado Springs",
+      "location": "Colorado Springs, CO, US",
+      "url": "https://caci.eightfold.ai/careers/job/1443154058988",
+      "posted": "2026-11-19",
+      "posted_label": "Posted Nov 19",
+      "extra": "Check clearance: OK if 'ability to obtain'",
+      "last_seen": "2026-12-10T00:15:03Z"
+    },
+    {
+      "uid": "ef:caci.com:1443153738432",
+      "first_seen": "2026-12-10T00:15:03Z",
+      "baseline": true,
+      "source": "CACI Colorado Springs (defense)",
+      "employer": "CACI",
+      "title": "Offensive Cyber Operations Integrator",
+      "category": "soc",
+      "category_label": "SOC / security",
+      "area": "cos",
+      "area_label": "Colorado Springs",
+      "location": "Colorado Springs, CO, US",
+      "url": "https://caci.eightfold.ai/careers/job/1443153738432",
+      "posted": "2026-09-29",
+      "posted_label": "Posted Sep 29",
+      "extra": "Check clearance: OK if 'ability to obtain'",
+      "last_seen": "2026-12-10T00:15:03Z"
+    },
     {
       "uid": "wd:pae/Amentum_Careers:R0174101",
       "first_seen": "2026-12-09T01:51:22Z",
@@ -54,7 +144,7 @@
       "posted": "2026-12-07",
       "posted_label": "Posted 2026-12-07",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "wd:pae/Amentum_Careers:R0176571",
@@ -339,10 +429,10 @@
       "area_label": "Colorado Springs",
       "location": "Colorado Springs, CO",
       "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Colorado-Springs-CO/Systems-Administrator-Cloud-Specialist_R2267",
-      "posted": "2026-12-07",
+      "posted": "2026-12-08",
       "posted_label": "Posted 2 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "gh:trace3:8282501",
@@ -360,7 +450,7 @@
       "posted": "2026-10-14",
       "posted_label": "Posted 2026-10-14",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "pg:584cbad77580c52e",
@@ -432,25 +522,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
-    },
-    {
-      "uid": "usajobs:894682900",
-      "first_seen": "2026-12-03T05:49:55Z",
-      "baseline": true,
-      "source": "USAJOBS Colorado Springs",
-      "employer": "United States Space Force",
-      "title": "TELECOMMUNICATIONS SPECIALIST",
-      "category": "network",
-      "category_label": "Network",
-      "area": "cos",
-      "area_label": "Colorado Springs",
-      "location": "Schriever AFB, Colorado",
-      "url": "https://www.usajobs.gov:443/job/894682900",
-      "posted": "2026-12-02",
-      "posted_label": "Opened 2026-12-02, closes 2026-12-15",
-      "extra": "NH-3 · fed-transition, fed-competitive, fed-excepted, land, mspouse, vet",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "taleo:cu.taleo.net:41123",
@@ -468,7 +540,7 @@
       "posted": null,
       "posted_label": "Sep 24, 2026",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "wd:mtb/Campus:R92529",
@@ -483,10 +555,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Enterprise-Resilience-Services_R92529",
-      "posted": "2026-12-02",
+      "posted": "2026-12-03",
       "posted_label": "Posted 7 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "wd:mtb/Campus:R91935",
@@ -501,10 +573,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Application-Observability_R91935",
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "posted_label": "Posted 22 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "wd:mtb/Campus:R91938",
@@ -519,10 +591,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Capacity-Management_R91938",
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "posted_label": "Posted 22 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "wd:mtb/Campus:R92087",
@@ -537,10 +609,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Infrastructure-Automation_R92087",
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "posted_label": "Posted 22 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "wd:mtb/Campus:R91554",
@@ -555,10 +627,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Cybersecurity--Encryption-Services-_R91554",
-      "posted": "2026-11-12",
+      "posted": "2026-11-13",
       "posted_label": "Posted 27 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "wd:mtb/Campus:R91480",
@@ -573,10 +645,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Cybersecurity--Vulnerability-Risk-Management-_R91480",
-      "posted": "2026-11-12",
+      "posted": "2026-11-13",
       "posted_label": "Posted 27 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "wd:mtb/Campus:R91500",
@@ -591,10 +663,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Cybersecurity--Insider-Threat-_R91500",
-      "posted": "2026-11-09",
+      "posted": "2026-11-10",
       "posted_label": "Posted 30 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "wd:mtb/Campus:R91770",
@@ -609,10 +681,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Operating-Systems-Engineer_R91770",
-      "posted": "2026-11-09",
+      "posted": "2026-11-10",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "wd:mtb/Campus:R91745",
@@ -627,10 +699,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Cloud-Storage---Data-Protection-Engineer_R91745",
-      "posted": "2026-11-09",
+      "posted": "2026-11-10",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "wd:mtb/Campus:R91458",
@@ -645,10 +717,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Cybersecurity--Workforce-Identity---Access-Management-_R91458",
-      "posted": "2026-11-09",
+      "posted": "2026-11-10",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "wd:mtb/Campus:R91594",
@@ -663,10 +735,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Cybersecurity--Cloud-Security-Operations-_R91594",
-      "posted": "2026-11-09",
+      "posted": "2026-11-10",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "wd:mtb/Campus:R91350",
@@ -681,10 +753,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Apprentice---Mainframe-Systems-Administrator--ZDP-_R91350",
-      "posted": "2026-11-09",
+      "posted": "2026-11-10",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "wd:pwc/US_Experienced_Careers:774432WD",
@@ -699,10 +771,10 @@
       "area_label": "Buffalo",
       "location": "IL-Chicago; NC-Raleigh; NC-Charlotte; OH-Cincinnati; OH-Cleveland; SC-Columbia; OH-Columbus; TX-Dallas; MD-Baltimore; VA-Richmond; NY-Rochester; IL-Rosemont; CA-Sacramento; MA-Boston; MO-St. Louis; UT-Salt Lake City; TX-San Antonio; CA-San Diego; CA-San Francisco; CA-Silicon Valley; WA-Seattle; SC-Spartanburg; CT-Stamford; FL-Tampa; GA-Atlanta; OH-Toledo; TX-Austin; OK-Tulsa; DC-Washington; CO-Denver; IA-Des Moines; MI-Detroit; FL-Boca Raton; NY-Buffalo; NJ-Florham Park; TX-Fort Worth; NC-Greensboro; CT-Hartford; TX-Houston; MI-Grand Rapids; IN-Indianapolis; CA-Irvine; FL-Jacksonville; MO-Kansas City; NV-Las Vegas; AR-Little Rock; CA-Los Angeles; KY-Louisville; AL-Birmingham; AR-Fayetteville; NY-Melville; FL-Miami; WI-Milwaukee; MN-Minneapolis; VT-Montpelier; TN-Nashville; LA-New Orleans; NY-New York; OK-Oklahoma City; FL-Orlando; PA-Philadelphia; AZ-Phoenix; PA-Pittsburgh; OR-Portland",
       "url": "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/IL-Chicago/Google-Cloud-Engineer--Experienced-Associate_774432WD",
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "posted_label": "Posted 23 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "wd:pwc/US_Experienced_Careers:773194WD",
@@ -717,10 +789,10 @@
       "area_label": "Buffalo",
       "location": "IL-Chicago; NC-Raleigh; NC-Charlotte; OH-Cincinnati; OH-Cleveland; SC-Columbia; OH-Columbus; TX-Dallas; MD-Baltimore; VA-Richmond; NY-Rochester; IL-Rosemont; CA-Sacramento; MA-Boston; MO-St. Louis; UT-Salt Lake City; TX-San Antonio; CA-San Diego; CA-San Francisco; CA-Silicon Valley; WA-Seattle; SC-Spartanburg; CT-Stamford; FL-Tampa; GA-Atlanta; OH-Toledo; TX-Austin; OK-Tulsa; DC-Washington; CO-Denver; IA-Des Moines; MI-Detroit; FL-Boca Raton; NY-Buffalo; NJ-Florham Park; TX-Fort Worth; NC-Greensboro; CT-Hartford; TX-Houston; MI-Grand Rapids; IN-Indianapolis; CA-Irvine; FL-Jacksonville; MO-Kansas City; NV-Las Vegas; AR-Little Rock; CA-Los Angeles; KY-Louisville; AL-Birmingham; AR-Fayetteville; NY-Melville; FL-Miami; WI-Milwaukee; MN-Minneapolis; VT-Montpelier; TN-Nashville; LA-New Orleans; NY-New York; OK-Oklahoma City; FL-Orlando; PA-Philadelphia; AZ-Phoenix; PA-Pittsburgh; OR-Portland",
       "url": "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/IL-Chicago/Google-Cloud-Engineer--Experienced-Associate_773194WD",
-      "posted": "2026-11-10",
+      "posted": "2026-11-11",
       "posted_label": "Posted 29 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "wd:csusystem/fortcollins_careers:R2026107779",
@@ -735,10 +807,10 @@
       "area_label": "Fort Collins / Loveland",
       "location": "Fort Collins, CO",
       "url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Research-Computing---Systems-Administrator_R2026107779",
-      "posted": "2026-11-09",
+      "posted": "2026-11-10",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "usajobs:892681700",
@@ -885,22 +957,22 @@
       "last_seen": "2026-12-09T14:51:24Z"
     },
     {
-      "uid": "wd:crowdstrike/crowdstrikecareers:R30535",
-      "first_seen": "2026-12-01T05:28:48Z",
-      "baseline": true,
-      "source": "CrowdStrike",
-      "employer": "CrowdStrike",
-      "title": "Incident Response Consultant (Remote)",
-      "category": "soc",
-      "category_label": "SOC / security",
-      "area": "remote",
-      "area_label": "Remote",
-      "location": "USA - Remote",
-      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Incident-Response-Consultant--Remote-_R30535",
-      "posted": "2026-12-03",
-      "posted_label": "Posted 6 Days Ago",
-      "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "uid": "ef:lockheedmartin.com:996478408132",
+      "first_seen": "2026-12-10T00:15:03Z",
+      "baseline": false,
+      "source": "Lockheed Martin Denver metro (CSU employer)",
+      "employer": "Lockheed Martin",
+      "title": "Software Engineer Associate",
+      "category": "software",
+      "category_label": "Software (entry, clearable)",
+      "area": "den",
+      "area_label": "Denver metro",
+      "location": "Littleton, CO",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478408132",
+      "posted": "2026-12-10",
+      "posted_label": "Posted Dec 09",
+      "extra": "Check clearance: OK if 'ability to obtain'. Denver metro: check office days.",
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "pg:85e7740017848fd3",
@@ -918,7 +990,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "Check clearance. Denver metro: check office days.",
-      "last_seen": "2026-12-10T00:11:45Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R71081",
@@ -954,7 +1026,7 @@
       "posted": "2026-12-03",
       "posted_label": "Posted 2026-12-03",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T00:15:03Z"
     }
   ]
 }

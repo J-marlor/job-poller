@@ -1,25 +1,242 @@
 {
-  "generated_at": "2026-12-10T00:11:45Z",
+  "generated_at": "2026-12-10T00:15:03Z",
   "sources": [
     {
-      "name": "Lockheed Martin Colorado Springs (CSU employer)",
+      "name": "USAJOBS Colorado Springs",
+      "type": "usajobs",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "USAJOBS Fort Collins",
+      "type": "usajobs",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Academy District 20",
+      "type": "workday",
+      "ok": true,
+      "fetched": 80,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "via wd5.myworkdaysite.com; 169 jobs on board"
+    },
+    {
+      "name": "Colorado State University",
+      "type": "workday",
+      "ok": true,
+      "fetched": 160,
+      "matched": 1,
+      "new": 0,
+      "error": "",
+      "detail": "via wd12.myworkdaysite.com; 317 jobs on board"
+    },
+    {
+      "name": "M&T Bank (early career)",
+      "type": "workday",
+      "ok": true,
+      "fetched": 80,
+      "matched": 12,
+      "new": 0,
+      "error": "",
+      "detail": "via wd5.myworkdaysite.com; 96 jobs on board"
+    },
+    {
+      "name": "PwC",
+      "type": "workday",
+      "ok": true,
+      "fetched": 112,
+      "matched": 2,
+      "new": 0,
+      "error": "",
+      "detail": "via wd3.myworkdaysite.com; 0 jobs on board"
+    },
+    {
+      "name": "CrowdStrike",
+      "type": "workday",
+      "ok": true,
+      "fetched": 83,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "via wd5.myworkdaysite.com; 71 jobs on board"
+    },
+    {
+      "name": "Ent Credit Union",
+      "type": "smartrecruiters",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "0 jobs on board"
+    },
+    {
+      "name": "City of Colorado Springs",
       "type": "page",
       "ok": true,
       "fetched": 0,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://lockheed.jobs.hr.cloud.sap/search/?q=&locationsearch=Colorado%: HTTP 200, 87 KB, 37 links, 39 text lines, 0 job links (e.g. ); https://www.lockheedmartinjobs.com/search-jobs/Colorado%20Springs%2C%2: HTTP 200, 62 KB, 249 links, 181 text lines, 0 job links (e.g. ); sample: Who we are What we do News Careers Investors Suppliers | Global Activity | United States | English | Global Activity | Featured | Global Presence, Local Impact | Australia | English | English Français | Denmark | English Danish | Germany | English De"
+      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 79 KB, 30 links, 232 text lines, 20 job links (e.g. Facilities Manager, Photo Enforcement Technician, Inspector I or II); sample: Job Postings found | Facilities Manager | Innovation and Sustainability - City of Colorado Springs, CO | At-Will Manager | $95,063.48 - $114,121.83 Annually | Division: Support Services | Posted 2 days ago | Closes in 1 week | Photo Enforcement Techn"
+    },
+    {
+      "name": "Colorado Springs Utilities",
+      "type": "page",
+      "ok": true,
+      "fetched": 1,
+      "matched": 1,
+      "new": 0,
+      "error": "",
+      "detail": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/searchResults?org=CSU&c: HTTP 200, 92 KB, 29 links, 89 text lines, 18 job links (e.g. Electrical Engineer (Early Career), View, Electric Distribution Planning Engineer (Hybrid)); sample: New Search | Login Page | Search Results | Set a Job Alert | At least one search criteria is required to create a job alert. | Positions Matched | Sort by: | Working Title | Job Type | Location | Pay Range | Ascending | Descending | Electrical Engine"
+    },
+    {
+      "name": "Falcon D49",
+      "type": "applitrack",
+      "ok": true,
+      "fetched": 1,
+      "matched": 1,
+      "new": 0,
+      "error": "",
+      "detail": "HTTP 200, 522 KB, 65 openings listed"
+    },
+    {
+      "name": "Fountain-Fort Carson D8",
+      "type": "applitrack",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "HTTP 200, 391 KB, 42 openings listed"
+    },
+    {
+      "name": "Cheyenne Mountain D12",
+      "type": "applitrack",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "HTTP 200, 73 KB, 10 openings listed"
+    },
+    {
+      "name": "Pikes Peak BOCES",
+      "type": "applitrack",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "HTTP 200, 91 KB, 5 openings listed"
+    },
+    {
+      "name": "UCCS (CU Careers)",
+      "type": "taleo",
+      "ok": true,
+      "fetched": 97,
+      "matched": 1,
+      "new": 0,
+      "error": "",
+      "detail": "102 jobs in search"
+    },
+    {
+      "name": "Pikes Peak State College (CCCS board)",
+      "type": "page",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 201 KB, 65 links, 488 text lines, 0 job links (e.g. ); https://hr.cccs.edu/: HTTP 200, 92 KB, 24 links, 55 text lines, 0 job links (e.g. ); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join a Team That Transforms Lives | Your next opportunity starts here | Search by job title, location, department, category, etc. | "
+    },
+    {
+      "name": "Front Range CC Larimer (CCCS board)",
+      "type": "page",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 201 KB, 65 links, 488 text lines, 4 job links (e.g. COSI Achieve Student Success Coach (Limited), Librarian, Behavioral Health Instructor); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join A Team That Transforms Lives | Skip to jobs search results | Category | Search categories | 8 filter options found | Category |"
+    },
+    {
+      "name": "Colorado College",
+      "type": "page",
+      "ok": true,
+      "fetched": 0,
+      "matched": 0,
+      "new": 0,
+      "error": "",
+      "detail": "https://jobs.coloradocollege.edu/jobs/search: HTTP 200, 140 KB, 48 links, 181 text lines, 30 job links (e.g. Campus Safety Officer, Read more, Associate Director, Student Financial Services Counseling); sample: View All Jobs | Human Resources | My Benefits | Why Colorado College | Applicant Login | Kiosk mode | Ignite Your Passion, Unleash Your Potential | Skip to jobs search results | Clear Filters | Category | Search categories | 10 filter options found |"
+    },
+    {
+      "name": "Torch Technologies (defense)",
+      "type": "workday",
+      "ok": true,
+      "fetched": 120,
+      "matched": 1,
+      "new": 0,
+      "error": "",
+      "detail": "via wd501.myworkdaysite.com; 177 jobs on board"
+    },
+    {
+      "name": "Trace3 (defense)",
+      "type": "greenhouse",
+      "ok": true,
+      "fetched": 97,
+      "matched": 2,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Lockheed Martin Colorado Springs (CSU employer)",
+      "type": "eightfold",
+      "ok": true,
+      "fetched": 50,
+      "matched": 1,
+      "new": 0,
+      "error": "",
+      "detail": "jobs in search: Colorado Springs, CO: 117"
     },
     {
       "name": "Lockheed Martin Denver metro (CSU employer)",
-      "type": "page",
+      "type": "eightfold",
       "ok": true,
-      "fetched": 0,
+      "fetched": 139,
+      "matched": 1,
+      "new": 1,
+      "error": "",
+      "detail": "jobs in search: Littleton, CO: 1053, Highlands Ranch, CO: 1037, Aurora, CO: 28"
+    },
+    {
+      "name": "Lockheed Martin San Antonio (CSU employer)",
+      "type": "eightfold",
+      "ok": true,
+      "fetched": 11,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://lockheed.jobs.hr.cloud.sap/search/?q=&locationsearch=Littleton: HTTP 200, 86 KB, 37 links, 39 text lines, 0 job links (e.g. ); https://www.lockheedmartinjobs.com/search-jobs/Littleton%2C%20CO: HTTP 200, 62 KB, 249 links, 181 text lines, 0 job links (e.g. ); sample: Who we are What we do News Careers Investors Suppliers | Global Activity | United States | English | Global Activity | Featured | Global Presence, Local Impact | Australia | English | English Français | Denmark | English Danish | Germany | English De"
+      "detail": "jobs in search: San Antonio, TX: 11"
+    },
+    {
+      "name": "CACI Colorado Springs (defense)",
+      "type": "eightfold",
+      "ok": true,
+      "fetched": 25,
+      "matched": 4,
+      "new": 0,
+      "error": "",
+      "detail": "jobs in search: Colorado Springs, CO: 25"
     },
     {
       "name": "United Launch Alliance (CSU employer)",
@@ -39,7 +256,7 @@
       "matched": 0,
       "new": 0,
       "error": "RequestException: wd5.myworkdaysite.com: 422; comcast.wd5.myworkdayjobs.com: 429",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     {
       "name": "Charles Schwab (CSU employer)",
@@ -50,26 +267,6 @@
       "new": 0,
       "error": "",
       "detail": "https://www.schwabjobs.com/search-jobs/Lone%20Tree%2C%20CO: HTTP 200, 676 KB, 304 links, 1552 text lines, 10 job links (e.g. Financial Consultant, Financial Solutions Branch - Lone Tree, CO Lone Tree, CO Requisition ID: 2026-132495 Application deadline: 2026-12-15 Save for Later, Senior Specialist, IT Audits and SOX Compliance Lone Tree, CO Requisition ID: 2026-129411 Application deadline: 2026-12-14 Save for Later, Sr. Specialist, Business Process Audits & SOX Compliance Lone Tree, CO Requisition ID: 2026-128973 Application deadline: 2026-12-14 Save for Later); sample: Skip to main content Skip to Search Results Skip to Search Filters | About Us | About Us | Charles Schwab | How We Hire | Career Areas | Career Areas | Career Areas Overview | Client Service | Technology | Retail Services & Branch Network | Workplace"
-    },
-    {
-      "name": "HPE Fort Collins (CSU employer)",
-      "type": "page",
-      "ok": true,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "",
-      "detail": "https://careers.hpe.com/search-jobs/Fort%20Collins%2C%20CO: HTTP 200, 110 KB, 34 links, 68 text lines, 0 job links (e.g. ); sample: Search results | READY TO CHANGE THE WORLD TOGETHER? | Redefine what’s next for you | HPE’s range of careers | Careers in Tech | HPE Networking | HPE Financial Services | HPE Operations | Human Resources | Legal & Administrative | Marketing & PR | HP"
-    },
-    {
-      "name": "HPE Colorado Springs (CSU employer)",
-      "type": "page",
-      "ok": true,
-      "fetched": 0,
-      "matched": 0,
-      "new": 0,
-      "error": "",
-      "detail": "https://careers.hpe.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 110 KB, 34 links, 68 text lines, 0 job links (e.g. ); sample: Search results | READY TO CHANGE THE WORLD TOGETHER? | Redefine what’s next for you | HPE’s range of careers | Careers in Tech | HPE Networking | HPE Financial Services | HPE Operations | Human Resources | Legal & Administrative | Marketing & PR | HP"
     },
     {
       "name": "Spectrum Colorado Springs (CSU employer)",
@@ -89,7 +286,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/Buffalo%2C%20NY: HTTP 200, 1218 KB, 267 links, 2896 text lines, 4 job links (e.g. Full Time Retail Sales Specialist Retail, Sales Buffalo, NY VIEW JOB, Full Time Business Account Executive Outside Sales, Sales Buffalo, NY VIEW JOB, Full Time Community Solutions Customer Service Representative I Call Center, Customer Operations, Customer Service Buffalo, NY VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/Buffalo%2C%20NY: HTTP 200, 1214 KB, 266 links, 2893 text lines, 4 job links (e.g. Full Time Retail Sales Specialist Retail, Sales Buffalo, NY VIEW JOB, Full Time Business Account Executive Outside Sales, Sales Buffalo, NY VIEW JOB, Full Time Community Solutions Customer Service Representative I Call Center, Customer Operations, Customer Service Buffalo, NY VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     },
     {
       "name": "Spectrum San Antonio (CSU employer)",
@@ -99,7 +296,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/San%20Antonio%2C%20TX: HTTP 200, 1148 KB, 267 links, 2670 text lines, 15 job links (e.g. Full Time Customer Service Collections Professional (Recovery) - $20.00/hr. + Commission Billing Operations, Credit Services, Customer Operations San Antonio, TX VIEW JOB, Full Time Quality Assurance Specialist – Bilingual Credit Services, Customer Operations, Customer Service San Antonio, TX VIEW JOB, Full Time Business Account Executive Outside Sales, Sales San Antonio, TX VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/San%20Antonio%2C%20TX: HTTP 200, 1145 KB, 266 links, 2667 text lines, 15 job links (e.g. Full Time Customer Service Collections Professional (Recovery) - $20.00/hr. + Commission Billing Operations, Credit Services, Customer Operations San Antonio, TX VIEW JOB, Full Time Quality Assurance Specialist – Bilingual Credit Services, Customer Operations, Customer Service San Antonio, TX VIEW JOB, Full Time Business Account Executive Outside Sales, Sales San Antonio, TX VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     }
   ]
 }

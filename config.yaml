@@ -344,8 +344,9 @@ sources:
   # obtain" or "clearable" is fine; "active Secret/TS required" is not (yet).
   # Big national boards: the poller reads the newest postings plus a "Colorado Springs"
   # search and keeps jobs in your areas (Schriever, Peterson, Fort Carson count as COS).
-  # Not here (their boards can't be read by this script): Lockheed Martin, SAIC, CACI, Serco,
-  # MITRE, Jacobs. Your Claude job-search run covers those by search instead.
+  # Not here (their boards can't be read by this script): SAIC, CACI, Serco, MITRE, Jacobs.
+  # Your Claude job-search run covers those by search instead. Lockheed Martin is in the
+  # CSU-employer section at the end (its job site moved, so it's retried there).
   - name: Northrop Grumman (defense)
     employer: Northrop Grumman
     url: https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site
@@ -451,3 +452,80 @@ sources:
     area: cos
     software: true
     extra: "Keyword search: confirm it's in Colorado Springs. Check clearance."
+
+  # --- Employers that commonly hire CSU computer science grads (CSU list, Dec 9) ---
+  # Only boards this script can read. Not covered (their own sites need a browser): Amazon,
+  # Microsoft, Google, IBM, Apple, Deloitte, General Dynamics, Seagate, Western Digital,
+  # Tyler Technologies, and the small Fort Collins firms. Northrop, RTX and CSU are above.
+  # Lockheed's job site is moving to a new system: the poller tries the new address first,
+  # then the old one, and uses whichever lists jobs.
+  - name: Lockheed Martin Colorado Springs (CSU employer)
+    employer: Lockheed Martin
+    type: page
+    urls:
+      - https://lockheed.jobs.hr.cloud.sap/search/?q=&locationsearch=Colorado%20Springs
+      - https://www.lockheedmartinjobs.com/search-jobs/Colorado%20Springs%2C%20CO
+    link_pattern: '/job/'
+    area: cos
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'"
+  - name: Lockheed Martin Denver metro (CSU employer)
+    employer: Lockheed Martin
+    type: page
+    urls:
+      - https://lockheed.jobs.hr.cloud.sap/search/?q=&locationsearch=Littleton
+      - https://www.lockheedmartinjobs.com/search-jobs/Littleton%2C%20CO
+    link_pattern: '/job/'
+    area: den
+    software: true
+    extra: "Check clearance: OK if 'ability to obtain'. Denver metro: check office days."
+  - name: United Launch Alliance (CSU employer)
+    employer: United Launch Alliance
+    type: page
+    url: https://jobs.ulalaunch.com/search/?q=&locationsearch=Centennial
+    link_pattern: '/job/'
+    area: den
+    software: true
+    extra: "Check clearance. Denver metro: check office days."
+  - name: Comcast (CSU employer)
+    employer: Comcast
+    url: https://comcast.wd5.myworkdayjobs.com/Comcast_Careers
+    search: ["Colorado", "Centennial", "Remote"]
+    max_pages: 4
+  - name: Charles Schwab (CSU employer)
+    employer: Charles Schwab
+    type: page
+    url: https://www.schwabjobs.com/search-jobs/Lone%20Tree%2C%20CO
+    link_pattern: '/job/lone-tree/'
+    area: den
+    extra: "Denver metro: check office days."
+  - name: HPE Fort Collins (CSU employer)
+    employer: Hewlett Packard Enterprise
+    type: page
+    url: https://careers.hpe.com/search-jobs/Fort%20Collins%2C%20CO
+    link_pattern: '/job/fort-collins/'
+    area: foco
+  - name: HPE Colorado Springs (CSU employer)
+    employer: Hewlett Packard Enterprise
+    type: page
+    url: https://careers.hpe.com/search-jobs/Colorado%20Springs%2C%20CO
+    link_pattern: '/job/colorado-springs/'
+    area: cos
+  - name: Spectrum Colorado Springs (CSU employer)
+    employer: Spectrum (Charter)
+    type: page
+    url: https://jobs.spectrum.com/search-jobs/Colorado%20Springs%2C%20CO
+    link_pattern: '/job/colorado-springs/'
+    area: cos
+  - name: Spectrum Buffalo (CSU employer)
+    employer: Spectrum (Charter)
+    type: page
+    url: https://jobs.spectrum.com/search-jobs/Buffalo%2C%20NY
+    link_pattern: '/job/(buffalo|amherst|cheektowaga|tonawanda|williamsville|west-seneca|niagara)'
+    area: buf
+  - name: Spectrum San Antonio (CSU employer)
+    employer: Spectrum (Charter)
+    type: page
+    url: https://jobs.spectrum.com/search-jobs/San%20Antonio%2C%20TX
+    link_pattern: '/job/san-antonio/'
+    area: sa

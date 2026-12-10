@@ -355,3 +355,17 @@ def test_icims_title_label_is_stripped(monkeypatch):
     src = {"name": "t", "type": "page", "url": "https://x.icims.com/jobs/search", "link_pattern": r"/jobs/\d+/"}
     titles = [j["title"] for j in poller.fetch_page(H(), src, M, CFG)]
     assert titles == ["Network Engineer", "SITEC - PC Technician"]
+
+
+def test_csu_employer_sources():
+    csu = [s for s in CFG["sources"] if "(CSU employer)" in s["name"]]
+    assert len(csu) >= 10
+    names = " ".join(s["name"] for s in csu)
+    for emp in ("Lockheed", "United Launch Alliance", "Comcast", "Schwab", "HPE", "Spectrum"):
+        assert emp in names
+    for s in csu:
+        if s.get("type") == "page":
+            assert s.get("area") in CFG["areas"]   # page boards give no location, so the area must be set
+            assert s.get("link_pattern")
+    lm = [s for s in csu if s.get("employer") == "Lockheed Martin"]
+    assert all(s.get("software") and len(s["urls"]) == 2 for s in lm)

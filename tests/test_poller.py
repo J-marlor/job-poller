@@ -338,7 +338,7 @@ def test_alert_cap_digest(tmp_path, monkeypatch):
     cfg["settings"]["max_alerts_per_run"] = 2
     base = [{"title": "IT Support Technician", "externalPath": "/job/x/A_R1", "locationsText": "Buffalo, NY", "postedOn": "Posted Today"}]
     poller.run(cfg, tmp_path, FakeHttp(routes(base, [], [])), poller.Notifier(None))
-    more = base + [{"title": f"Help Desk Analyst {i}", "externalPath": f"/job/x/B_R{i+10}", "locationsText": "Buffalo, NY",
+    more = base + [{"title": f"Help Desk Analyst {'ABCD'[i]}", "externalPath": f"/job/x/B_R{i+10}", "locationsText": "Buffalo, NY",
                     "postedOn": "Posted Today"} for i in range(4)]
     n = poller.Notifier(None)
     res = poller.run(cfg, tmp_path, FakeHttp(routes(more, [], [])), n)

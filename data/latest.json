@@ -1,7 +1,61 @@
 {
-  "generated_at": "2026-12-10T00:20:23Z",
+  "generated_at": "2026-12-10T05:43:17Z",
   "note": "New entry-level IT matches from the last 14 days. 'baseline' = already open when the poller started watching that source. 'last_seen' = last run the posting was still listed.",
   "jobs": [
+    {
+      "uid": "wd:boeing/EXTERNAL_CAREERS:JR2026523054-1",
+      "first_seen": "2026-12-10T05:43:17Z",
+      "baseline": false,
+      "source": "Boeing (defense)",
+      "employer": "Boeing",
+      "title": "Software Engineer (Associate or Experienced)",
+      "category": "software",
+      "category_label": "Software (entry, clearable)",
+      "area": "cos",
+      "area_label": "Colorado Springs",
+      "location": "USA - Colorado Springs, CO",
+      "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Colorado-Springs-CO/Software-Engineer--Associate-or-Experienced-_JR2026523054-1",
+      "posted": "2026-12-10",
+      "posted_label": "Posted Today",
+      "extra": "Check clearance: OK if 'ability to obtain'",
+      "last_seen": "2026-12-10T05:43:17Z"
+    },
+    {
+      "uid": "wd:boeing/EXTERNAL_CAREERS:JR2026520215-1",
+      "first_seen": "2026-12-10T05:43:17Z",
+      "baseline": false,
+      "source": "Boeing (defense)",
+      "employer": "Boeing",
+      "title": "Software Systems Engineer (Associate or Experienced)",
+      "category": "software",
+      "category_label": "Software (entry, clearable)",
+      "area": "cos",
+      "area_label": "Colorado Springs",
+      "location": "USA - Colorado Springs, CO",
+      "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Colorado-Springs-CO/Software-Systems-Engineer--Associate-or-Experienced-_JR2026520215-1",
+      "posted": "2026-12-10",
+      "posted_label": "Posted Today",
+      "extra": "Check clearance: OK if 'ability to obtain'",
+      "last_seen": "2026-12-10T05:43:17Z"
+    },
+    {
+      "uid": "pg:79960d0793664a2b",
+      "first_seen": "2026-12-10T05:43:17Z",
+      "baseline": false,
+      "source": "L3Harris (defense)",
+      "employer": "L3Harris",
+      "title": "Specialist, Technical Support Engineer (COMSAT Analyst / Planner) Engineering, Services Colorado Springs, CO",
+      "category": "helpdesk",
+      "category_label": "Help desk / IT support",
+      "area": "cos",
+      "area_label": "Colorado Springs",
+      "location": "Colorado Springs",
+      "url": "https://careers.l3harris.com/en/job/colorado-springs/specialist-technical-support-engineer-comsat-analyst-planner/4832/104348888368",
+      "posted": null,
+      "posted_label": "",
+      "extra": "Check clearance: OK if 'ability to obtain'",
+      "last_seen": "2026-12-10T05:43:17Z"
+    },
     {
       "uid": "ef:lockheedmartin.com:996476200445",
       "first_seen": "2026-12-10T00:15:03Z",
@@ -18,7 +72,7 @@
       "posted": "2026-11-20",
       "posted_label": "Posted Nov 19",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-10T00:20:23Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "ef:caci.com:1443154745252",
@@ -36,7 +90,7 @@
       "posted": "2026-12-08",
       "posted_label": "Posted Dec 08",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "ef:caci.com:1443154885461",
@@ -54,7 +108,7 @@
       "posted": "2026-12-02",
       "posted_label": "Posted Dec 02",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "ef:caci.com:1443154058988",
@@ -72,7 +126,7 @@
       "posted": "2026-11-19",
       "posted_label": "Posted Nov 19",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "ef:caci.com:1443153738432",
@@ -90,7 +144,7 @@
       "posted": "2026-09-29",
       "posted_label": "Posted Sep 29",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:pae/Amentum_Careers:R0174101",
@@ -105,10 +159,10 @@
       "area_label": "Colorado Springs",
       "location": "US-CO-Colorado Springs",
       "url": "https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-CO-Colorado-Springs/Cloud-Engineer-MDX---SSFB_R0174101",
-      "posted": "2026-12-08",
+      "posted": "2026-12-09",
       "posted_label": "Posted Yesterday",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "pg:91b03f6334b32be2",
@@ -126,7 +180,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "Keyword search: confirm it's in Colorado Springs. Check clearance.",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "at:d49:20698",
@@ -144,7 +198,7 @@
       "posted": "2026-12-07",
       "posted_label": "Posted 2026-12-07",
       "extra": "",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:pae/Amentum_Careers:R0176571",
@@ -159,10 +213,10 @@
       "area_label": "Colorado Springs",
       "location": "US-CO-Colorado Springs",
       "url": "https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-CO-Colorado-Springs/Telecommunications-Technician---NISSC---CMSFS_R0176571",
-      "posted": "2026-12-01",
+      "posted": "2026-12-02",
       "posted_label": "Posted 8 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "pg:6f7aef14eb99e792",
@@ -180,7 +234,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "Keyword search: confirm it's in Colorado Springs. Check clearance.",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "pg:12f024c0cb5bc114",
@@ -198,7 +252,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "Keyword search: confirm it's in Colorado Springs. Check clearance.",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:ngc/Northrop_Grumman_External_Site:R10257389",
@@ -213,10 +267,10 @@
       "area_label": "Colorado Springs",
       "location": "United States-Colorado-Colorado Springs; Japan-Kyotango-shi",
       "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Colorado-Springs/System-Administrator---SATCOM-Technician--26-469-_R10257389",
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "posted_label": "Posted 23 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:boeing/EXTERNAL_CAREERS:JR2026530221",
@@ -231,10 +285,10 @@
       "area_label": "Colorado Springs",
       "location": "USA - Colorado Springs, CO; USA - Chantilly, VA",
       "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Colorado-Springs-CO/Software-Engineer--Associate-or-Experienced-_JR2026530221",
-      "posted": "2026-12-02",
+      "posted": "2026-12-03",
       "posted_label": "Posted 7 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:bah/BAH_Jobs:R0251731",
@@ -249,10 +303,10 @@
       "area_label": "Colorado Springs",
       "location": "Colorado Springs, CO",
       "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Colorado-Springs-CO/Linux-System-Administrator_R0251731",
-      "posted": "2026-11-09",
+      "posted": "2026-11-10",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:bah/BAH_Jobs:R0247470",
@@ -267,10 +321,10 @@
       "area_label": "Colorado Springs",
       "location": "Lexington, MA; Arlington, VA; Tampa, FL; Montgomery, AL; Colorado Springs, CO",
       "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Lexington-MA/DevOps-Engineer_R0247470",
-      "posted": "2026-11-12",
+      "posted": "2026-11-13",
       "posted_label": "Posted 27 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:bah/BAH_Jobs:R0249863",
@@ -285,10 +339,10 @@
       "area_label": "Colorado Springs",
       "location": "Lexington, MA; Arlington, VA; Tampa, FL; Montgomery, AL; Colorado Springs, CO",
       "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Lexington-MA/DevOps-Backend-Engineer_R0249863",
-      "posted": "2026-11-09",
+      "posted": "2026-11-10",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ232104-1",
@@ -303,10 +357,10 @@
       "area_label": "Colorado Springs",
       "location": "USA CO Colorado Springs",
       "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CO-Colorado-Springs/Help-Desk-Technician---Swing-Shift---TS-SCI-W--POLY_RQ232104-1",
-      "posted": "2026-12-02",
+      "posted": "2026-12-03",
       "posted_label": "Posted 7 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ232274-1",
@@ -321,10 +375,10 @@
       "area_label": "Colorado Springs",
       "location": "USA CO Colorado Springs",
       "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CO-Colorado-Springs/Help-Desk-Trainer--TS-SCI-W--POLY_RQ232274-1",
-      "posted": "2026-12-02",
+      "posted": "2026-12-03",
       "posted_label": "Posted 7 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ233294-1",
@@ -339,10 +393,10 @@
       "area_label": "Colorado Springs",
       "location": "USA CO Colorado Springs",
       "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CO-Colorado-Springs/Help-Desk-Technician--SWINGS---TS-SCI-w--POLY_RQ233294-1",
-      "posted": "2026-12-04",
+      "posted": "2026-12-05",
       "posted_label": "Posted 5 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ224143-1",
@@ -357,10 +411,10 @@
       "area_label": "Colorado Springs",
       "location": "USA CO Colorado Springs - 8610 Explorer Dr (COC036); USA CO Colorado Springs; USA DC Washington",
       "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CO-Colorado-Springs---8610-Explorer-Dr-COC036/Cyber-Security-Analyst-Advisor--SWINGS---TS-SCI-W--POLY_RQ224143-1",
-      "posted": "2026-12-08",
+      "posted": "2026-12-09",
       "posted_label": "Posted Yesterday",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ233480-1",
@@ -375,10 +429,10 @@
       "area_label": "Colorado Springs",
       "location": "USA CO Colorado Springs - 8610 Explorer Dr (COC036)",
       "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CO-Colorado-Springs---8610-Explorer-Dr-COC036/Help-Desk-Tech---MIDS---TS-SCI-w-Polygraph_RQ233480-1",
-      "posted": "2026-12-05",
+      "posted": "2026-12-06",
       "posted_label": "Posted 4 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ228330-1",
@@ -393,10 +447,10 @@
       "area_label": "Colorado Springs",
       "location": "USA VA Reston; USA CO Colorado Springs; USA DC Washington",
       "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Reston/Cyber-Intrusion-Detection-System-Administrator---TS-SCI-with-Polygraph_RQ228330-1",
-      "posted": "2026-12-02",
+      "posted": "2026-12-03",
       "posted_label": "Posted 7 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ222120-1",
@@ -411,10 +465,10 @@
       "area_label": "Colorado Springs",
       "location": "USA VA Reston - 12310 Sunrise Valley Dr (VAC074); USA CO Colorado Springs; USA DC Bolling AFB",
       "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Reston---12310-Sunrise-Valley-Dr-VAC074/Cyber-SOC-Incident-Detector--MIDS-Shift----TS-SCI-with-Polygraph_RQ222120-1",
-      "posted": "2026-12-08",
+      "posted": "2026-12-09",
       "posted_label": "Posted Yesterday",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:starfish/Careers:R2267",
@@ -432,7 +486,7 @@
       "posted": "2026-12-08",
       "posted_label": "Posted 2 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "gh:trace3:8282501",
@@ -450,7 +504,7 @@
       "posted": "2026-10-14",
       "posted_label": "Posted 2026-10-14",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "pg:584cbad77580c52e",
@@ -468,7 +522,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "pg:d23ed53acf462f96",
@@ -486,7 +540,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "pg:9a5f4147d5b10d26",
@@ -504,7 +558,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "pg:74c2c5e368505971",
@@ -522,7 +576,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "taleo:cu.taleo.net:41123",
@@ -540,7 +594,7 @@
       "posted": null,
       "posted_label": "Sep 24, 2026",
       "extra": "",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:mtb/Campus:R92529",
@@ -558,7 +612,7 @@
       "posted": "2026-12-03",
       "posted_label": "Posted 7 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:mtb/Campus:R91935",
@@ -576,7 +630,7 @@
       "posted": "2026-11-18",
       "posted_label": "Posted 22 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:mtb/Campus:R91938",
@@ -594,7 +648,7 @@
       "posted": "2026-11-18",
       "posted_label": "Posted 22 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:mtb/Campus:R92087",
@@ -612,7 +666,7 @@
       "posted": "2026-11-18",
       "posted_label": "Posted 22 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:mtb/Campus:R91554",
@@ -630,7 +684,7 @@
       "posted": "2026-11-13",
       "posted_label": "Posted 27 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:mtb/Campus:R91480",
@@ -648,7 +702,7 @@
       "posted": "2026-11-13",
       "posted_label": "Posted 27 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:mtb/Campus:R91500",
@@ -666,7 +720,7 @@
       "posted": "2026-11-10",
       "posted_label": "Posted 30 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:mtb/Campus:R91770",
@@ -684,7 +738,7 @@
       "posted": "2026-11-10",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:mtb/Campus:R91745",
@@ -702,7 +756,7 @@
       "posted": "2026-11-10",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:mtb/Campus:R91458",
@@ -720,7 +774,7 @@
       "posted": "2026-11-10",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:mtb/Campus:R91594",
@@ -738,7 +792,7 @@
       "posted": "2026-11-10",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:mtb/Campus:R91350",
@@ -756,7 +810,7 @@
       "posted": "2026-11-10",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:pwc/US_Experienced_Careers:774432WD",
@@ -774,7 +828,7 @@
       "posted": "2026-11-17",
       "posted_label": "Posted 23 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:pwc/US_Experienced_Careers:773194WD",
@@ -792,7 +846,7 @@
       "posted": "2026-11-11",
       "posted_label": "Posted 29 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:csusystem/fortcollins_careers:R2026107779",
@@ -810,43 +864,79 @@
       "posted": "2026-11-10",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
-      "uid": "usajobs:892681700",
-      "first_seen": "2026-12-03T05:49:55Z",
-      "baseline": true,
-      "source": "USAJOBS San Antonio",
-      "employer": "Administrative Office of the U.S. Courts",
-      "title": "Information Technology Specialist (Applications Software)",
-      "category": "itanalyst",
-      "category_label": "IT analyst / specialist",
+      "uid": "wd:usaa/USAAJOBSWD:R0122117",
+      "first_seen": "2026-12-10T05:43:17Z",
+      "baseline": false,
+      "source": "USAA",
+      "employer": "USAA",
+      "title": "Information Security Engineer (Intermediate) – Identity Governance & Administration (SailPoint)",
+      "category": "iamgrc",
+      "category_label": "Access / GRC",
       "area": "sa",
       "area_label": "San Antonio",
-      "location": "San Antonio, Texas",
-      "url": "https://www.usajobs.gov:443/job/892681700",
-      "posted": "2026-12-02",
-      "posted_label": "Opened 2026-12-02, closes 2026-12-22",
-      "extra": "AD-0 · fed-competitive, fed-excepted, public, vet",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "location": "San Antonio Home Office I; Charlotte, NC - CENTS; Plano Legacy",
+      "url": "https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Information-Security-Engineer--Intermediate----Identity-Governance---Administration--SailPoint-_R0122117",
+      "posted": "2026-12-10",
+      "posted_label": "Posted Today",
+      "extra": "",
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
-      "uid": "usajobs:894864300",
-      "first_seen": "2026-12-03T05:49:55Z",
-      "baseline": true,
-      "source": "USAJOBS San Antonio",
-      "employer": "United States Army Installation Management Command",
-      "title": "INFORMATION TECHNOLOGY SPECIALIST (SYSADMIN), NF-04",
-      "category": "sysadmin",
-      "category_label": "Sysadmin",
+      "uid": "wd:usaa/USAAJOBSWD:R0122116-1",
+      "first_seen": "2026-12-10T05:43:17Z",
+      "baseline": false,
+      "source": "USAA",
+      "employer": "USAA",
+      "title": "Information Security Engineer (Mid-Level) - Identity Governance & Administration (SailPoint)",
+      "category": "iamgrc",
+      "category_label": "Access / GRC",
       "area": "sa",
       "area_label": "San Antonio",
-      "location": "Fort Sam Houston, Texas",
-      "url": "https://www.usajobs.gov:443/job/894864300",
-      "posted": "2026-12-02",
-      "posted_label": "Opened 2026-12-02, closes 2026-12-16",
-      "extra": "NF-4 · public",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "location": "San Antonio Home Office I; Charlotte, NC - CENTS; Plano Legacy",
+      "url": "https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Information-Security-Engineer--Mid-Level----Identity-Governance---Administration--SailPoint-_R0122116-1",
+      "posted": "2026-12-10",
+      "posted_label": "Posted Today",
+      "extra": "",
+      "last_seen": "2026-12-10T05:43:17Z"
+    },
+    {
+      "uid": "wd:bah/BAH_Jobs:R0250834",
+      "first_seen": "2026-12-10T05:43:17Z",
+      "baseline": false,
+      "source": "Booz Allen (defense)",
+      "employer": "Booz Allen Hamilton",
+      "title": "SIGINT Target Digital Network Analyst",
+      "category": "network",
+      "category_label": "Network",
+      "area": "sa",
+      "area_label": "San Antonio",
+      "location": "Fort Sam Houston, TX",
+      "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Fort-Sam-Houston-TX/SIGINT-Target-Digital-Network-Analyst_R0250834",
+      "posted": "2026-12-10",
+      "posted_label": "Posted Today",
+      "extra": "Check clearance: OK if 'ability to obtain'",
+      "last_seen": "2026-12-10T05:43:17Z"
+    },
+    {
+      "uid": "wd:bah/BAH_Jobs:R0248086",
+      "first_seen": "2026-12-10T05:43:17Z",
+      "baseline": false,
+      "source": "Booz Allen (defense)",
+      "employer": "Booz Allen Hamilton",
+      "title": "DevOps Engineer",
+      "category": "cloud",
+      "category_label": "Cloud / DevOps",
+      "area": "sa",
+      "area_label": "San Antonio",
+      "location": "San Antonio, TX",
+      "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/San-Antonio-TX/DevOps-Engineer_R0248086",
+      "posted": "2026-12-10",
+      "posted_label": "Posted Today",
+      "extra": "Check clearance: OK if 'ability to obtain'",
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R70834",
@@ -861,10 +951,10 @@
       "area_label": "San Antonio",
       "location": "San Antonio, TX",
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/San-Antonio-TX/Security-Operations-Center--SOC--Analyst-I_R70834",
-      "posted": "2026-12-02",
+      "posted": "2026-12-03",
       "posted_label": "Posted 7 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R69854",
@@ -879,10 +969,10 @@
       "area_label": "San Antonio",
       "location": "San Antonio, TX",
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/San-Antonio-TX/Security-Operations-Center--SOC--Analyst-I--Night-Shift-_R69854",
-      "posted": "2026-11-18",
+      "posted": "2026-11-19",
       "posted_label": "Posted 21 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R70696",
@@ -897,10 +987,10 @@
       "area_label": "Remote",
       "location": "Texas Remote Work",
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Texas-Remote-Work/Field-Engineer---DFW_R70696",
-      "posted": "2026-11-19",
+      "posted": "2026-11-20",
       "posted_label": "Posted 20 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R63977",
@@ -915,10 +1005,10 @@
       "area_label": "Remote",
       "location": "Colorado Remote Work, More...",
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Colorado-Remote-Work/Field-Engineer---Emergency-Call-Handling_R63977",
-      "posted": "2026-12-01",
+      "posted": "2026-12-02",
       "posted_label": "Posted 8 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R70233",
@@ -933,10 +1023,10 @@
       "area_label": "Remote",
       "location": "New York Remote Work, More...",
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/New-York-Remote-Work/Software-Systems-Technical-Support_R70233",
-      "posted": "2026-11-09",
+      "posted": "2026-11-10",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R70315",
@@ -951,10 +1041,10 @@
       "area_label": "Remote",
       "location": "New York Remote Work",
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/New-York-Remote-Work/Network-Engineer---Eastern-Region---US-Remote_R70315",
-      "posted": "2026-11-30",
+      "posted": "2026-12-01",
       "posted_label": "Posted 9 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "pg:4397719307f7a520",
@@ -972,7 +1062,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "Denver metro: check office days.",
-      "last_seen": "2026-12-10T00:20:23Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "ef:lockheedmartin.com:996478408132",
@@ -990,7 +1080,7 @@
       "posted": "2026-12-10",
       "posted_label": "Posted Dec 09",
       "extra": "Check clearance: OK if 'ability to obtain'. Denver metro: check office days.",
-      "last_seen": "2026-12-10T00:20:23Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R71081",
@@ -1005,10 +1095,10 @@
       "area_label": "Denver metro",
       "location": "Westminster, CO, More...",
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Westminster-CO/Ecosystem-Technical-Support-Specialist--Hybrid-_R71081",
-      "posted": "2026-12-07",
+      "posted": "2026-12-08",
       "posted_label": "Posted 2 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-09T14:51:24Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     },
     {
       "uid": "gh:trace3:8444460",
@@ -1026,7 +1116,7 @@
       "posted": "2026-12-03",
       "posted_label": "Posted 2026-12-03",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-10T00:15:03Z"
+      "last_seen": "2026-12-10T05:43:17Z"
     }
   ]
 }

@@ -436,3 +436,18 @@ def test_fetch_eightfold_stops_on_old_posts():
     http = _FakeHttp([{"data": {"count": 500, "positions": old}}])
     jobs = poller.fetch_eightfold(http, {"name": "x", "url": "https://a.eightfold.ai", "domain": "a.com"}, M, CFG)
     assert len(jobs) == 10 and len(http.calls) == 1
+
+
+def test_title_cut_cleans_radancy_link_text():
+    html = ('<a href="/job/centennial/desktop/1/2">Desktop Support Technician Centennial, CO Information Technology 12/08/2026</a>'
+            '<a href="/job/buffalo/field-tech/1/3">Full Time Field Technician I Field Operations Buffalo, NY VIEW JOB</a>')
+    class R:
+        status_code, text = 200, html
+    class H:
+        def get(self, url, **kw): return R()
+    srcs = {s["name"]: s for s in CFG["sources"]}
+    a = dict(srcs["Comcast Denver metro (CSU employer)"], link_pattern="/job/")
+    b = dict(srcs["Spectrum Buffalo (CSU employer)"], link_pattern="/job/")
+    assert [j["title"] for j in poller.fetch_page(H(), a, M, CFG)][0] == "Desktop Support Technician"
+    titles_b = [j["title"] for j in poller.fetch_page(H(), b, M, CFG)]
+    assert titles_b and titles_b[-1].startswith("Field Technician I")

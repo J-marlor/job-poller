@@ -513,6 +513,7 @@ sources:
     type: page
     url: https://jobs.comcast.com/search-jobs/Centennial%2C%20CO
     link_pattern: '/job/(centennial|englewood|denver|lakewood|littleton|aurora|greenwood-village)/'
+    title_cut: ['\s+(Centennial|Englewood|Denver|Lakewood|Littleton|Aurora|Greenwood Village|Colorado Springs|Lone Tree|Highlands Ranch), CO\b.*$']
     area: den
     extra: "Denver metro: check office days."
   - name: Comcast Colorado Springs (CSU employer)
@@ -520,12 +521,14 @@ sources:
     type: page
     url: https://jobs.comcast.com/search-jobs/Colorado%20Springs%2C%20CO
     link_pattern: '/job/colorado-springs/'
+    title_cut: ['\s+(Centennial|Englewood|Denver|Lakewood|Littleton|Aurora|Greenwood Village|Colorado Springs|Lone Tree|Highlands Ranch), CO\b.*$']
     area: cos
   - name: Charles Schwab (CSU employer)
     employer: Charles Schwab
     type: page
     url: https://www.schwabjobs.com/search-jobs/Lone%20Tree%2C%20CO
     link_pattern: '/job/lone-tree/'
+    title_cut: ['\s+(Centennial|Englewood|Denver|Lakewood|Littleton|Aurora|Greenwood Village|Colorado Springs|Lone Tree|Highlands Ranch), CO\b.*$']
     area: den
     extra: "Denver metro: check office days."
   - name: Spectrum Colorado Springs (CSU employer)
@@ -533,16 +536,19 @@ sources:
     type: page
     url: https://jobs.spectrum.com/search-jobs/Colorado%20Springs%2C%20CO
     link_pattern: '/job/(colorado-springs|monument|fountain|pueblo)/'
+    title_cut: ['^(full|part)[ -]time\s+', '\s+(VIEW JOB)\s*$', '\s+(Buffalo|San Antonio|Colorado Springs|Amherst|Cheektowaga|Tonawanda|Williamsville|Monument|Fountain|Pueblo), (NY|TX|CO)\b.*$']
     area: cos
   - name: Spectrum Buffalo (CSU employer)
     employer: Spectrum (Charter)
     type: page
     url: https://jobs.spectrum.com/search-jobs/Buffalo%2C%20NY
     link_pattern: '/job/(buffalo|amherst|cheektowaga|tonawanda|williamsville|west-seneca|niagara)'
+    title_cut: ['^(full|part)[ -]time\s+', '\s+(VIEW JOB)\s*$', '\s+(Buffalo|San Antonio|Colorado Springs|Amherst|Cheektowaga|Tonawanda|Williamsville|Monument|Fountain|Pueblo), (NY|TX|CO)\b.*$']
     area: buf
   - name: Spectrum San Antonio (CSU employer)
     employer: Spectrum (Charter)
     type: page
     url: https://jobs.spectrum.com/search-jobs/San%20Antonio%2C%20TX
     link_pattern: '/job/san-antonio/'
+    title_cut: ['^(full|part)[ -]time\s+', '\s+(VIEW JOB)\s*$', '\s+(Buffalo|San Antonio|Colorado Springs|Amherst|Cheektowaga|Tonawanda|Williamsville|Monument|Fountain|Pueblo), (NY|TX|CO)\b.*$']
     area: sa

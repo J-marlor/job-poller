@@ -531,7 +531,11 @@ def fetch_page(http: Http, src: dict, matcher: Matcher, cfg: dict) -> list[dict]
     base = src.get("link_base") or url
     board = src.get("board_url") or url
     out, seen_titles = [], set()
+    # `title_cut`: regexes removed from link text (e.g. a trailing "Centennial, CO  Category  12/04/2026")
+    cuts = [re.compile(c, re.I) for c in (src.get("title_cut") or [])]
     for href, text in scan.links:
+        for c in cuts:
+            text = c.sub("", text).strip()
         if not (4 <= len(text) <= 140):
             continue
         if pat and not pat.search(href):

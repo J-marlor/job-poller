@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:46:41Z",
+  "generated_at": "2026-12-17T08:26:19Z",
   "sources": [
     {
       "name": "USAJOBS Colorado Springs",
@@ -69,11 +69,11 @@
       "name": "USAA",
       "type": "workday",
       "ok": true,
-      "fetched": 160,
+      "fetched": 140,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 192 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 185 jobs on board"
     },
     {
       "name": "Colorado State University",
@@ -83,7 +83,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd12.myworkdaysite.com; 313 jobs on board"
+      "detail": "via wd12.myworkdaysite.com; 312 jobs on board"
     },
     {
       "name": "M&T Bank (early career)",
@@ -129,17 +129,17 @@
       "name": "Intermountain Health",
       "type": "workday",
       "ok": true,
-      "fetched": 165,
+      "fetched": 164,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd108.myworkdaysite.com; 1277 jobs on board"
+      "detail": "via wd108.myworkdaysite.com; 1257 jobs on board"
     },
     {
       "name": "PwC",
       "type": "workday",
       "ok": true,
-      "fetched": 111,
+      "fetched": 110,
       "matched": 2,
       "new": 0,
       "error": "",
@@ -200,7 +200,7 @@
       "matched": 2,
       "new": 0,
       "error": "",
-      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 73 KB, 30 links, 244 text lines, 20 job links (e.g. Fleet Technician II - Day Shift/Night Shift, Business Support Specialist I, Behavioral Health Clinical Navigator II (HOP)); sample: Job Postings found | Fleet Technician II - Day Shift/Night Shift | Fleet Management - City of Colorado Springs, CO | Classified - Full Time | $28.54 - $34.27 Hourly | Category: Fleet Services / Safety / Automotive | Division: Support Services | Poste"
+      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 73 KB, 30 links, 242 text lines, 20 job links (e.g. Fleet Technician II - Day Shift/Night Shift, Business Support Specialist I, Behavioral Health Clinical Navigator II (HOP)); sample: Job Postings found | Fleet Technician II - Day Shift/Night Shift | Fleet Management - City of Colorado Springs, CO | Classified - Full Time | $28.54 - $34.27 Hourly | Category: Fleet Services / Safety / Automotive | Division: Support Services | Poste"
     },
     {
       "name": "Colorado Springs Utilities",
@@ -330,7 +330,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 3468 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 3459 jobs on board"
     },
     {
       "name": "RTX / Raytheon (defense)",
@@ -340,17 +340,17 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 3542 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 3540 jobs on board"
     },
     {
       "name": "Boeing (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 138,
+      "fetched": 139,
       "matched": 2,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 867 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 841 jobs on board"
     },
     {
       "name": "Booz Allen (defense)",
@@ -360,7 +360,7 @@
       "matched": 4,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 1972 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 1967 jobs on board"
     },
     {
       "name": "Leidos (defense)",
@@ -376,11 +376,11 @@
       "name": "GDIT (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 137,
+      "fetched": 138,
       "matched": 7,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1297 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 1306 jobs on board"
     },
     {
       "name": "KBR (defense)",
@@ -400,17 +400,17 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1841 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 1847 jobs on board"
     },
     {
       "name": "Amentum (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 145,
-      "matched": 2,
+      "fetched": 142,
+      "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 3146 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 3120 jobs on board"
     },
     {
       "name": "Torch Technologies (defense)",
@@ -420,7 +420,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd501.myworkdaysite.com; 172 jobs on board"
+      "detail": "via wd501.myworkdaysite.com; 174 jobs on board"
     },
     {
       "name": "Trace3 (defense)",
@@ -489,7 +489,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "jobs in search: Littleton, CO: 1026, Highlands Ranch, CO: 1013, Aurora, CO: 25"
+      "detail": "jobs in search: Littleton, CO: 1009, Highlands Ranch, CO: 996, Aurora, CO: 25"
     },
     {
       "name": "Lockheed Martin San Antonio (CSU employer)",
@@ -515,11 +515,11 @@
       "name": "United Launch Alliance (CSU employer)",
       "type": "page",
       "ok": true,
-      "fetched": 2,
-      "matched": 2,
+      "fetched": 0,
+      "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.ulalaunch.com/search/?q=&locationsearch=Centennial: HTTP 200, 136 KB, 189 links, 311 text lines, 50 job links (e.g. Strength Analyst 1 - Vulcan Development, Strength Analyst 1 - Vulcan Development, Systems Engineer 2); sample: Modify Cookie Preferences | Accept All Cookies | Skip to main content | View Profile | About ULA | Benefits | Internships | Military and Veterans | Mission Success | Jobs by Location | Denver, Colorado | Cape Canaveral, Florida | Decatur, Alabama | P"
+      "detail": "https://jobs.ulalaunch.com/search/?q=&locationsearch=Centennial: HTTP 200, 136 KB, 189 links, 311 text lines, 50 job links (e.g. IT Network Architect 5, IT Network Architect 5, Information Technology Internship Summer 2027); sample: Modify Cookie Preferences | Accept All Cookies | Skip to main content | View Profile | About ULA | Benefits | Internships | Military and Veterans | Mission Success | Jobs by Location | Denver, Colorado | Cape Canaveral, Florida | Decatur, Alabama | P"
     },
     {
       "name": "Comcast Denver metro (CSU employer)",
@@ -559,7 +559,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 1041 KB, 269 links, 2369 text lines, 1 job links (e.g. Full Time Customer Service Billing Representative Customer Service, Customer Operations Colorado Springs, CO VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 1042 KB, 269 links, 2373 text lines, 1 job links (e.g. Full Time Customer Service Billing Representative Customer Service, Customer Operations Colorado Springs, CO VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     },
     {
       "name": "Spectrum Buffalo (CSU employer)",
@@ -569,7 +569,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/Buffalo%2C%20NY: HTTP 200, 1230 KB, 268 links, 2970 text lines, 3 job links (e.g. Full Time Community Solutions Customer Service Representative I Call Center, Customer Operations, Customer Service Buffalo, NY VIEW JOB, Full Time Business Account Executive Outside Sales, Sales Buffalo, NY VIEW JOB, Full Time Advertising Account Executive- up to $119K OTE Ad Sales, Ad Sales, Sales Buffalo, NY VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/Buffalo%2C%20NY: HTTP 200, 1230 KB, 268 links, 2974 text lines, 3 job links (e.g. Full Time Community Solutions Customer Service Representative I Call Center, Customer Operations, Customer Service Buffalo, NY VIEW JOB, Full Time Business Account Executive Outside Sales, Sales Buffalo, NY VIEW JOB, Full Time Advertising Account Executive- up to $119K OTE Ad Sales, Ad Sales, Sales Buffalo, NY VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     },
     {
       "name": "Spectrum San Antonio (CSU employer)",
@@ -579,7 +579,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/San%20Antonio%2C%20TX: HTTP 200, 1167 KB, 268 links, 2766 text lines, 15 job links (e.g. Full Time Customer Service Collections Professional (Recovery) - $20.00/hr. + Commission Billing Operations, Credit Services, Customer Operations San Antonio, TX VIEW JOB, Full Time Mid Market Account Manager Account Management, Business Analysis, Business Development San Antonio, TX VIEW JOB, Full Time Business Account Executive Outside Sales, Sales San Antonio, TX VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/San%20Antonio%2C%20TX: HTTP 200, 1170 KB, 268 links, 2778 text lines, 15 job links (e.g. Full Time Customer Service Collections Professional (Recovery) - $20.00/hr. + Commission Billing Operations, Credit Services, Customer Operations San Antonio, TX VIEW JOB, Full Time Mid Market Account Manager Account Management, Business Analysis, Business Development San Antonio, TX VIEW JOB, Full Time Business Account Executive Outside Sales, Sales San Antonio, TX VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     }
   ]
 }

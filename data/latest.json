@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:55:10Z",
+  "generated_at": "2026-12-17T22:03:47Z",
   "note": "New entry-level IT matches from the last 14 days. 'baseline' = already open when the poller started watching that source. 'last_seen' = last run the posting was still listed.",
   "jobs": [
     {
@@ -18,7 +18,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:bah/BAH_Jobs:R0255521",
@@ -36,7 +36,7 @@
       "posted": "2026-12-17",
       "posted_label": "Posted Today",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:pae/Amentum_Careers:R0178259",
@@ -54,7 +54,7 @@
       "posted": "2026-12-17",
       "posted_label": "Posted Today",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:ngc/Northrop_Grumman_External_Site:R10264430",
@@ -72,7 +72,7 @@
       "posted": "2026-12-16",
       "posted_label": "Posted Yesterday",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "usajobs:893812900",
@@ -90,7 +90,7 @@
       "posted": "2026-12-15",
       "posted_label": "Opened 2026-12-15, closes 2026-12-22",
       "extra": "NH-3 · public",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ234022-1",
@@ -108,7 +108,7 @@
       "posted": "2026-12-16",
       "posted_label": "Posted Yesterday",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "pg:7ef656229dd44112",
@@ -162,7 +162,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "pg:3cc4f0b71ab9f927",
@@ -198,7 +198,7 @@
       "posted": "2026-12-10",
       "posted_label": "Opened 2026-12-10, closes 2026-12-18",
       "extra": "NH-3 · public",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:boeing/EXTERNAL_CAREERS:JR2026531129-1",
@@ -216,7 +216,7 @@
       "posted": "2026-12-10",
       "posted_label": "Posted 7 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "ef:lockheedmartin.com:996476200445",
@@ -234,7 +234,7 @@
       "posted": "2026-11-19",
       "posted_label": "Posted Nov 19",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "ef:caci.com:1443154745252",
@@ -252,7 +252,7 @@
       "posted": "2026-12-08",
       "posted_label": "Posted Dec 08",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "ef:caci.com:1443154885461",
@@ -270,7 +270,7 @@
       "posted": "2026-12-15",
       "posted_label": "Posted Dec 15",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "ef:caci.com:1443154058988",
@@ -288,7 +288,7 @@
       "posted": "2026-11-19",
       "posted_label": "Posted Nov 19",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "ef:caci.com:1443153738432",
@@ -306,7 +306,7 @@
       "posted": "2026-09-29",
       "posted_label": "Posted Sep 29",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "pg:91b03f6334b32be2",
@@ -342,7 +342,7 @@
       "posted": "2026-12-07",
       "posted_label": "Posted 2026-12-07",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "pg:12f024c0cb5bc114",
@@ -378,7 +378,7 @@
       "posted": "2026-12-02",
       "posted_label": "Posted 15 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:bah/BAH_Jobs:R0251731",
@@ -396,7 +396,7 @@
       "posted": "2026-11-17",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:bah/BAH_Jobs:R0247470",
@@ -414,7 +414,7 @@
       "posted": "2026-11-17",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:bah/BAH_Jobs:R0249863",
@@ -432,7 +432,7 @@
       "posted": "2026-12-10",
       "posted_label": "Posted 7 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ232104-1",
@@ -450,7 +450,7 @@
       "posted": "2026-12-02",
       "posted_label": "Posted 15 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ232274-1",
@@ -468,7 +468,7 @@
       "posted": "2026-12-02",
       "posted_label": "Posted 15 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ233294-1",
@@ -486,7 +486,7 @@
       "posted": "2026-12-04",
       "posted_label": "Posted 13 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ224143-1",
@@ -504,7 +504,7 @@
       "posted": "2026-12-08",
       "posted_label": "Posted 9 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ233480-1",
@@ -522,7 +522,7 @@
       "posted": "2026-12-05",
       "posted_label": "Posted 12 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ222120-1",
@@ -540,7 +540,7 @@
       "posted": "2026-12-08",
       "posted_label": "Posted 9 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:starfish/Careers:R2267",
@@ -558,7 +558,7 @@
       "posted": "2026-12-07",
       "posted_label": "Posted 10 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "gh:trace3:8282501",
@@ -576,7 +576,7 @@
       "posted": "2026-10-14",
       "posted_label": "Posted 2026-10-14",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "pg:584cbad77580c52e",
@@ -630,7 +630,7 @@
       "posted": "2026-12-14",
       "posted_label": "Posted 3 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:mtb/Campus:R92529",
@@ -648,7 +648,7 @@
       "posted": "2026-12-02",
       "posted_label": "Posted 15 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:mtb/Campus:R91935",
@@ -666,7 +666,7 @@
       "posted": "2026-11-17",
       "posted_label": "Posted 30 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:mtb/Campus:R91938",
@@ -684,7 +684,7 @@
       "posted": "2026-11-17",
       "posted_label": "Posted 30 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:mtb/Campus:R92087",
@@ -702,7 +702,7 @@
       "posted": "2026-11-17",
       "posted_label": "Posted 30 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:mtb/Campus:R91554",
@@ -720,7 +720,7 @@
       "posted": "2026-11-17",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:mtb/Campus:R91480",
@@ -738,7 +738,7 @@
       "posted": "2026-11-17",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:mtb/Campus:R91500",
@@ -756,7 +756,7 @@
       "posted": "2026-11-17",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:mtb/Campus:R91770",
@@ -774,7 +774,7 @@
       "posted": "2026-11-17",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:mtb/Campus:R91745",
@@ -792,7 +792,7 @@
       "posted": "2026-11-17",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:mtb/Campus:R91458",
@@ -810,7 +810,7 @@
       "posted": "2026-11-17",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:mtb/Campus:R91594",
@@ -828,7 +828,7 @@
       "posted": "2026-11-17",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:pwc/US_Experienced_Careers:774432WD",
@@ -846,7 +846,7 @@
       "posted": "2026-11-17",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:pwc/US_Experienced_Careers:773194WD",
@@ -864,43 +864,25 @@
       "posted": "2026-11-17",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
-      "uid": "wd:csusystem/fortcollins_careers:R2026107779",
-      "first_seen": "2026-12-15T10:04:22Z",
+      "uid": "wd:boeing/EXTERNAL_CAREERS:JR2026531109-1",
+      "first_seen": "2026-12-17T22:03:47Z",
       "baseline": false,
-      "source": "Colorado State University",
-      "employer": "Colorado State University",
-      "title": "Research Computing & Systems Administrator",
-      "category": "sysadmin",
-      "category_label": "Sysadmin",
-      "area": "foco",
-      "area_label": "Fort Collins / Loveland",
-      "location": "Fort Collins, CO",
-      "url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Research-Computing---Systems-Administrator_R2026107779",
-      "posted": "2026-11-17",
-      "posted_label": "Posted 30+ Days Ago",
-      "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
-    },
-    {
-      "uid": "wd:bah/BAH_Jobs:R0255460",
-      "first_seen": "2026-12-16T21:03:14Z",
-      "baseline": false,
-      "source": "Booz Allen (defense)",
-      "employer": "Booz Allen Hamilton",
-      "title": "SIGINT Target Digital Network Analyst",
-      "category": "network",
-      "category_label": "Network",
+      "source": "Boeing (defense)",
+      "employer": "Boeing",
+      "title": "Mid-Level Industrial Security Specialist",
+      "category": "soc",
+      "category_label": "SOC / security",
       "area": "sa",
       "area_label": "San Antonio",
-      "location": "Fort Sam Houston, TX",
-      "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Fort-Sam-Houston-TX/SIGINT-Target-Digital-Network-Analyst_R0255460",
-      "posted": "2026-12-16",
-      "posted_label": "Posted Yesterday",
+      "location": "USA - San Antonio, TX",
+      "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---San-Antonio-TX/Mid-Level-Industrial-Security-Specialist_JR2026531109-1",
+      "posted": "2026-12-17",
+      "posted_label": "Posted Today",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "usajobs:896435500",
@@ -918,7 +900,7 @@
       "posted": "2026-12-14",
       "posted_label": "Opened 2026-12-14, closes 2026-12-28",
       "extra": "AD-0 · fed-internal-search",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R70834",
@@ -936,7 +918,7 @@
       "posted": "2026-12-02",
       "posted_label": "Posted 15 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R69854",
@@ -954,7 +936,7 @@
       "posted": "2026-11-18",
       "posted_label": "Posted 29 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:crowdstrike/crowdstrikecareers:R29936",
@@ -972,7 +954,7 @@
       "posted": "2026-12-11",
       "posted_label": "Posted 6 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R70233",
@@ -990,7 +972,7 @@
       "posted": "2026-11-17",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "ef:lockheedmartin.com:996478494863",
@@ -1005,10 +987,10 @@
       "area_label": "Denver metro",
       "location": "Highlands Ranch, CO",
       "url": "https://lockheedmartin.eightfold.ai/careers/job/996478494863",
-      "posted": "2026-12-15",
+      "posted": "2026-12-14",
       "posted_label": "Posted Dec 14",
       "extra": "Check clearance: OK if 'ability to obtain'. Denver metro: check office days.",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "pg:4397719307f7a520",
@@ -1026,7 +1008,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "Denver metro: check office days.",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     },
     {
       "uid": "gh:trace3:8444460",
@@ -1044,7 +1026,7 @@
       "posted": "2026-12-03",
       "posted_label": "Posted 2026-12-03",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-17T17:55:10Z"
+      "last_seen": "2026-12-17T22:03:47Z"
     }
   ]
 }

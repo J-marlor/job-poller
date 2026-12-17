@@ -122,158 +122,159 @@
     "wd:pae/Amentum_Careers:R0174750": "2026-12-16",
     "pg:efa8fca00ab2b1de": "2026-12-17",
     "wd:bah/BAH_Jobs:R0255521": "2026-12-17",
-    "wd:pae/Amentum_Careers:R0178259": "2026-12-17"
+    "wd:pae/Amentum_Careers:R0178259": "2026-12-17",
+    "wd:boeing/EXTERNAL_CAREERS:JR2026531109-1": "2026-12-17"
   },
   "sources": {
     "USAJOBS Colorado Springs": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "USAJOBS Buffalo": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "USAJOBS Fort Collins": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "USAJOBS Helena": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "USAJOBS San Antonio": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "USAJOBS Remote": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Academy District 20": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "USAA": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Colorado State University": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "M&T Bank (early career)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Motorola Solutions": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Proofpoint": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Zayo": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Intermountain Health": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "PwC": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "CrowdStrike": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Ent Credit Union": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Habitat Health": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Telnyx": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Bluestaq": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "City of Colorado Springs": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Colorado Springs Utilities": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Falcon D49": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Harrison D2": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Fountain-Fort Carson D8": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Cheyenne Mountain D12": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Lewis-Palmer D38": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Manitou Springs D14": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Pikes Peak BOCES": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "UCCS (CU Careers)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Colorado Technical University (Perdoceo)": {
       "initialized": false,
@@ -287,42 +288,42 @@
     "Colorado College": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Pikes Peak State College (CCCS board)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Front Range CC Larimer (CCCS board)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Northrop Grumman (defense)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "RTX / Raytheon (defense)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Boeing (defense)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Booz Allen (defense)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Leidos (defense)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "SAIC (defense)": {
       "initialized": false,
@@ -331,12 +332,12 @@
     "GDIT (defense)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "KBR (defense)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "MITRE (defense)": {
       "initialized": true,
@@ -350,7 +351,7 @@
     "Parsons (defense)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Jacobs (defense)": {
       "initialized": false,
@@ -358,18 +359,18 @@
     },
     "Peraton (defense)": {
       "initialized": true,
-      "fails": 1,
+      "fails": 2,
       "last_ok": "2026-12-17T08:26:19Z"
     },
     "Amentum (defense)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Torch Technologies (defense)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Sierra Space (defense)": {
       "initialized": false,
@@ -390,7 +391,7 @@
     "Trace3 (defense)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Lockheed Martin (defense)": {
       "initialized": true,
@@ -400,7 +401,7 @@
     "L3Harris (defense)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Serco (defense)": {
       "initialized": false,
@@ -408,28 +409,28 @@
     },
     "Apogee Engineering (defense)": {
       "initialized": true,
-      "fails": 1,
+      "fails": 2,
       "last_ok": "2026-12-17T08:26:19Z"
     },
     "Entarian (defense)": {
       "initialized": true,
-      "fails": 1,
+      "fails": 2,
       "last_ok": "2026-12-17T08:26:19Z"
     },
     "Lockheed Martin Colorado Springs (CSU employer)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Lockheed Martin Denver metro (CSU employer)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "United Launch Alliance (CSU employer)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Comcast (CSU employer)": {
       "initialized": false,
@@ -438,7 +439,7 @@
     "Charles Schwab (CSU employer)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "HPE Fort Collins (CSU employer)": {
       "initialized": true,
@@ -453,37 +454,37 @@
     "Spectrum Colorado Springs (CSU employer)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Spectrum Buffalo (CSU employer)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Spectrum San Antonio (CSU employer)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Lockheed Martin San Antonio (CSU employer)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "CACI Colorado Springs (defense)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Comcast Denver metro (CSU employer)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     },
     "Comcast Colorado Springs (CSU employer)": {
       "initialized": true,
       "fails": 0,
-      "last_ok": "2026-12-17T17:55:10Z"
+      "last_ok": "2026-12-17T22:03:47Z"
     }
   },
   "started": true

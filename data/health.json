@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T22:03:47Z",
+  "generated_at": "2026-12-18T01:29:24Z",
   "sources": [
     {
       "name": "USAJOBS Colorado Springs",
       "type": "usajobs",
       "ok": true,
-      "fetched": 2,
-      "matched": 2,
+      "fetched": 1,
+      "matched": 1,
       "new": 0,
       "error": ""
     },
@@ -63,7 +63,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 165 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 164 jobs on board"
     },
     {
       "name": "USAA",
@@ -73,7 +73,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 193 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 200 jobs on board"
     },
     {
       "name": "Colorado State University",
@@ -83,7 +83,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd12.myworkdaysite.com; 321 jobs on board"
+      "detail": "via wd12.myworkdaysite.com; 325 jobs on board"
     },
     {
       "name": "M&T Bank (early career)",
@@ -99,11 +99,11 @@
       "name": "Motorola Solutions",
       "type": "workday",
       "ok": true,
-      "fetched": 209,
+      "fetched": 210,
       "matched": 3,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 66 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 67 jobs on board"
     },
     {
       "name": "Proofpoint",
@@ -113,27 +113,27 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 135 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 137 jobs on board"
     },
     {
       "name": "Zayo",
       "type": "workday",
       "ok": true,
-      "fetched": 178,
+      "fetched": 160,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 190 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 189 jobs on board"
     },
     {
       "name": "Intermountain Health",
       "type": "workday",
       "ok": true,
-      "fetched": 166,
+      "fetched": 164,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd108.myworkdaysite.com; 1296 jobs on board"
+      "detail": "via wd108.myworkdaysite.com; 1311 jobs on board"
     },
     {
       "name": "PwC",
@@ -153,7 +153,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 92 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 94 jobs on board"
     },
     {
       "name": "Ent Credit Union",
@@ -169,7 +169,7 @@
       "name": "Habitat Health",
       "type": "greenhouse",
       "ok": true,
-      "fetched": 28,
+      "fetched": 27,
       "matched": 0,
       "new": 0,
       "error": ""
@@ -200,7 +200,7 @@
       "matched": 2,
       "new": 0,
       "error": "",
-      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 74 KB, 30 links, 248 text lines, 20 job links (e.g. Equipment Operator II - Keep it Clean Operations, Public Works Asset Manager, Senior Analyst - Transit Assets); sample: Job Postings found | Equipment Operator II - Keep it Clean Operations | Public Works - City of Colorado Springs, CO | Classified - Full Time | $25.87 - $31.06 Hourly | Category: Public Works / Construction Maintenance / Construction Trades | Division"
+      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 74 KB, 30 links, 250 text lines, 20 job links (e.g. Equipment Operator II - Keep it Clean Operations, Public Works Asset Manager, Senior Analyst - Transit Assets); sample: Job Postings found | Equipment Operator II - Keep it Clean Operations | Public Works - City of Colorado Springs, CO | Classified - Full Time | $25.87 - $31.06 Hourly | Category: Public Works / Construction Maintenance / Construction Trades | Division"
     },
     {
       "name": "Colorado Springs Utilities",
@@ -230,7 +230,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "HTTP 200, 448 KB, 54 openings listed"
+      "detail": "HTTP 200, 424 KB, 52 openings listed"
     },
     {
       "name": "Fountain-Fort Carson D8",
@@ -300,7 +300,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 202 KB, 65 links, 482 text lines, 4 job links (e.g. Accounting Specialist, Associate Director of Budget Services, Academic Librarian); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join A Team That Transforms Lives | Skip to jobs search results | Category | Search categories | 8 filter options found | Category |"
+      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 202 KB, 65 links, 484 text lines, 3 job links (e.g. Accounting Specialist, Associate Director of Budget Services, Academic Librarian); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join A Team That Transforms Lives | Skip to jobs search results | Category | Search categories | 8 filter options found | Category |"
     },
     {
       "name": "Front Range CC Larimer (CCCS board)",
@@ -310,7 +310,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 202 KB, 65 links, 482 text lines, 3 job links (e.g. Integrated Building Design Instructor (Online Only), Academic Success Center Professional Tutor (Anatomy and Physiology), Interior Architecture and Design Instructor (Larimer Campus and Online)); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join A Team That Transforms Lives | Skip to jobs search results | Category | Search categories | 8 filter options found | Category |"
+      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 202 KB, 65 links, 484 text lines, 3 job links (e.g. Integrated Building Design Instructor (Online Only), Academic Success Center Professional Tutor (Anatomy and Physiology), Interior Architecture and Design Instructor (Larimer Campus and Online)); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join A Team That Transforms Lives | Skip to jobs search results | Category | Search categories | 8 filter options found | Category |"
     },
     {
       "name": "Colorado College",
@@ -320,27 +320,27 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.coloradocollege.edu/jobs/search: HTTP 200, 133 KB, 44 links, 166 text lines, 26 job links (e.g. Early Childhood Teacher, Read more, Occasional Museum Tour Guide); sample: View All Jobs | Human Resources | My Benefits | Why Colorado College | Applicant Login | Kiosk mode | Ignite Your Passion, Unleash Your Potential | Skip to jobs search results | Clear Filters | Category | Search categories | 9 filter options found | "
+      "detail": "https://jobs.coloradocollege.edu/jobs/search: HTTP 200, 133 KB, 44 links, 167 text lines, 26 job links (e.g. Early Childhood Teacher, Read more, Occasional Museum Tour Guide); sample: View All Jobs | Human Resources | My Benefits | Why Colorado College | Applicant Login | Kiosk mode | Ignite Your Passion, Unleash Your Potential | Skip to jobs search results | Clear Filters | Category | Search categories | 9 filter options found | "
     },
     {
       "name": "Northrop Grumman (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 195,
+      "fetched": 197,
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 3487 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 3498 jobs on board"
     },
     {
       "name": "RTX / Raytheon (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 124,
+      "fetched": 125,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 3547 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 3543 jobs on board"
     },
     {
       "name": "Boeing (defense)",
@@ -348,9 +348,9 @@
       "ok": true,
       "fetched": 138,
       "matched": 3,
-      "new": 1,
+      "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 909 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 928 jobs on board"
     },
     {
       "name": "Booz Allen (defense)",
@@ -376,11 +376,11 @@
       "name": "GDIT (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 138,
+      "fetched": 141,
       "matched": 7,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1301 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 1302 jobs on board"
     },
     {
       "name": "KBR (defense)",
@@ -396,21 +396,21 @@
       "name": "Parsons (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 143,
+      "fetched": 144,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1845 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 1848 jobs on board"
     },
     {
       "name": "Amentum (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 142,
-      "matched": 1,
-      "new": 0,
+      "fetched": 141,
+      "matched": 2,
+      "new": 1,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 3110 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 3119 jobs on board"
     },
     {
       "name": "Torch Technologies (defense)",
@@ -449,7 +449,7 @@
       "matched": 0,
       "new": 0,
       "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-apogeeusa.icims.com/jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "name": "Entarian (defense)",
@@ -459,7 +459,7 @@
       "matched": 0,
       "new": 0,
       "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-entarian.icims.com/jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "name": "Peraton (defense)",
@@ -469,7 +469,7 @@
       "matched": 0,
       "new": 0,
       "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-peraton.icims.com/jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "name": "Lockheed Martin Colorado Springs (CSU employer)",
@@ -479,7 +479,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "jobs in search: Colorado Springs, CO: 114"
+      "detail": "jobs in search: Colorado Springs, CO: 115"
     },
     {
       "name": "Lockheed Martin Denver metro (CSU employer)",
@@ -519,7 +519,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.ulalaunch.com/search/?q=&locationsearch=Centennial: HTTP 200, 136 KB, 189 links, 311 text lines, 50 job links (e.g. IT Network Architect 5, IT Network Architect 5, Information Technology Internship Summer 2027); sample: Modify Cookie Preferences | Accept All Cookies | Skip to main content | View Profile | About ULA | Benefits | Internships | Military and Veterans | Mission Success | Jobs by Location | Denver, Colorado | Cape Canaveral, Florida | Decatur, Alabama | P"
+      "detail": "https://jobs.ulalaunch.com/search/?q=&locationsearch=Centennial: HTTP 200, 136 KB, 189 links, 311 text lines, 50 job links (e.g. Senior Systems Engineering Leader 6, Senior Systems Engineering Leader 6, Systems Engineer 3); sample: Modify Cookie Preferences | Accept All Cookies | Skip to main content | View Profile | About ULA | Benefits | Internships | Military and Veterans | Mission Success | Jobs by Location | Denver, Colorado | Cape Canaveral, Florida | Decatur, Alabama | P"
     },
     {
       "name": "Comcast Denver metro (CSU employer)",
@@ -529,7 +529,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.comcast.com/search-jobs/Centennial%2C%20CO: HTTP 200, 456 KB, 58 links, 1230 text lines, 9 job links (e.g. Critical Facilities Engineer, Data Center Critical Infrastructure Engineer, AI Content Specialist); sample: Skip to main content | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | What We Do | Life at Comcast | Benefits | Early Careers | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | Search Jobs | Keyword Search | City"
+      "detail": "https://jobs.comcast.com/search-jobs/Centennial%2C%20CO: HTTP 200, 453 KB, 58 links, 1220 text lines, 9 job links (e.g. Critical Facilities Engineer, Data Center Critical Infrastructure Engineer, AI Content Specialist); sample: Skip to main content | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | What We Do | Life at Comcast | Benefits | Early Careers | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | Search Jobs | Keyword Search | City"
     },
     {
       "name": "Comcast Colorado Springs (CSU employer)",
@@ -539,7 +539,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.comcast.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 467 KB, 58 links, 1257 text lines, 3 job links (e.g. Xfinity Retail Sales Consultant, Xfinity Mobile Retail Service Associate, Xfinity Retail Sales Consultant); sample: Skip to main content | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | What We Do | Life at Comcast | Benefits | Early Careers | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | Search Jobs | Keyword Search | City"
+      "detail": "https://jobs.comcast.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 463 KB, 58 links, 1247 text lines, 2 job links (e.g. Xfinity Retail Sales Consultant, Xfinity Retail Sales Consultant); sample: Skip to main content | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | What We Do | Life at Comcast | Benefits | Early Careers | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | Search Jobs | Keyword Search | City"
     },
     {
       "name": "Charles Schwab (CSU employer)",
@@ -559,7 +559,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 1043 KB, 269 links, 2384 text lines, 1 job links (e.g. Full Time Customer Service Billing Representative Customer Service, Customer Operations Colorado Springs, CO VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 1043 KB, 270 links, 2384 text lines, 1 job links (e.g. Full Time Customer Service Billing Representative Customer Service, Customer Operations Colorado Springs, CO VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     },
     {
       "name": "Spectrum Buffalo (CSU employer)",
@@ -569,7 +569,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/Buffalo%2C%20NY: HTTP 200, 1233 KB, 268 links, 2989 text lines, 3 job links (e.g. Full Time Community Solutions Customer Service Representative I Call Center, Customer Operations, Customer Service Buffalo, NY VIEW JOB, Full Time Business Account Executive Outside Sales, Sales Buffalo, NY VIEW JOB, Full Time Advertising Account Executive- up to $119K OTE Ad Sales, Ad Sales, Sales Buffalo, NY VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/Buffalo%2C%20NY: HTTP 200, 1233 KB, 269 links, 2989 text lines, 3 job links (e.g. Full Time Community Solutions Customer Service Representative I Call Center, Customer Operations, Customer Service Buffalo, NY VIEW JOB, Full Time Business Account Executive Outside Sales, Sales Buffalo, NY VIEW JOB, Full Time Advertising Account Executive- up to $119K OTE Ad Sales, Ad Sales, Sales Buffalo, NY VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     },
     {
       "name": "Spectrum San Antonio (CSU employer)",
@@ -579,7 +579,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/San%20Antonio%2C%20TX: HTTP 200, 1171 KB, 268 links, 2789 text lines, 15 job links (e.g. Full Time Customer Service Collections Professional (Recovery) - $20.00/hr. + Commission Billing Operations, Credit Services, Customer Operations San Antonio, TX VIEW JOB, Full Time Mid Market Account Manager Account Management, Business Analysis, Business Development San Antonio, TX VIEW JOB, Full Time Business Account Executive Outside Sales, Sales San Antonio, TX VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/San%20Antonio%2C%20TX: HTTP 200, 1171 KB, 269 links, 2789 text lines, 15 job links (e.g. Full Time Customer Service Collections Professional (Recovery) - $20.00/hr. + Commission Billing Operations, Credit Services, Customer Operations San Antonio, TX VIEW JOB, Full Time Mid Market Account Manager Account Management, Business Analysis, Business Development San Antonio, TX VIEW JOB, Full Time Business Account Executive Outside Sales, Sales San Antonio, TX VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     }
   ]
 }

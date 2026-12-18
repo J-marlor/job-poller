@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:43:19Z",
+  "generated_at": "2026-12-18T21:58:15Z",
   "sources": [
     {
       "name": "USAJOBS Colorado Springs",
@@ -63,7 +63,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 163 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 161 jobs on board"
     },
     {
       "name": "USAA",
@@ -73,17 +73,17 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 196 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 201 jobs on board"
     },
     {
       "name": "Colorado State University",
       "type": "workday",
       "ok": true,
       "fetched": 140,
-      "matched": 0,
-      "new": 0,
+      "matched": 1,
+      "new": 1,
       "error": "",
-      "detail": "via wd12.myworkdaysite.com; 323 jobs on board"
+      "detail": "via wd12.myworkdaysite.com; 325 jobs on board"
     },
     {
       "name": "M&T Bank (early career)",
@@ -99,47 +99,47 @@
       "name": "Motorola Solutions",
       "type": "workday",
       "ok": true,
-      "fetched": 210,
+      "fetched": 209,
       "matched": 3,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 67 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 66 jobs on board"
     },
     {
       "name": "Proofpoint",
       "type": "workday",
       "ok": true,
-      "fetched": 100,
+      "fetched": 120,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 136 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 137 jobs on board"
     },
     {
       "name": "Zayo",
       "type": "workday",
       "ok": true,
-      "fetched": 160,
+      "fetched": 180,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 186 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 192 jobs on board"
     },
     {
       "name": "Intermountain Health",
       "type": "workday",
       "ok": true,
-      "fetched": 162,
+      "fetched": 165,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd108.myworkdaysite.com; 1261 jobs on board"
+      "detail": "via wd108.myworkdaysite.com; 1277 jobs on board"
     },
     {
       "name": "PwC",
       "type": "workday",
       "ok": true,
-      "fetched": 110,
+      "fetched": 109,
       "matched": 2,
       "new": 0,
       "error": "",
@@ -149,11 +149,11 @@
       "name": "CrowdStrike",
       "type": "workday",
       "ok": true,
-      "fetched": 100,
+      "fetched": 102,
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 102 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 98 jobs on board"
     },
     {
       "name": "Ent Credit Union",
@@ -169,7 +169,7 @@
       "name": "Habitat Health",
       "type": "greenhouse",
       "ok": true,
-      "fetched": 29,
+      "fetched": 28,
       "matched": 0,
       "new": 0,
       "error": ""
@@ -187,7 +187,7 @@
       "name": "Bluestaq",
       "type": "greenhouse",
       "ok": true,
-      "fetched": 15,
+      "fetched": 16,
       "matched": 0,
       "new": 0,
       "error": ""
@@ -220,7 +220,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "HTTP 200, 507 KB, 63 openings listed"
+      "detail": "HTTP 200, 492 KB, 61 openings listed"
     },
     {
       "name": "Harrison D2",
@@ -260,7 +260,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "HTTP 200, 168 KB, 23 openings listed"
+      "detail": "HTTP 200, 165 KB, 23 openings listed"
     },
     {
       "name": "Manitou Springs D14",
@@ -270,7 +270,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "HTTP 200, 151 KB, 11 openings listed"
+      "detail": "HTTP 200, 161 KB, 12 openings listed"
     },
     {
       "name": "Pikes Peak BOCES",
@@ -298,9 +298,9 @@
       "ok": true,
       "fetched": 1,
       "matched": 1,
-      "new": 1,
+      "new": 0,
       "error": "",
-      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 202 KB, 65 links, 483 text lines, 4 job links (e.g. IT Service Desk Specialist, Accounting Specialist, Associate Director of Budget Services); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join A Team That Transforms Lives | Skip to jobs search results | Category | Search categories | 8 filter options found | Category |"
+      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 202 KB, 65 links, 483 text lines, 4 job links (e.g. Associate Director of Budget Services, Academic Librarian, IT Service Desk Specialist); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join A Team That Transforms Lives | Skip to jobs search results | Category | Search categories | 8 filter options found | Category |"
     },
     {
       "name": "Front Range CC Larimer (CCCS board)",
@@ -310,7 +310,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 202 KB, 65 links, 483 text lines, 2 job links (e.g. Integrated Building Design Instructor (Online Only), Academic Success Center Professional Tutor (Anatomy and Physiology)); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join A Team That Transforms Lives | Skip to jobs search results | Category | Search categories | 8 filter options found | Category |"
+      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 202 KB, 65 links, 483 text lines, 1 job links (e.g. Integrated Building Design Instructor (Online Only)); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join A Team That Transforms Lives | Skip to jobs search results | Category | Search categories | 8 filter options found | Category |"
     },
     {
       "name": "Colorado College",
@@ -320,13 +320,13 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.coloradocollege.edu/jobs/search: HTTP 200, 133 KB, 44 links, 167 text lines, 26 job links (e.g. Early Childhood Teacher, Read more, Occasional Museum Tour Guide); sample: View All Jobs | Human Resources | My Benefits | Why Colorado College | Applicant Login | Kiosk mode | Ignite Your Passion, Unleash Your Potential | Skip to jobs search results | Clear Filters | Category | Search categories | 9 filter options found | "
+      "detail": "https://jobs.coloradocollege.edu/jobs/search: HTTP 200, 144 KB, 50 links, 191 text lines, 32 job links (e.g. Occasional Educational Assistant, Read more, Residential Life Coordinator); sample: View All Jobs | Human Resources | My Benefits | Why Colorado College | Applicant Login | Kiosk mode | Ignite Your Passion, Unleash Your Potential | Skip to jobs search results | Clear Filters | Category | Search categories | 11 filter options found |"
     },
     {
       "name": "Northrop Grumman (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 198,
+      "fetched": 200,
       "matched": 1,
       "new": 0,
       "error": "",
@@ -336,27 +336,27 @@
       "name": "RTX / Raytheon (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 126,
+      "fetched": 127,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 3544 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 3519 jobs on board"
     },
     {
       "name": "Boeing (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 137,
+      "fetched": 138,
       "matched": 3,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 883 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 913 jobs on board"
     },
     {
       "name": "Booz Allen (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 151,
+      "fetched": 152,
       "matched": 4,
       "new": 0,
       "error": "",
@@ -380,7 +380,7 @@
       "matched": 7,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1312 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 1315 jobs on board"
     },
     {
       "name": "KBR (defense)",
@@ -400,7 +400,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1859 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 1858 jobs on board"
     },
     {
       "name": "Amentum (defense)",
@@ -410,7 +410,7 @@
       "matched": 2,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 3132 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 3133 jobs on board"
     },
     {
       "name": "Torch Technologies (defense)",
@@ -426,7 +426,7 @@
       "name": "Trace3 (defense)",
       "type": "greenhouse",
       "ok": true,
-      "fetched": 99,
+      "fetched": 100,
       "matched": 2,
       "new": 0,
       "error": ""
@@ -449,7 +449,7 @@
       "matched": 0,
       "new": 0,
       "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-apogeeusa.icims.com/jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1",
-      "consecutive_failures": 5
+      "consecutive_failures": 6
     },
     {
       "name": "Entarian (defense)",
@@ -459,7 +459,7 @@
       "matched": 0,
       "new": 0,
       "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-entarian.icims.com/jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1",
-      "consecutive_failures": 5
+      "consecutive_failures": 6
     },
     {
       "name": "Peraton (defense)",
@@ -469,7 +469,7 @@
       "matched": 0,
       "new": 0,
       "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-peraton.icims.com/jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1",
-      "consecutive_failures": 5
+      "consecutive_failures": 6
     },
     {
       "name": "Lockheed Martin Colorado Springs (CSU employer)",
@@ -489,7 +489,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "jobs in search: Littleton, CO: 998, Highlands Ranch, CO: 986, Aurora, CO: 24"
+      "detail": "jobs in search: Littleton, CO: 997, Highlands Ranch, CO: 985, Aurora, CO: 24"
     },
     {
       "name": "Lockheed Martin San Antonio (CSU employer)",
@@ -505,11 +505,11 @@
       "name": "CACI Colorado Springs (defense)",
       "type": "eightfold",
       "ok": true,
-      "fetched": 23,
+      "fetched": 24,
       "matched": 4,
       "new": 0,
       "error": "",
-      "detail": "jobs in search: Colorado Springs, CO: 23"
+      "detail": "jobs in search: Colorado Springs, CO: 24"
     },
     {
       "name": "United Launch Alliance (CSU employer)",
@@ -519,7 +519,7 @@
       "matched": 2,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.ulalaunch.com/search/?q=&locationsearch=Centennial: HTTP 200, 136 KB, 189 links, 311 text lines, 50 job links (e.g. Teamcenter System Administration 4, Teamcenter System Administration 4, Technical Product Owner 4 (Cloud)); sample: Modify Cookie Preferences | Accept All Cookies | Skip to main content | View Profile | About ULA | Benefits | Internships | Military and Veterans | Mission Success | Jobs by Location | Denver, Colorado | Cape Canaveral, Florida | Decatur, Alabama | P"
+      "detail": "https://jobs.ulalaunch.com/search/?q=&locationsearch=Centennial: HTTP 200, 136 KB, 189 links, 311 text lines, 50 job links (e.g. Propulsion Systems Engineer 1, Propulsion Systems Engineer 1, Thermodynamics Engineer 4); sample: Modify Cookie Preferences | Accept All Cookies | Skip to main content | View Profile | About ULA | Benefits | Internships | Military and Veterans | Mission Success | Jobs by Location | Denver, Colorado | Cape Canaveral, Florida | Decatur, Alabama | P"
     },
     {
       "name": "Comcast Denver metro (CSU employer)",
@@ -529,7 +529,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.comcast.com/search-jobs/Centennial%2C%20CO: HTTP 200, 453 KB, 58 links, 1220 text lines, 9 job links (e.g. Critical Facilities Engineer, Data Center Critical Infrastructure Engineer, AI Content Specialist); sample: Skip to main content | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | What We Do | Life at Comcast | Benefits | Early Careers | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | Search Jobs | Keyword Search | City"
+      "detail": "https://jobs.comcast.com/search-jobs/Centennial%2C%20CO: HTTP 200, 454 KB, 58 links, 1222 text lines, 9 job links (e.g. Critical Facilities Engineer, Data Center Critical Infrastructure Engineer, AI Content Specialist); sample: Skip to main content | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | What We Do | Life at Comcast | Benefits | Early Careers | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | Search Jobs | Keyword Search | City"
     },
     {
       "name": "Comcast Colorado Springs (CSU employer)",
@@ -539,7 +539,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.comcast.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 463 KB, 58 links, 1247 text lines, 2 job links (e.g. Xfinity Retail Sales Consultant, Xfinity Retail Sales Consultant); sample: Skip to main content | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | What We Do | Life at Comcast | Benefits | Early Careers | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | Search Jobs | Keyword Search | City"
+      "detail": "https://jobs.comcast.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 463 KB, 58 links, 1247 text lines, 3 job links (e.g. Xfinity Field Sales Representative, Xfinity Retail Sales Consultant, Xfinity Retail Sales Consultant); sample: Skip to main content | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | What We Do | Life at Comcast | Benefits | Early Careers | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | Search Jobs | Keyword Search | City"
     },
     {
       "name": "Charles Schwab (CSU employer)",

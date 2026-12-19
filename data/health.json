@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:16:48Z",
+  "generated_at": "2026-12-19T06:24:36Z",
   "sources": [
     {
       "name": "USAJOBS Colorado Springs",
@@ -73,7 +73,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 203 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 197 jobs on board"
     },
     {
       "name": "Colorado State University",
@@ -103,7 +103,7 @@
       "matched": 3,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 65 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 64 jobs on board"
     },
     {
       "name": "Proofpoint",
@@ -129,7 +129,7 @@
       "name": "Intermountain Health",
       "type": "workday",
       "ok": true,
-      "fetched": 161,
+      "fetched": 160,
       "matched": 0,
       "new": 0,
       "error": "",
@@ -330,7 +330,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 3497 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 3494 jobs on board"
     },
     {
       "name": "RTX / Raytheon (defense)",
@@ -340,7 +340,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 3517 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 3511 jobs on board"
     },
     {
       "name": "Boeing (defense)",
@@ -350,7 +350,7 @@
       "matched": 2,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 918 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 900 jobs on board"
     },
     {
       "name": "Booz Allen (defense)",
@@ -360,7 +360,7 @@
       "matched": 4,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 1999 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 1992 jobs on board"
     },
     {
       "name": "Leidos (defense)",
@@ -380,7 +380,7 @@
       "matched": 7,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1311 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 1373 jobs on board"
     },
     {
       "name": "KBR (defense)",
@@ -410,7 +410,7 @@
       "matched": 2,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 3137 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 3130 jobs on board"
     },
     {
       "name": "Torch Technologies (defense)",
@@ -420,7 +420,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd501.myworkdaysite.com; 176 jobs on board"
+      "detail": "via wd501.myworkdaysite.com; 175 jobs on board"
     },
     {
       "name": "Trace3 (defense)",
@@ -449,7 +449,7 @@
       "matched": 0,
       "new": 0,
       "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-apogeeusa.icims.com/jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1",
-      "consecutive_failures": 7
+      "consecutive_failures": 8
     },
     {
       "name": "Entarian (defense)",
@@ -459,7 +459,7 @@
       "matched": 0,
       "new": 0,
       "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-entarian.icims.com/jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1",
-      "consecutive_failures": 7
+      "consecutive_failures": 8
     },
     {
       "name": "Peraton (defense)",
@@ -469,7 +469,7 @@
       "matched": 0,
       "new": 0,
       "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-peraton.icims.com/jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1",
-      "consecutive_failures": 7
+      "consecutive_failures": 8
     },
     {
       "name": "Lockheed Martin Colorado Springs (CSU employer)",
@@ -559,7 +559,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 1043 KB, 270 links, 2384 text lines, 1 job links (e.g. Full Time Customer Service Billing Representative Customer Service, Customer Operations Colorado Springs, CO VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 1029 KB, 266 links, 2275 text lines, 1 job links (e.g. Full Time Customer Service Billing Representative Customer Service, Customer Operations Colorado Springs, CO VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     },
     {
       "name": "Spectrum Buffalo (CSU employer)",
@@ -569,7 +569,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/Buffalo%2C%20NY: HTTP 200, 1233 KB, 269 links, 2989 text lines, 3 job links (e.g. Full Time Community Solutions Customer Service Representative I Call Center, Customer Operations, Customer Service Buffalo, NY VIEW JOB, Full Time Business Account Executive Outside Sales, Sales Buffalo, NY VIEW JOB, Full Time Advertising Account Executive- up to $119K OTE Ad Sales, Ad Sales, Sales Buffalo, NY VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/Buffalo%2C%20NY: HTTP 200, 1220 KB, 268 links, 2884 text lines, 3 job links (e.g. Full Time Community Solutions Customer Service Representative I Call Center, Customer Operations, Customer Service Buffalo, NY VIEW JOB, Full Time Business Account Executive Outside Sales, Sales Buffalo, NY VIEW JOB, Full Time Advertising Account Executive- up to $119K OTE Ad Sales, Ad Sales, Sales Buffalo, NY VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     },
     {
       "name": "Spectrum San Antonio (CSU employer)",
@@ -579,7 +579,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/San%20Antonio%2C%20TX: HTTP 200, 1171 KB, 269 links, 2789 text lines, 15 job links (e.g. Full Time Customer Service Collections Professional (Recovery) - $20.00/hr. + Commission Billing Operations, Credit Services, Customer Operations San Antonio, TX VIEW JOB, Full Time Mid Market Account Manager Account Management, Business Analysis, Business Development San Antonio, TX VIEW JOB, Full Time Business Account Executive Outside Sales, Sales San Antonio, TX VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/San%20Antonio%2C%20TX: HTTP 200, 1158 KB, 268 links, 2682 text lines, 14 job links (e.g. Full Time Customer Service Collections Professional (Recovery) - $20.00/hr. + Commission Billing Operations, Credit Services, Customer Operations San Antonio, TX VIEW JOB, Full Time Enterprise Solution Director (RapidScale) (Remote) RapidScale San Antonio, TX VIEW JOB, Full Time Mid Market Account Manager Account Management, Business Analysis, Business Development San Antonio, TX VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     }
   ]
 }

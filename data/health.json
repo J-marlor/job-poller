@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:35:59Z",
+  "generated_at": "2026-12-21T01:16:24Z",
   "sources": [
     {
       "name": "USAJOBS Colorado Springs",
@@ -200,7 +200,7 @@
       "matched": 2,
       "new": 0,
       "error": "",
-      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 74 KB, 32 links, 238 text lines, 20 job links (e.g. Transit Services Supervisor - Compliance, SEASONAL – Pikes Peak – America's Mountain (PPAM) Maintenance Worker – Snow Removal, Senior Systems Administrator); sample: Job Postings found | Transit Services Supervisor - Compliance | Transit - City of Colorado Springs, CO | Special | $91,476.71 - $109,815.98 Annually | Category: Transit | Division: Public Works | Posted 2 days ago | Closes in 1 week | Pikes Peak - Am"
+      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 74 KB, 30 links, 236 text lines, 20 job links (e.g. Transit Services Supervisor - Compliance, SEASONAL – Pikes Peak – America's Mountain (PPAM) Maintenance Worker – Snow Removal, Senior Systems Administrator); sample: Job Postings found | Transit Services Supervisor - Compliance | Transit - City of Colorado Springs, CO | Special | $91,476.71 - $109,815.98 Annually | Category: Transit | Division: Public Works | Posted 2 days ago | Closes in 1 week | Pikes Peak - Am"
     },
     {
       "name": "Colorado Springs Utilities",
@@ -340,7 +340,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 3492 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 3494 jobs on board"
     },
     {
       "name": "Boeing (defense)",
@@ -360,7 +360,7 @@
       "matched": 4,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 1979 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 1978 jobs on board"
     },
     {
       "name": "Leidos (defense)",
@@ -380,7 +380,7 @@
       "matched": 7,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1380 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 1379 jobs on board"
     },
     {
       "name": "KBR (defense)",
@@ -406,11 +406,11 @@
       "name": "Amentum (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 140,
+      "fetched": 141,
       "matched": 2,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 3099 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 3092 jobs on board"
     },
     {
       "name": "Torch Technologies (defense)",
@@ -449,7 +449,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-apogeeusa.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSCo",
-      "consecutive_failures": 15
+      "consecutive_failures": 16
     },
     {
       "name": "Entarian (defense)",
@@ -459,7 +459,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-entarian.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSCon",
-      "consecutive_failures": 15
+      "consecutive_failures": 16
     },
     {
       "name": "Peraton (defense)",
@@ -469,7 +469,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-peraton.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSConn",
-      "consecutive_failures": 15
+      "consecutive_failures": 16
     },
     {
       "name": "Lockheed Martin Colorado Springs (CSU employer)",
@@ -515,11 +515,11 @@
       "name": "United Launch Alliance (CSU employer)",
       "type": "page",
       "ok": true,
-      "fetched": 2,
-      "matched": 2,
+      "fetched": 0,
+      "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.ulalaunch.com/search/?q=&locationsearch=Centennial: HTTP 200, 136 KB, 189 links, 311 text lines, 50 job links (e.g. Information Technology Internship Summer 2027, Information Technology Internship Summer 2027, Teamcenter / AWC Developer 3); sample: Modify Cookie Preferences | Accept All Cookies | Skip to main content | View Profile | About ULA | Benefits | Internships | Military and Veterans | Mission Success | Jobs by Location | Denver, Colorado | Cape Canaveral, Florida | Decatur, Alabama | P"
+      "detail": "https://jobs.ulalaunch.com/search/?q=&locationsearch=Centennial: HTTP 200, 136 KB, 189 links, 311 text lines, 50 job links (e.g. Embedded Flight Software Engineer 2, Embedded Flight Software Engineer 2, Leadership Development Specialist 5); sample: Modify Cookie Preferences | Accept All Cookies | Skip to main content | View Profile | About ULA | Benefits | Internships | Military and Veterans | Mission Success | Jobs by Location | Denver, Colorado | Cape Canaveral, Florida | Decatur, Alabama | P"
     },
     {
       "name": "Comcast Denver metro (CSU employer)",
@@ -529,7 +529,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.comcast.com/search-jobs/Centennial%2C%20CO: HTTP 200, 428 KB, 58 links, 1152 text lines, 9 job links (e.g. Critical Facilities Engineer, Data Center Critical Infrastructure Engineer, AI Content Specialist); sample: Skip to main content | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | What We Do | Life at Comcast | Benefits | Early Careers | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | Search Jobs | Keyword Search | City"
+      "detail": "https://jobs.comcast.com/search-jobs/Centennial%2C%20CO: HTTP 200, 412 KB, 58 links, 1106 text lines, 9 job links (e.g. Critical Facilities Engineer, Data Center Critical Infrastructure Engineer, AI Content Specialist); sample: Skip to main content | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | What We Do | Life at Comcast | Benefits | Early Careers | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | Search Jobs | Keyword Search | City"
     },
     {
       "name": "Comcast Colorado Springs (CSU employer)",
@@ -539,7 +539,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.comcast.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 438 KB, 58 links, 1177 text lines, 3 job links (e.g. Xfinity Field Sales Representative, Xfinity Retail Sales Consultant, Xfinity Retail Sales Consultant); sample: Skip to main content | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | What We Do | Life at Comcast | Benefits | Early Careers | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | Search Jobs | Keyword Search | City"
+      "detail": "https://jobs.comcast.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 422 KB, 58 links, 1131 text lines, 3 job links (e.g. Xfinity Field Sales Representative, Xfinity Retail Sales Consultant, Xfinity Retail Sales Consultant); sample: Skip to main content | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | What We Do | Life at Comcast | Benefits | Early Careers | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | Search Jobs | Keyword Search | City"
     },
     {
       "name": "Charles Schwab (CSU employer)",
@@ -559,7 +559,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 1025 KB, 265 links, 2256 text lines, 1 job links (e.g. Full Time Customer Service Billing Representative Customer Service, Customer Operations Colorado Springs, CO VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 1021 KB, 264 links, 2243 text lines, 1 job links (e.g. Full Time Customer Service Billing Representative Customer Service, Customer Operations Colorado Springs, CO VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     },
     {
       "name": "Spectrum Buffalo (CSU employer)",
@@ -569,7 +569,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/Buffalo%2C%20NY: HTTP 200, 1219 KB, 268 links, 2878 text lines, 3 job links (e.g. Full Time Community Solutions Customer Service Representative I Call Center, Customer Operations, Customer Service Buffalo, NY VIEW JOB, Full Time Business Account Executive Outside Sales, Sales Buffalo, NY VIEW JOB, Full Time Advertising Account Executive- up to $119K OTE Ad Sales, Ad Sales, Sales Buffalo, NY VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/Buffalo%2C%20NY: HTTP 200, 1210 KB, 268 links, 2842 text lines, 3 job links (e.g. Full Time Community Solutions Customer Service Representative I Call Center, Customer Operations, Customer Service Buffalo, NY VIEW JOB, Full Time Business Account Executive Outside Sales, Sales Buffalo, NY VIEW JOB, Full Time Advertising Account Executive- up to $119K OTE Ad Sales, Ad Sales, Sales Buffalo, NY VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     },
     {
       "name": "Spectrum San Antonio (CSU employer)",
@@ -579,7 +579,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/San%20Antonio%2C%20TX: HTTP 200, 1154 KB, 269 links, 2667 text lines, 13 job links (e.g. Full Time Customer Service Collections Professional (Recovery) - $20.00/hr. + Commission Billing Operations, Credit Services, Customer Operations San Antonio, TX VIEW JOB, Full Time Mid Market Account Manager Account Management, Business Analysis, Business Development San Antonio, TX VIEW JOB, Full Time Business Account Executive Outside Sales, Sales San Antonio, TX VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/San%20Antonio%2C%20TX: HTTP 200, 1153 KB, 269 links, 2659 text lines, 13 job links (e.g. Full Time Customer Service Collections Professional (Recovery) - $20.00/hr. + Commission Billing Operations, Credit Services, Customer Operations San Antonio, TX VIEW JOB, Full Time Mid Market Account Manager Account Management, Business Analysis, Business Development San Antonio, TX VIEW JOB, Full Time Business Account Executive Outside Sales, Sales San Antonio, TX VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     }
   ]
 }

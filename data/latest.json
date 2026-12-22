@@ -1,25 +1,7 @@
 {
-  "generated_at": "2026-12-22T10:11:21Z",
+  "generated_at": "2026-12-22T19:19:06Z",
   "note": "New entry-level IT matches from the last 14 days. 'baseline' = already open when the poller started watching that source. 'last_seen' = last run the posting was still listed.",
   "jobs": [
-    {
-      "uid": "pg:a65b1dc8d3f0fdd8",
-      "first_seen": "2026-12-21T21:03:10Z",
-      "baseline": false,
-      "source": "City of Colorado Springs",
-      "employer": "City of Colorado Springs",
-      "title": "Business Support Specialist I",
-      "category": "helpdesk",
-      "category_label": "Help desk / IT support",
-      "area": "cos",
-      "area_label": "Colorado Springs",
-      "location": "Colorado Springs",
-      "url": "https://www.governmentjobs.com/careers/cosprings/jobs/5579123/business-support-specialist-i",
-      "posted": null,
-      "posted_label": "",
-      "extra": "",
-      "last_seen": "2026-12-22T10:11:21Z"
-    },
     {
       "uid": "wd:ngc/Northrop_Grumman_External_Site:R10265051",
       "first_seen": "2026-12-21T21:03:10Z",
@@ -36,7 +18,7 @@
       "posted": "2026-12-21",
       "posted_label": "Posted Yesterday",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ234409-1",
@@ -54,7 +36,7 @@
       "posted": "2026-12-21",
       "posted_label": "Posted Yesterday",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "pg:721814737797728c",
@@ -72,7 +54,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:pae/Amentum_Careers:R0178825",
@@ -90,7 +72,7 @@
       "posted": "2026-12-17",
       "posted_label": "Posted 5 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:bah/BAH_Jobs:R0255521",
@@ -108,7 +90,7 @@
       "posted": "2026-12-21",
       "posted_label": "Posted Yesterday",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:pae/Amentum_Careers:R0178259",
@@ -126,7 +108,7 @@
       "posted": "2026-12-17",
       "posted_label": "Posted 5 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:ngc/Northrop_Grumman_External_Site:R10264430",
@@ -144,7 +126,7 @@
       "posted": "2026-12-16",
       "posted_label": "Posted 6 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "usajobs:893812900",
@@ -162,7 +144,7 @@
       "posted": "2026-12-15",
       "posted_label": "Opened 2026-12-15, closes 2026-12-22",
       "extra": "NH-3 · public",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "pg:7ef656229dd44112",
@@ -234,7 +216,7 @@
       "posted": "2026-12-10",
       "posted_label": "Posted 12 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "ef:lockheedmartin.com:996476200445",
@@ -249,10 +231,10 @@
       "area_label": "Colorado Springs",
       "location": "Colorado Springs, CO; Huntsville, AL",
       "url": "https://lockheedmartin.eightfold.ai/careers/job/996476200445",
-      "posted": "2026-11-20",
+      "posted": "2026-11-19",
       "posted_label": "Posted Nov 19",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "ef:caci.com:1443154745252",
@@ -270,7 +252,7 @@
       "posted": "2026-12-08",
       "posted_label": "Posted Dec 08",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "ef:caci.com:1443154885461",
@@ -288,7 +270,7 @@
       "posted": "2026-12-15",
       "posted_label": "Posted Dec 15",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "ef:caci.com:1443154058988",
@@ -306,7 +288,7 @@
       "posted": "2026-11-19",
       "posted_label": "Posted Nov 19",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "ef:caci.com:1443153738432",
@@ -324,7 +306,7 @@
       "posted": "2026-09-29",
       "posted_label": "Posted Sep 29",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "pg:91b03f6334b32be2",
@@ -378,7 +360,7 @@
       "posted": "2026-11-22",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:bah/BAH_Jobs:R0247470",
@@ -396,7 +378,7 @@
       "posted": "2026-11-22",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ232104-1",
@@ -414,7 +396,7 @@
       "posted": "2026-12-02",
       "posted_label": "Posted 20 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ232274-1",
@@ -432,7 +414,7 @@
       "posted": "2026-12-02",
       "posted_label": "Posted 20 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ233294-1",
@@ -450,7 +432,7 @@
       "posted": "2026-12-04",
       "posted_label": "Posted 18 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ224143-1",
@@ -468,25 +450,7 @@
       "posted": "2026-12-08",
       "posted_label": "Posted 14 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
-    },
-    {
-      "uid": "wd:gdit/External_Career_Site:RQ233480-1",
-      "first_seen": "2026-12-06T17:14:38Z",
-      "baseline": true,
-      "source": "GDIT (defense)",
-      "employer": "GDIT",
-      "title": "Help Desk Tech - MIDS - TS/SCI w/Polygraph",
-      "category": "helpdesk",
-      "category_label": "Help desk / IT support",
-      "area": "cos",
-      "area_label": "Colorado Springs",
-      "location": "USA CO Colorado Springs - 8610 Explorer Dr (COC036)",
-      "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CO-Colorado-Springs---8610-Explorer-Dr-COC036/Help-Desk-Tech---MIDS---TS-SCI-w-Polygraph_RQ233480-1",
-      "posted": "2026-12-05",
-      "posted_label": "Posted 17 Days Ago",
-      "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ222120-1",
@@ -504,7 +468,7 @@
       "posted": "2026-12-08",
       "posted_label": "Posted 14 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:starfish/Careers:R2267",
@@ -522,7 +486,7 @@
       "posted": "2026-12-07",
       "posted_label": "Posted 15 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "gh:trace3:8282501",
@@ -540,7 +504,7 @@
       "posted": "2026-10-14",
       "posted_label": "Posted 2026-10-14",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "pg:584cbad77580c52e",
@@ -594,7 +558,7 @@
       "posted": "2026-12-14",
       "posted_label": "Posted 8 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:mtb/Campus:R92529",
@@ -612,7 +576,7 @@
       "posted": "2026-12-02",
       "posted_label": "Posted 20 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:mtb/Campus:R91935",
@@ -630,7 +594,7 @@
       "posted": "2026-11-22",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:mtb/Campus:R91938",
@@ -648,7 +612,7 @@
       "posted": "2026-11-22",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:mtb/Campus:R92087",
@@ -666,7 +630,7 @@
       "posted": "2026-11-22",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:mtb/Campus:R91554",
@@ -684,7 +648,7 @@
       "posted": "2026-11-22",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:mtb/Campus:R91480",
@@ -702,7 +666,7 @@
       "posted": "2026-11-22",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:mtb/Campus:R91500",
@@ -720,7 +684,7 @@
       "posted": "2026-11-22",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:mtb/Campus:R91770",
@@ -738,7 +702,7 @@
       "posted": "2026-11-22",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:mtb/Campus:R91745",
@@ -756,7 +720,7 @@
       "posted": "2026-11-22",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:mtb/Campus:R91458",
@@ -774,7 +738,7 @@
       "posted": "2026-11-22",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:mtb/Campus:R91594",
@@ -792,7 +756,7 @@
       "posted": "2026-11-22",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:pwc/US_Experienced_Careers:774432WD",
@@ -810,7 +774,7 @@
       "posted": "2026-11-22",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:pwc/US_Experienced_Careers:773194WD",
@@ -828,7 +792,7 @@
       "posted": "2026-11-22",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:csusystem/fortcollins_careers:R2026108825",
@@ -846,7 +810,7 @@
       "posted": "2026-12-18",
       "posted_label": "Posted 4 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R69854",
@@ -864,7 +828,7 @@
       "posted": "2026-11-22",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:crowdstrike/crowdstrikecareers:R29936",
@@ -882,7 +846,7 @@
       "posted": "2026-12-11",
       "posted_label": "Posted 11 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R70233",
@@ -900,7 +864,25 @@
       "posted": "2026-11-22",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
+    },
+    {
+      "uid": "wd:pwc/US_Experienced_Careers:780689WD",
+      "first_seen": "2026-12-22T19:19:06Z",
+      "baseline": false,
+      "source": "PwC",
+      "employer": "PwC",
+      "title": "Cyber Defense- Disaster Recovery - Operational Resilience- Experienced Associate",
+      "category": "soc",
+      "category_label": "SOC / security",
+      "area": "den",
+      "area_label": "Denver metro",
+      "location": "NY-New York; FL-Tampa; IL-Chicago; DC-Washington; TX-Dallas; CA-Los Angeles; CO-Denver; MN-Minneapolis; MA-Boston; MI-Detroit; NJ-Florham Park; CA-San Francisco; PA-Philadelphia; WA-Seattle; TX-Houston",
+      "url": "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/NY-New-York/Cyber-Defense--Disaster-Recovery---Operational-Resilience--Experienced-Associate_780689WD",
+      "posted": "2026-12-22",
+      "posted_label": "Posted Today",
+      "extra": "",
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "ef:lockheedmartin.com:996477384815",
@@ -918,7 +900,7 @@
       "posted": "2026-12-20",
       "posted_label": "Posted Dec 20",
       "extra": "Check clearance: OK if 'ability to obtain'. Denver metro: check office days.",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "pg:4397719307f7a520",
@@ -936,7 +918,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "Denver metro: check office days.",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     },
     {
       "uid": "gh:trace3:8444460",
@@ -954,7 +936,7 @@
       "posted": "2026-12-03",
       "posted_label": "Posted 2026-12-03",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-22T10:11:21Z"
+      "last_seen": "2026-12-22T19:19:06Z"
     }
   ]
 }

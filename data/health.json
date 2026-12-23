@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T19:19:06Z",
+  "generated_at": "2026-12-23T00:29:15Z",
   "sources": [
     {
       "name": "USAJOBS Colorado Springs",
       "type": "usajobs",
       "ok": true,
-      "fetched": 1,
-      "matched": 1,
+      "fetched": 0,
+      "matched": 0,
       "new": 0,
       "error": ""
     },
@@ -63,27 +63,27 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 157 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 156 jobs on board"
     },
     {
       "name": "USAA",
       "type": "workday",
       "ok": true,
-      "fetched": 140,
+      "fetched": 160,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 178 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 183 jobs on board"
     },
     {
       "name": "Colorado State University",
       "type": "workday",
       "ok": true,
-      "fetched": 120,
+      "fetched": 140,
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd12.myworkdaysite.com; 319 jobs on board"
+      "detail": "via wd12.myworkdaysite.com; 325 jobs on board"
     },
     {
       "name": "M&T Bank (early career)",
@@ -93,7 +93,7 @@
       "matched": 12,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 104 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 103 jobs on board"
     },
     {
       "name": "Motorola Solutions",
@@ -113,7 +113,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 136 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 134 jobs on board"
     },
     {
       "name": "Zayo",
@@ -123,24 +123,24 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 186 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 185 jobs on board"
     },
     {
       "name": "Intermountain Health",
       "type": "workday",
       "ok": true,
-      "fetched": 164,
+      "fetched": 161,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd108.myworkdaysite.com; 1264 jobs on board"
+      "detail": "via wd108.myworkdaysite.com; 1285 jobs on board"
     },
     {
       "name": "PwC",
       "type": "workday",
       "ok": true,
-      "fetched": 108,
-      "matched": 3,
+      "fetched": 107,
+      "matched": 2,
       "new": 0,
       "error": "",
       "detail": "via wd3.myworkdaysite.com; 0 jobs on board"
@@ -149,7 +149,7 @@
       "name": "CrowdStrike",
       "type": "workday",
       "ok": true,
-      "fetched": 104,
+      "fetched": 105,
       "matched": 1,
       "new": 0,
       "error": "",
@@ -169,7 +169,7 @@
       "name": "Habitat Health",
       "type": "greenhouse",
       "ok": true,
-      "fetched": 31,
+      "fetched": 33,
       "matched": 0,
       "new": 0,
       "error": ""
@@ -196,11 +196,11 @@
       "name": "City of Colorado Springs",
       "type": "page",
       "ok": true,
-      "fetched": 0,
-      "matched": 0,
+      "fetched": 2,
+      "matched": 2,
       "new": 0,
       "error": "",
-      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 73 KB, 30 links, 230 text lines, 20 job links (e.g. SEASONAL – Pikes Peak – America's Mountain (PPAM) Maintenance Worker – Snow Removal, Senior Systems Administrator, Transit Services Supervisor - Compliance); sample: Job Postings found | Pikes Peak - America's Mountain - City of Colorado Springs, CO | Seasonal | $18.00 - $22.00 Hourly | Category: Parks / Maintenance / Building & Grounds Cleaning and Maintenance | Division: Parks, Rec & Cultural Svc | Posted 4 day"
+      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 73 KB, 30 links, 232 text lines, 20 job links (e.g. Executive Assistant, Transit Services Supervisor - Compliance, SEASONAL – Pikes Peak – America's Mountain (PPAM) Maintenance Worker – Snow Removal); sample: Job Postings found | Executive Assistant | Human Resources - City of Colorado Springs, CO | Special | See Position Description | Category: Administrative Assistant | Division: Human Resources | Posted today | Continuous | Transit Services Supervisor "
     },
     {
       "name": "Colorado Springs Utilities",
@@ -310,7 +310,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 202 KB, 65 links, 487 text lines, 2 job links (e.g. Paralegal Instructor, Librarian); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join A Team That Transforms Lives | Skip to jobs search results | Category | Search categories | 8 filter options found | Category |"
+      "detail": "https://hr.cccs.edu/jobs/search: HTTP 200, 202 KB, 65 links, 487 text lines, 1 job links (e.g. Paralegal Instructor); sample: Why Work Here | Our Colleges | Applicant Resources | Job Search | My Profile | Job Search | My Profile | Kiosk mode | Join A Team That Transforms Lives | Skip to jobs search results | Category | Search categories | 8 filter options found | Category |"
     },
     {
       "name": "Colorado College",
@@ -330,37 +330,37 @@
       "matched": 2,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 3504 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 3507 jobs on board"
     },
     {
       "name": "RTX / Raytheon (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 128,
+      "fetched": 129,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 3399 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 3378 jobs on board"
     },
     {
       "name": "Boeing (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 133,
+      "fetched": 134,
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 877 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 888 jobs on board"
     },
     {
       "name": "Booz Allen (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 148,
+      "fetched": 149,
       "matched": 3,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 1869 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 1879 jobs on board"
     },
     {
       "name": "Leidos (defense)",
@@ -376,11 +376,11 @@
       "name": "GDIT (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 141,
+      "fetched": 140,
       "matched": 6,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1296 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 1289 jobs on board"
     },
     {
       "name": "KBR (defense)",
@@ -400,33 +400,33 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1845 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 1852 jobs on board"
     },
     {
       "name": "Amentum (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 134,
+      "fetched": 135,
       "matched": 2,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 2992 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 2980 jobs on board"
     },
     {
       "name": "Torch Technologies (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 120,
+      "fetched": 140,
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd501.myworkdaysite.com; 169 jobs on board"
+      "detail": "via wd501.myworkdaysite.com; 172 jobs on board"
     },
     {
       "name": "Trace3 (defense)",
       "type": "greenhouse",
       "ok": true,
-      "fetched": 101,
+      "fetched": 102,
       "matched": 2,
       "new": 0,
       "error": ""
@@ -449,7 +449,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-apogeeusa.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSCo",
-      "consecutive_failures": 21
+      "consecutive_failures": 22
     },
     {
       "name": "Entarian (defense)",
@@ -459,7 +459,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-entarian.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSCon",
-      "consecutive_failures": 21
+      "consecutive_failures": 22
     },
     {
       "name": "Peraton (defense)",
@@ -469,7 +469,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-peraton.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSConn",
-      "consecutive_failures": 21
+      "consecutive_failures": 22
     },
     {
       "name": "Lockheed Martin Colorado Springs (CSU employer)",
@@ -539,7 +539,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.comcast.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 403 KB, 58 links, 1077 text lines, 2 job links (e.g. Xfinity Field Sales Representative, Xfinity Retail Sales Consultant); sample: Skip to main content | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | What We Do | Life at Comcast | Benefits | Early Careers | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | Search Jobs | Keyword Search | City"
+      "detail": "https://jobs.comcast.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 421 KB, 58 links, 1129 text lines, 2 job links (e.g. Xfinity Field Sales Representative, Xfinity Retail Sales Consultant); sample: Skip to main content | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | What We Do | Life at Comcast | Benefits | Early Careers | (0) Saved Jobs | Current Employees | Candidates | Keyword Search | Search Jobs | Keyword Search | City"
     },
     {
       "name": "Charles Schwab (CSU employer)",
@@ -559,7 +559,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 1033 KB, 267 links, 2278 text lines, 1 job links (e.g. Full Time Customer Service Billing Representative Customer Service, Customer Operations Colorado Springs, CO VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 1028 KB, 266 links, 2263 text lines, 1 job links (e.g. Full Time Customer Service Billing Representative Customer Service, Customer Operations Colorado Springs, CO VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     },
     {
       "name": "Spectrum Buffalo (CSU employer)",

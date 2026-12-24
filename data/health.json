@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:43:50Z",
+  "generated_at": "2026-12-24T23:27:37Z",
   "sources": [
     {
       "name": "USAJOBS Colorado Springs",
@@ -73,7 +73,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 178 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 180 jobs on board"
     },
     {
       "name": "Colorado State University",
@@ -139,7 +139,7 @@
       "name": "PwC",
       "type": "workday",
       "ok": true,
-      "fetched": 80,
+      "fetched": 83,
       "matched": 1,
       "new": 0,
       "error": "",
@@ -153,7 +153,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 87 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 88 jobs on board"
     },
     {
       "name": "Ent Credit Union",
@@ -330,17 +330,17 @@
       "matched": 2,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 3478 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 3471 jobs on board"
     },
     {
       "name": "RTX / Raytheon (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 129,
+      "fetched": 128,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 3351 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 3346 jobs on board"
     },
     {
       "name": "Boeing (defense)",
@@ -350,7 +350,7 @@
       "matched": 4,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 878 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 881 jobs on board"
     },
     {
       "name": "Booz Allen (defense)",
@@ -360,15 +360,15 @@
       "matched": 2,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 1873 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 1881 jobs on board"
     },
     {
       "name": "Leidos (defense)",
       "type": "workday",
       "ok": true,
       "fetched": 151,
-      "matched": 0,
-      "new": 0,
+      "matched": 5,
+      "new": 5,
       "error": "",
       "detail": "via wd5.myworkdaysite.com; 2000 jobs on board"
     },
@@ -380,7 +380,7 @@
       "matched": 7,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1265 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 1266 jobs on board"
     },
     {
       "name": "KBR (defense)",
@@ -390,7 +390,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 943 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 941 jobs on board"
     },
     {
       "name": "Parsons (defense)",
@@ -400,7 +400,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1860 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 1848 jobs on board"
     },
     {
       "name": "Amentum (defense)",
@@ -410,7 +410,7 @@
       "matched": 3,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 2974 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 2980 jobs on board"
     },
     {
       "name": "Torch Technologies (defense)",
@@ -449,7 +449,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-apogeeusa.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSCo",
-      "consecutive_failures": 27
+      "consecutive_failures": 28
     },
     {
       "name": "Entarian (defense)",
@@ -459,7 +459,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-entarian.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSCon",
-      "consecutive_failures": 27
+      "consecutive_failures": 28
     },
     {
       "name": "Peraton (defense)",
@@ -469,7 +469,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-peraton.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSConn",
-      "consecutive_failures": 27
+      "consecutive_failures": 28
     },
     {
       "name": "Lockheed Martin Colorado Springs (CSU employer)",
@@ -489,7 +489,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "jobs in search: Littleton, CO: 977, Highlands Ranch, CO: 964, Aurora, CO: 25"
+      "detail": "jobs in search: Littleton, CO: 978, Highlands Ranch, CO: 965, Aurora, CO: 25"
     },
     {
       "name": "Lockheed Martin San Antonio (CSU employer)",
@@ -505,11 +505,11 @@
       "name": "CACI Colorado Springs (defense)",
       "type": "eightfold",
       "ok": true,
-      "fetched": 26,
-      "matched": 4,
+      "fetched": 25,
+      "matched": 3,
       "new": 0,
       "error": "",
-      "detail": "jobs in search: Colorado Springs, CO: 26"
+      "detail": "jobs in search: Colorado Springs, CO: 25"
     },
     {
       "name": "United Launch Alliance (CSU employer)",
@@ -559,7 +559,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 1023 KB, 265 links, 2234 text lines, 1 job links (e.g. Full Time Customer Service Billing Representative Customer Service, Customer Operations Colorado Springs, CO VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 1032 KB, 267 links, 2260 text lines, 1 job links (e.g. Full Time Customer Service Billing Representative Customer Service, Customer Operations Colorado Springs, CO VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     },
     {
       "name": "Spectrum Buffalo (CSU employer)",
@@ -569,7 +569,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/Buffalo%2C%20NY: HTTP 200, 1217 KB, 270 links, 2848 text lines, 3 job links (e.g. Full Time Community Solutions Customer Service Representative I Call Center, Customer Operations, Customer Service Buffalo, NY VIEW JOB, Full Time Business Account Executive Outside Sales, Sales Buffalo, NY VIEW JOB, Full Time Advertising Account Executive- up to $119K OTE Ad Sales, Ad Sales, Sales Buffalo, NY VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/Buffalo%2C%20NY: HTTP 200, 1226 KB, 270 links, 2886 text lines, 3 job links (e.g. Full Time Community Solutions Customer Service Representative I Call Center, Customer Operations, Customer Service Buffalo, NY VIEW JOB, Full Time Business Account Executive Outside Sales, Sales Buffalo, NY VIEW JOB, Full Time Advertising Account Executive- up to $119K OTE Ad Sales, Ad Sales, Sales Buffalo, NY VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     },
     {
       "name": "Spectrum San Antonio (CSU employer)",
@@ -579,7 +579,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/San%20Antonio%2C%20TX: HTTP 200, 1156 KB, 270 links, 2660 text lines, 13 job links (e.g. Full Time Customer Service Collections Professional (Recovery) - $20.00/hr. + Commission Billing Operations, Credit Services, Customer Operations San Antonio, TX VIEW JOB, Full Time Mid Market Account Manager Account Management, Business Analysis, Business Development San Antonio, TX VIEW JOB, Full Time Business Account Executive Outside Sales, Sales San Antonio, TX VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/San%20Antonio%2C%20TX: HTTP 200, 1161 KB, 269 links, 2685 text lines, 14 job links (e.g. Full Time Customer Service Collections Professional (Recovery) - $20.00/hr. + Commission Billing Operations, Credit Services, Customer Operations San Antonio, TX VIEW JOB, Full Time Enterprise Solution Director (RapidScale) (Remote) RapidScale San Antonio, TX VIEW JOB, Full Time Mid Market Account Manager Account Management, Business Analysis, Business Development San Antonio, TX VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:01:56Z",
+  "generated_at": "2026-12-24T18:43:50Z",
   "note": "New entry-level IT matches from the last 14 days. 'baseline' = already open when the poller started watching that source. 'last_seen' = last run the posting was still listed.",
   "jobs": [
     {
@@ -18,7 +18,7 @@
       "posted": "2026-12-24",
       "posted_label": "Posted Today",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:boeing/EXTERNAL_CAREERS:JR2026530221",
@@ -33,10 +33,10 @@
       "area_label": "Colorado Springs",
       "location": "USA - Colorado Springs, CO; USA - Chantilly, VA",
       "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Colorado-Springs-CO/Software-Engineer--Associate-or-Experienced-_JR2026530221",
-      "posted": "2026-12-24",
-      "posted_label": "Posted Today",
+      "posted": "2026-12-23",
+      "posted_label": "Posted Yesterday",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:boeing/EXTERNAL_CAREERS:JR2026523054-1",
@@ -51,10 +51,10 @@
       "area_label": "Colorado Springs",
       "location": "USA - Colorado Springs, CO",
       "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Colorado-Springs-CO/Software-Engineer--Associate-or-Experienced-_JR2026523054-1",
-      "posted": "2026-12-24",
-      "posted_label": "Posted Today",
+      "posted": "2026-12-23",
+      "posted_label": "Posted Yesterday",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:boeing/EXTERNAL_CAREERS:JR2026520215-1",
@@ -69,10 +69,10 @@
       "area_label": "Colorado Springs",
       "location": "USA - Colorado Springs, CO",
       "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Colorado-Springs-CO/Software-Systems-Engineer--Associate-or-Experienced-_JR2026520215-1",
-      "posted": "2026-12-24",
-      "posted_label": "Posted Today",
+      "posted": "2026-12-23",
+      "posted_label": "Posted Yesterday",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:ngc/Northrop_Grumman_External_Site:R10265051",
@@ -87,10 +87,10 @@
       "area_label": "Colorado Springs",
       "location": "United States-Colorado-Schriever AFB",
       "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Schriever-AFB/Systems-Administrator---Technician--26-524--AHT_R10265051",
-      "posted": "2026-12-22",
-      "posted_label": "Posted 2 Days Ago",
+      "posted": "2026-12-21",
+      "posted_label": "Posted 3 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ234409-1",
@@ -105,10 +105,10 @@
       "area_label": "Colorado Springs",
       "location": "USA MD Annapolis Junction; USA CO Colorado Springs; USA DC Washington",
       "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-MD-Annapolis-Junction/Information-Technology-Support-Specialist---TS-SCI-W--POLY_RQ234409-1",
-      "posted": "2026-12-22",
-      "posted_label": "Posted 2 Days Ago",
+      "posted": "2026-12-21",
+      "posted_label": "Posted 3 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "pg:721814737797728c",
@@ -126,7 +126,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:pae/Amentum_Careers:R0178825",
@@ -141,10 +141,10 @@
       "area_label": "Colorado Springs",
       "location": "US-CO-Colorado Springs",
       "url": "https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-CO-Colorado-Springs/Telecommunications-Technician---NISSC---PSFB_R0178825",
-      "posted": "2026-12-18",
-      "posted_label": "Posted 6 Days Ago",
+      "posted": "2026-12-17",
+      "posted_label": "Posted 7 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:bah/BAH_Jobs:R0255521",
@@ -159,10 +159,10 @@
       "area_label": "Colorado Springs",
       "location": "Colorado Springs, CO; Chantilly, VA",
       "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Colorado-Springs-CO/Cloud-Engineer_R0255521",
-      "posted": "2026-12-22",
-      "posted_label": "Posted 2 Days Ago",
+      "posted": "2026-12-21",
+      "posted_label": "Posted 3 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:pae/Amentum_Careers:R0178259",
@@ -177,10 +177,10 @@
       "area_label": "Colorado Springs",
       "location": "US-CO-Colorado Springs",
       "url": "https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-CO-Colorado-Springs/Mid-Level-Data-Center-Engineer-MDX---SSFB_R0178259",
-      "posted": "2026-12-18",
-      "posted_label": "Posted 6 Days Ago",
+      "posted": "2026-12-17",
+      "posted_label": "Posted 7 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:ngc/Northrop_Grumman_External_Site:R10264430",
@@ -195,10 +195,10 @@
       "area_label": "Colorado Springs",
       "location": "United States-Utah-Roy; United States-Colorado-Colorado Springs; United States-Alabama-Huntsville",
       "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/Computer-Support-3---Roy-Utah_R10264430",
-      "posted": "2026-12-17",
-      "posted_label": "Posted 7 Days Ago",
+      "posted": "2026-12-16",
+      "posted_label": "Posted 8 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "pg:7ef656229dd44112",
@@ -267,10 +267,10 @@
       "area_label": "Colorado Springs",
       "location": "USA - Colorado Springs, CO",
       "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Colorado-Springs-CO/Mid-Level-Industrial-Security-Specialist_JR2026531129-1",
-      "posted": "2026-12-11",
-      "posted_label": "Posted 13 Days Ago",
+      "posted": "2026-12-10",
+      "posted_label": "Posted 14 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "ef:lockheedmartin.com:996476200445",
@@ -285,10 +285,10 @@
       "area_label": "Colorado Springs",
       "location": "Colorado Springs, CO; Huntsville, AL",
       "url": "https://lockheedmartin.eightfold.ai/careers/job/996476200445",
-      "posted": "2026-11-20",
+      "posted": "2026-11-19",
       "posted_label": "Posted Nov 19",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "ef:caci.com:1443154745252",
@@ -306,7 +306,7 @@
       "posted": "2026-12-08",
       "posted_label": "Posted Dec 08",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "ef:caci.com:1443154885461",
@@ -324,7 +324,7 @@
       "posted": "2026-12-15",
       "posted_label": "Posted Dec 15",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "ef:caci.com:1443154058988",
@@ -342,7 +342,7 @@
       "posted": "2026-11-19",
       "posted_label": "Posted Nov 19",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "ef:caci.com:1443153738432",
@@ -360,7 +360,7 @@
       "posted": "2026-09-29",
       "posted_label": "Posted Sep 29",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "pg:91b03f6334b32be2",
@@ -414,7 +414,7 @@
       "posted": "2026-11-24",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ232104-1",
@@ -429,10 +429,10 @@
       "area_label": "Colorado Springs",
       "location": "USA CO Colorado Springs",
       "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CO-Colorado-Springs/Help-Desk-Technician---Swing-Shift---TS-SCI-W--POLY_RQ232104-1",
-      "posted": "2026-12-03",
-      "posted_label": "Posted 21 Days Ago",
+      "posted": "2026-12-02",
+      "posted_label": "Posted 22 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ232274-1",
@@ -447,10 +447,10 @@
       "area_label": "Colorado Springs",
       "location": "USA CO Colorado Springs",
       "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CO-Colorado-Springs/Help-Desk-Trainer--TS-SCI-W--POLY_RQ232274-1",
-      "posted": "2026-12-03",
-      "posted_label": "Posted 21 Days Ago",
+      "posted": "2026-12-02",
+      "posted_label": "Posted 22 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ233294-1",
@@ -465,10 +465,10 @@
       "area_label": "Colorado Springs",
       "location": "USA CO Colorado Springs",
       "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CO-Colorado-Springs/Help-Desk-Technician--SWINGS---TS-SCI-w--POLY_RQ233294-1",
-      "posted": "2026-12-05",
-      "posted_label": "Posted 19 Days Ago",
+      "posted": "2026-12-04",
+      "posted_label": "Posted 20 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ224143-1",
@@ -483,10 +483,10 @@
       "area_label": "Colorado Springs",
       "location": "USA CO Colorado Springs - 8610 Explorer Dr (COC036); USA CO Colorado Springs; USA DC Washington",
       "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CO-Colorado-Springs---8610-Explorer-Dr-COC036/Cyber-Security-Analyst-Advisor--SWINGS---TS-SCI-W--POLY_RQ224143-1",
-      "posted": "2026-12-09",
-      "posted_label": "Posted 15 Days Ago",
+      "posted": "2026-12-08",
+      "posted_label": "Posted 16 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:gdit/External_Career_Site:RQ222120-1",
@@ -501,10 +501,10 @@
       "area_label": "Colorado Springs",
       "location": "USA VA Reston - 12310 Sunrise Valley Dr (VAC074); USA CO Colorado Springs; USA DC Bolling AFB",
       "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Reston---12310-Sunrise-Valley-Dr-VAC074/Cyber-SOC-Incident-Detector--MIDS-Shift----TS-SCI-with-Polygraph_RQ222120-1",
-      "posted": "2026-12-09",
-      "posted_label": "Posted 15 Days Ago",
+      "posted": "2026-12-08",
+      "posted_label": "Posted 16 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:starfish/Careers:R2267",
@@ -519,10 +519,10 @@
       "area_label": "Colorado Springs",
       "location": "Colorado Springs, CO",
       "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Colorado-Springs-CO/Systems-Administrator-Cloud-Specialist_R2267",
-      "posted": "2026-12-08",
-      "posted_label": "Posted 16 Days Ago",
+      "posted": "2026-12-07",
+      "posted_label": "Posted 17 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "gh:trace3:8282501",
@@ -540,7 +540,7 @@
       "posted": "2026-10-14",
       "posted_label": "Posted 2026-10-14",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "pg:584cbad77580c52e",
@@ -591,10 +591,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Cloud-Platform-Engineering_R93194",
-      "posted": "2026-12-24",
-      "posted_label": "Posted Today",
+      "posted": "2026-12-23",
+      "posted_label": "Posted Yesterday",
       "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:mtb/Campus:R92530",
@@ -609,10 +609,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Patch-Management---Runbook_R92530",
-      "posted": "2026-12-15",
-      "posted_label": "Posted 9 Days Ago",
+      "posted": "2026-12-14",
+      "posted_label": "Posted 10 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:mtb/Campus:R92529",
@@ -627,10 +627,10 @@
       "area_label": "Buffalo",
       "location": "Buffalo, NY",
       "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Enterprise-Resilience-Services_R92529",
-      "posted": "2026-12-03",
-      "posted_label": "Posted 21 Days Ago",
+      "posted": "2026-12-02",
+      "posted_label": "Posted 22 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:mtb/Campus:R91935",
@@ -648,7 +648,7 @@
       "posted": "2026-11-24",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:mtb/Campus:R91938",
@@ -666,7 +666,7 @@
       "posted": "2026-11-24",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:mtb/Campus:R92087",
@@ -684,7 +684,7 @@
       "posted": "2026-11-24",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:mtb/Campus:R91554",
@@ -702,7 +702,7 @@
       "posted": "2026-11-24",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:mtb/Campus:R91480",
@@ -720,7 +720,7 @@
       "posted": "2026-11-24",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:mtb/Campus:R91500",
@@ -738,7 +738,7 @@
       "posted": "2026-11-24",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:mtb/Campus:R91770",
@@ -756,7 +756,7 @@
       "posted": "2026-11-24",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:mtb/Campus:R91745",
@@ -774,7 +774,7 @@
       "posted": "2026-11-24",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:mtb/Campus:R91458",
@@ -792,7 +792,7 @@
       "posted": "2026-11-24",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:mtb/Campus:R91594",
@@ -810,25 +810,7 @@
       "posted": "2026-11-24",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
-    },
-    {
-      "uid": "wd:pwc/US_Experienced_Careers:774432WD",
-      "first_seen": "2026-12-01T05:28:48Z",
-      "baseline": true,
-      "source": "PwC",
-      "employer": "PwC",
-      "title": "Google Cloud Engineer, Experienced Associate",
-      "category": "cloud",
-      "category_label": "Cloud / DevOps",
-      "area": "buf",
-      "area_label": "Buffalo",
-      "location": "IL-Chicago; NC-Raleigh; NC-Charlotte; OH-Cincinnati; OH-Cleveland; SC-Columbia; OH-Columbus; TX-Dallas; MD-Baltimore; VA-Richmond; NY-Rochester; IL-Rosemont; CA-Sacramento; MA-Boston; MO-St. Louis; UT-Salt Lake City; TX-San Antonio; CA-San Diego; CA-San Francisco; CA-Silicon Valley; WA-Seattle; SC-Spartanburg; CT-Stamford; FL-Tampa; GA-Atlanta; OH-Toledo; TX-Austin; OK-Tulsa; DC-Washington; CO-Denver; IA-Des Moines; MI-Detroit; FL-Boca Raton; NY-Buffalo; NJ-Florham Park; TX-Fort Worth; NC-Greensboro; CT-Hartford; TX-Houston; MI-Grand Rapids; IN-Indianapolis; CA-Irvine; FL-Jacksonville; MO-Kansas City; NV-Las Vegas; AR-Little Rock; CA-Los Angeles; KY-Louisville; AL-Birmingham; AR-Fayetteville; NY-Melville; FL-Miami; WI-Milwaukee; MN-Minneapolis; VT-Montpelier; TN-Nashville; LA-New Orleans; NY-New York; OK-Oklahoma City; FL-Orlando; PA-Philadelphia; AZ-Phoenix; PA-Pittsburgh; OR-Portland",
-      "url": "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/IL-Chicago/Google-Cloud-Engineer--Experienced-Associate_774432WD",
-      "posted": "2026-11-24",
-      "posted_label": "Posted 30+ Days Ago",
-      "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:csusystem/fortcollins_careers:R2026108825",
@@ -843,10 +825,10 @@
       "area_label": "Fort Collins / Loveland",
       "location": "Fort Collins, CO",
       "url": "https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Help-Desk-Solutions-Analyst_R2026108825",
-      "posted": "2026-12-19",
-      "posted_label": "Posted 5 Days Ago",
+      "posted": "2026-12-18",
+      "posted_label": "Posted 6 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "usajobs:897865500",
@@ -864,7 +846,7 @@
       "posted": "2026-12-23",
       "posted_label": "Opened 2026-12-23, closes 2027-01-04",
       "extra": "NH-4 · public",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R69854",
@@ -882,7 +864,7 @@
       "posted": "2026-11-24",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:zayo/Zayo_Careers:R0017821",
@@ -897,10 +879,10 @@
       "area_label": "Remote",
       "location": "Remote - IN",
       "url": "https://zayo.wd1.myworkdayjobs.com/Zayo_Careers/job/Remote---IN/Field-Engineer-Specialist---Indianapolis--IN_R0017821",
-      "posted": "2026-12-24",
-      "posted_label": "Posted Today",
+      "posted": "2026-12-23",
+      "posted_label": "Posted Yesterday",
       "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:pae/Amentum_Careers:R0179047",
@@ -915,10 +897,10 @@
       "area_label": "Remote",
       "location": "US-VA-Chantilly; US-VA-Richmond",
       "url": "https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-VA-Chantilly/Personnel-Security-Specialist-Administrator_R0179047",
-      "posted": "2026-12-24",
-      "posted_label": "Posted Today",
+      "posted": "2026-12-23",
+      "posted_label": "Posted Yesterday",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:crowdstrike/crowdstrikecareers:R29936",
@@ -933,10 +915,10 @@
       "area_label": "Remote",
       "location": "USA - Remote",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Governance--Risk--and-Compliance-Specialist--Remote-_R29936",
-      "posted": "2026-12-12",
-      "posted_label": "Posted 12 Days Ago",
+      "posted": "2026-12-11",
+      "posted_label": "Posted 13 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R70233",
@@ -954,7 +936,7 @@
       "posted": "2026-11-24",
       "posted_label": "Posted 30+ Days Ago",
       "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "wd:pwc/US_Experienced_Careers:780689WD",
@@ -969,10 +951,10 @@
       "area_label": "Denver metro",
       "location": "NY-New York; FL-Tampa; IL-Chicago; DC-Washington; TX-Dallas; CA-Los Angeles; CO-Denver; MN-Minneapolis; MA-Boston; MI-Detroit; NJ-Florham Park; CA-San Francisco; PA-Philadelphia; WA-Seattle; TX-Houston",
       "url": "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/NY-New-York/Cyber-Defense--Disaster-Recovery---Operational-Resilience--Experienced-Associate_780689WD",
-      "posted": "2026-12-23",
-      "posted_label": "Posted Yesterday",
+      "posted": "2026-12-22",
+      "posted_label": "Posted 2 Days Ago",
       "extra": "",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "ef:lockheedmartin.com:996477384815",
@@ -990,7 +972,7 @@
       "posted": "2026-12-20",
       "posted_label": "Posted Dec 20",
       "extra": "Check clearance: OK if 'ability to obtain'. Denver metro: check office days.",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "pg:4397719307f7a520",
@@ -1008,7 +990,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "Denver metro: check office days.",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     },
     {
       "uid": "gh:trace3:8444460",
@@ -1026,7 +1008,7 @@
       "posted": "2026-12-03",
       "posted_label": "Posted 2026-12-03",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2026-12-24T06:01:56Z"
+      "last_seen": "2026-12-24T18:43:50Z"
     }
   ]
 }

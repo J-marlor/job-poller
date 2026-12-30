@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:52:19Z",
+  "generated_at": "2026-12-30T09:19:12Z",
   "sources": [
     {
       "name": "USAJOBS Colorado Springs",
@@ -73,7 +73,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 166 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 162 jobs on board"
     },
     {
       "name": "Colorado State University",
@@ -83,7 +83,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd12.myworkdaysite.com; 319 jobs on board"
+      "detail": "via wd12.myworkdaysite.com; 320 jobs on board"
     },
     {
       "name": "M&T Bank (early career)",
@@ -113,13 +113,13 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 120 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 119 jobs on board"
     },
     {
       "name": "Zayo",
       "type": "workday",
       "ok": true,
-      "fetched": 140,
+      "fetched": 120,
       "matched": 1,
       "new": 0,
       "error": "",
@@ -129,11 +129,11 @@
       "name": "Intermountain Health",
       "type": "workday",
       "ok": true,
-      "fetched": 164,
+      "fetched": 165,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd108.myworkdaysite.com; 1230 jobs on board"
+      "detail": "via wd108.myworkdaysite.com; 1209 jobs on board"
     },
     {
       "name": "PwC",
@@ -153,7 +153,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 85 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 92 jobs on board"
     },
     {
       "name": "Ent Credit Union",
@@ -200,7 +200,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 71 KB, 30 links, 242 text lines, 20 job links (e.g. License Specialist II - City Clerk, Concrete Finisher (Equipment Operator, Senior), Fleet Technician II - Police Department); sample: Job Postings found | License Specialist II - City Clerk | City Clerk - City of Colorado Springs, CO | Classified - Full Time | $23.74 - $28.50 Hourly | Division: City Clerk | Posted today | Closes in 1 week | Concrete Finisher (Equipment Operator, Se"
+      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 71 KB, 30 links, 242 text lines, 20 job links (e.g. License Specialist II - City Clerk, Concrete Finisher (Equipment Operator, Senior), Fleet Technician II - Police Department); sample: Job Postings found | License Specialist II - City Clerk | City Clerk - City of Colorado Springs, CO | Classified - Full Time | $23.74 - $28.50 Hourly | Division: City Clerk | Posted 1 day ago | Closes in 1 week | Concrete Finisher (Equipment Operator"
     },
     {
       "name": "Colorado Springs Utilities",
@@ -330,7 +330,7 @@
       "matched": 2,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 3472 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 3473 jobs on board"
     },
     {
       "name": "RTX / Raytheon (defense)",
@@ -340,7 +340,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 3290 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 3293 jobs on board"
     },
     {
       "name": "Boeing (defense)",
@@ -350,7 +350,7 @@
       "matched": 4,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 837 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 823 jobs on board"
     },
     {
       "name": "Booz Allen (defense)",
@@ -360,7 +360,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 1834 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 1831 jobs on board"
     },
     {
       "name": "Leidos (defense)",
@@ -380,23 +380,23 @@
       "matched": 8,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1284 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 1288 jobs on board"
     },
     {
       "name": "KBR (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 126,
+      "fetched": 122,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 917 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 752 jobs on board"
     },
     {
       "name": "Parsons (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 149,
+      "fetched": 148,
       "matched": 0,
       "new": 0,
       "error": "",
@@ -406,11 +406,11 @@
       "name": "Amentum (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 134,
-      "matched": 5,
-      "new": 2,
+      "fetched": 133,
+      "matched": 4,
+      "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 2942 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 2939 jobs on board"
     },
     {
       "name": "Torch Technologies (defense)",
@@ -449,7 +449,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-apogeeusa.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSCo",
-      "consecutive_failures": 45
+      "consecutive_failures": 46
     },
     {
       "name": "Entarian (defense)",
@@ -459,7 +459,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-entarian.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSCon",
-      "consecutive_failures": 45
+      "consecutive_failures": 46
     },
     {
       "name": "Peraton (defense)",
@@ -469,7 +469,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-peraton.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSConn",
-      "consecutive_failures": 45
+      "consecutive_failures": 46
     },
     {
       "name": "Lockheed Martin Colorado Springs (CSU employer)",
@@ -489,7 +489,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "jobs in search: Littleton, CO: 964, Highlands Ranch, CO: 951, Aurora, CO: 25"
+      "detail": "jobs in search: Littleton, CO: 963, Highlands Ranch, CO: 950, Aurora, CO: 25"
     },
     {
       "name": "Lockheed Martin San Antonio (CSU employer)",
@@ -519,7 +519,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.ulalaunch.com/search/?q=&locationsearch=Centennial: HTTP 200, 136 KB, 189 links, 311 text lines, 50 job links (e.g. Ground Fluids Software Systems Engineer 3, Ground Fluids Software Systems Engineer 3, Thermodynamics Engineer 4); sample: Modify Cookie Preferences | Accept All Cookies | Skip to main content | View Profile | About ULA | Benefits | Internships | Military and Veterans | Mission Success | Jobs by Location | Denver, Colorado | Cape Canaveral, Florida | Decatur, Alabama | P"
+      "detail": "https://jobs.ulalaunch.com/search/?q=&locationsearch=Centennial: HTTP 200, 136 KB, 189 links, 311 text lines, 50 job links (e.g. Technical Product Owner 3 (Ground Software - Automation), Technical Product Owner 3 (Ground Software - Automation), Ground Fluids Software Systems Engineer 3); sample: Modify Cookie Preferences | Accept All Cookies | Skip to main content | View Profile | About ULA | Benefits | Internships | Military and Veterans | Mission Success | Jobs by Location | Denver, Colorado | Cape Canaveral, Florida | Decatur, Alabama | P"
     },
     {
       "name": "Comcast Denver metro (CSU employer)",
@@ -559,7 +559,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 1022 KB, 265 links, 2212 text lines, 1 job links (e.g. Full Time Customer Service Billing Representative Customer Service, Customer Operations Colorado Springs, CO VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/Colorado%20Springs%2C%20CO: HTTP 200, 1028 KB, 266 links, 2239 text lines, 1 job links (e.g. Full Time Customer Service Billing Representative Customer Service, Customer Operations Colorado Springs, CO VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     },
     {
       "name": "Spectrum Buffalo (CSU employer)",
@@ -569,7 +569,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/Buffalo%2C%20NY: HTTP 200, 1221 KB, 271 links, 2851 text lines, 3 job links (e.g. Full Time Community Solutions Customer Service Representative I Call Center, Customer Operations, Customer Service Buffalo, NY VIEW JOB, Full Time Business Account Executive Outside Sales, Sales Buffalo, NY VIEW JOB, Full Time Advertising Account Executive- up to $119K OTE Ad Sales, Ad Sales, Sales Buffalo, NY VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/Buffalo%2C%20NY: HTTP 200, 1224 KB, 271 links, 2867 text lines, 3 job links (e.g. Full Time Community Solutions Customer Service Representative I Call Center, Customer Operations, Customer Service Buffalo, NY VIEW JOB, Full Time Business Account Executive Outside Sales, Sales Buffalo, NY VIEW JOB, Full Time Advertising Account Executive- up to $119K OTE Ad Sales, Ad Sales, Sales Buffalo, NY VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     },
     {
       "name": "Spectrum San Antonio (CSU employer)",
@@ -579,7 +579,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.spectrum.com/search-jobs/San%20Antonio%2C%20TX: HTTP 200, 1166 KB, 271 links, 2673 text lines, 14 job links (e.g. Full Time Customer Service Collections Professional (Recovery) - $20.00/hr. + Commission Billing Operations, Credit Services, Customer Operations San Antonio, TX VIEW JOB, Full Time Enterprise Solution Director (RapidScale) (Remote) RapidScale San Antonio, TX VIEW JOB, Full Time Mid Market Account Manager Account Management, Business Analysis, Business Development San Antonio, TX VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
+      "detail": "https://jobs.spectrum.com/search-jobs/San%20Antonio%2C%20TX: HTTP 200, 1167 KB, 271 links, 2685 text lines, 14 job links (e.g. Full Time Customer Service Collections Professional (Recovery) - $20.00/hr. + Commission Billing Operations, Credit Services, Customer Operations San Antonio, TX VIEW JOB, Full Time Enterprise Solution Director (RapidScale) (Remote) RapidScale San Antonio, TX VIEW JOB, Full Time Mid Market Account Manager Account Management, Business Analysis, Business Development San Antonio, TX VIEW JOB); sample: Skip to main content | SHOP SPECTRUM SERVICES | expand aux nav | Shop Services | Spectrum TV, Internet & Voice | Spectrum Mobile | Spectrum Small Business | Spectrum Enterprise | Advertising Solutions | Get Support | Manage Account | Manage Spectrum "
     }
   ]
 }

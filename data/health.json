@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:36:44Z",
+  "generated_at": "2026-12-31T01:02:07Z",
   "sources": [
     {
       "name": "USAJOBS Colorado Springs",
@@ -41,8 +41,8 @@
       "name": "USAJOBS San Antonio",
       "type": "usajobs",
       "ok": true,
-      "fetched": 1,
-      "matched": 1,
+      "fetched": 0,
+      "matched": 0,
       "new": 0,
       "error": ""
     },
@@ -123,23 +123,23 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 194 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 195 jobs on board"
     },
     {
       "name": "Intermountain Health",
       "type": "workday",
       "ok": true,
-      "fetched": 163,
+      "fetched": 160,
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd108.myworkdaysite.com; 1245 jobs on board"
+      "detail": "via wd108.myworkdaysite.com; 1250 jobs on board"
     },
     {
       "name": "PwC",
       "type": "workday",
       "ok": true,
-      "fetched": 77,
+      "fetched": 75,
       "matched": 1,
       "new": 0,
       "error": "",
@@ -149,7 +149,7 @@
       "name": "CrowdStrike",
       "type": "workday",
       "ok": true,
-      "fetched": 105,
+      "fetched": 104,
       "matched": 1,
       "new": 0,
       "error": "",
@@ -340,7 +340,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 3262 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 3261 jobs on board"
     },
     {
       "name": "Boeing (defense)",
@@ -350,7 +350,7 @@
       "matched": 4,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 815 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 812 jobs on board"
     },
     {
       "name": "Booz Allen (defense)",
@@ -360,7 +360,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 1795 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 1796 jobs on board"
     },
     {
       "name": "Leidos (defense)",
@@ -400,7 +400,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1775 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 1772 jobs on board"
     },
     {
       "name": "Amentum (defense)",
@@ -410,7 +410,7 @@
       "matched": 4,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 2933 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 2932 jobs on board"
     },
     {
       "name": "Torch Technologies (defense)",
@@ -449,7 +449,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-apogeeusa.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSCo",
-      "consecutive_failures": 47
+      "consecutive_failures": 48
     },
     {
       "name": "Entarian (defense)",
@@ -459,7 +459,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-entarian.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSCon",
-      "consecutive_failures": 47
+      "consecutive_failures": 48
     },
     {
       "name": "Peraton (defense)",
@@ -469,7 +469,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-peraton.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSConn",
-      "consecutive_failures": 47
+      "consecutive_failures": 48
     },
     {
       "name": "Lockheed Martin Colorado Springs (CSU employer)",

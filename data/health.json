@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:46:01Z",
+  "generated_at": "2027-01-01T19:51:10Z",
   "sources": [
     {
       "name": "USAJOBS Colorado Springs",
@@ -195,12 +195,12 @@
     {
       "name": "City of Colorado Springs",
       "type": "page",
-      "ok": false,
+      "ok": true,
       "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/cosprings (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443)",
-      "consecutive_failures": 1
+      "error": "",
+      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 70 KB, 30 links, 230 text lines, 20 job links (e.g. License Specialist II - City Clerk, Concrete Finisher (Equipment Operator, Senior), Fleet Technician II - Police Department); sample: Job Postings found | License Specialist II - City Clerk | City Clerk - City of Colorado Springs, CO | Classified - Full Time | $23.74 - $28.50 Hourly | Division: City Clerk | Posted 3 days ago | Closes in 1 week | Concrete Finisher (Equipment Operato"
     },
     {
       "name": "Colorado Springs Utilities",
@@ -340,7 +340,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 3223 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 3221 jobs on board"
     },
     {
       "name": "Boeing (defense)",
@@ -350,17 +350,17 @@
       "matched": 4,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 723 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 732 jobs on board"
     },
     {
       "name": "Booz Allen (defense)",
       "type": "workday",
       "ok": true,
-      "fetched": 145,
+      "fetched": 144,
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 1769 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 1768 jobs on board"
     },
     {
       "name": "Leidos (defense)",
@@ -390,7 +390,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 717 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 715 jobs on board"
     },
     {
       "name": "Parsons (defense)",
@@ -449,7 +449,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-apogeeusa.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSCo",
-      "consecutive_failures": 52
+      "consecutive_failures": 53
     },
     {
       "name": "Entarian (defense)",
@@ -459,7 +459,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-entarian.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSCon",
-      "consecutive_failures": 52
+      "consecutive_failures": 53
     },
     {
       "name": "Peraton (defense)",
@@ -469,7 +469,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-peraton.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSConn",
-      "consecutive_failures": 52
+      "consecutive_failures": 53
     },
     {
       "name": "Lockheed Martin Colorado Springs (CSU employer)",
@@ -489,7 +489,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "jobs in search: Littleton, CO: 952, Highlands Ranch, CO: 939, Aurora, CO: 25"
+      "detail": "jobs in search: Littleton, CO: 951, Highlands Ranch, CO: 938, Aurora, CO: 25"
     },
     {
       "name": "Lockheed Martin San Antonio (CSU employer)",

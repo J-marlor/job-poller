@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:12:55Z",
+  "generated_at": "2027-01-02T07:44:59Z",
   "note": "New entry-level IT matches from the last 14 days. 'baseline' = already open when the poller started watching that source. 'last_seen' = last run the posting was still listed.",
   "jobs": [
     {
@@ -216,7 +216,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "",
-      "last_seen": "2027-01-02T01:12:55Z"
+      "last_seen": "2027-01-02T07:44:59Z"
     },
     {
       "uid": "wd:pae/Amentum_Careers:R0178825",
@@ -288,7 +288,7 @@
       "posted": "2026-11-20",
       "posted_label": "Posted Nov 19",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2027-01-02T01:12:55Z"
+      "last_seen": "2027-01-02T07:44:59Z"
     },
     {
       "uid": "ef:caci.com:1443154885461",
@@ -306,7 +306,7 @@
       "posted": "2026-12-15",
       "posted_label": "Posted Dec 15",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2027-01-02T01:12:55Z"
+      "last_seen": "2027-01-02T07:44:59Z"
     },
     {
       "uid": "ef:caci.com:1443153738432",
@@ -324,7 +324,7 @@
       "posted": "2026-09-29",
       "posted_label": "Posted Sep 29",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2027-01-02T01:12:55Z"
+      "last_seen": "2027-01-02T07:44:59Z"
     },
     {
       "uid": "wd:bah/BAH_Jobs:R0251731",
@@ -432,7 +432,7 @@
       "posted": "2026-12-08",
       "posted_label": "Posted 25 Days Ago",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2027-01-02T01:12:55Z"
+      "last_seen": "2027-01-02T07:44:59Z"
     },
     {
       "uid": "gh:trace3:8282501",
@@ -450,7 +450,7 @@
       "posted": "2026-10-14",
       "posted_label": "Posted 2026-10-14",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2027-01-02T01:12:55Z"
+      "last_seen": "2027-01-02T07:44:59Z"
     },
     {
       "uid": "wd:mtb/Campus:R93194",
@@ -684,7 +684,7 @@
       "posted": "2026-12-19",
       "posted_label": "Posted 14 Days Ago",
       "extra": "",
-      "last_seen": "2027-01-02T01:12:55Z"
+      "last_seen": "2027-01-02T07:44:59Z"
     },
     {
       "uid": "pg:092a11e698562351",
@@ -702,7 +702,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "",
-      "last_seen": "2027-01-02T01:12:55Z"
+      "last_seen": "2027-01-02T07:44:59Z"
     },
     {
       "uid": "wd:motorolasolutions/Careers:R69854",
@@ -825,10 +825,10 @@
       "area_label": "Denver metro",
       "location": "Littleton, CO",
       "url": "https://lockheedmartin.eightfold.ai/careers/job/996477384815",
-      "posted": "2026-12-21",
+      "posted": "2026-12-20",
       "posted_label": "Posted Dec 20",
       "extra": "Check clearance: OK if 'ability to obtain'. Denver metro: check office days.",
-      "last_seen": "2027-01-02T01:12:55Z"
+      "last_seen": "2027-01-02T07:44:59Z"
     },
     {
       "uid": "pg:4397719307f7a520",
@@ -846,7 +846,7 @@
       "posted": null,
       "posted_label": "",
       "extra": "Denver metro: check office days.",
-      "last_seen": "2027-01-02T01:12:55Z"
+      "last_seen": "2027-01-02T07:44:59Z"
     },
     {
       "uid": "gh:trace3:8444460",
@@ -864,7 +864,7 @@
       "posted": "2026-12-03",
       "posted_label": "Posted 2026-12-03",
       "extra": "Check clearance: OK if 'ability to obtain'",
-      "last_seen": "2027-01-02T01:12:55Z"
+      "last_seen": "2027-01-02T07:44:59Z"
     }
   ]
 }

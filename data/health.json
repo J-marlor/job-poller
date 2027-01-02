@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:12:55Z",
+  "generated_at": "2027-01-02T07:44:59Z",
   "sources": [
     {
       "name": "USAJOBS Colorado Springs",
@@ -58,22 +58,22 @@
     {
       "name": "Academy District 20",
       "type": "workday",
-      "ok": true,
-      "fetched": 80,
+      "ok": false,
+      "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": "",
-      "detail": "via wd5.myworkdaysite.com; 157 jobs on board"
+      "error": "RequestException: wd5.myworkdaysite.com: JSONDecodeError",
+      "consecutive_failures": 1
     },
     {
       "name": "USAA",
       "type": "workday",
-      "ok": true,
-      "fetched": 120,
+      "ok": false,
+      "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": "",
-      "detail": "via wd1.myworkdaysite.com; 156 jobs on board"
+      "error": "RequestException: wd1.myworkdaysite.com: JSONDecodeError; usaa.wd1.myworkdayjobs.com: JSONDecodeError",
+      "consecutive_failures": 1
     },
     {
       "name": "Colorado State University",
@@ -83,47 +83,47 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "via wd12.myworkdaysite.com; 262 jobs on board"
+      "detail": "via wd12.myworkdaysite.com; 270 jobs on board"
     },
     {
       "name": "M&T Bank (early career)",
       "type": "workday",
-      "ok": true,
-      "fetched": 80,
-      "matched": 12,
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
       "new": 0,
-      "error": "",
-      "detail": "via wd5.myworkdaysite.com; 103 jobs on board"
+      "error": "RequestException: wd5.myworkdaysite.com: JSONDecodeError; mtb.wd5.myworkdayjobs.com: 429",
+      "consecutive_failures": 1
     },
     {
       "name": "Motorola Solutions",
       "type": "workday",
-      "ok": true,
-      "fetched": 197,
-      "matched": 2,
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
       "new": 0,
-      "error": "",
-      "detail": "via wd5.myworkdaysite.com; 59 jobs on board"
+      "error": "RequestException: wd5.myworkdaysite.com: JSONDecodeError; motorolasolutions.wd5.myworkdayjobs.com: 429",
+      "consecutive_failures": 1
     },
     {
       "name": "Proofpoint",
       "type": "workday",
-      "ok": true,
-      "fetched": 100,
+      "ok": false,
+      "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": "",
-      "detail": "via wd5.myworkdaysite.com; 114 jobs on board"
+      "error": "RequestException: wd5.myworkdaysite.com: JSONDecodeError; proofpoint.wd5.myworkdayjobs.com: 429",
+      "consecutive_failures": 1
     },
     {
       "name": "Zayo",
       "type": "workday",
-      "ok": true,
-      "fetched": 120,
-      "matched": 1,
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
       "new": 0,
-      "error": "",
-      "detail": "via wd1.myworkdaysite.com; 193 jobs on board"
+      "error": "RequestException: wd1.myworkdaysite.com: JSONDecodeError; zayo.wd1.myworkdayjobs.com: JSONDecodeError",
+      "consecutive_failures": 1
     },
     {
       "name": "Intermountain Health",
@@ -133,27 +133,27 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd108.myworkdaysite.com; 1108 jobs on board"
+      "detail": "via wd108.myworkdaysite.com; 1077 jobs on board"
     },
     {
       "name": "PwC",
       "type": "workday",
-      "ok": true,
-      "fetched": 75,
-      "matched": 1,
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
       "new": 0,
-      "error": "",
-      "detail": "via wd3.myworkdaysite.com; 0 jobs on board"
+      "error": "RequestException: wd3.myworkdaysite.com: JSONDecodeError; pwc.wd3.myworkdayjobs.com: JSONDecodeError",
+      "consecutive_failures": 1
     },
     {
       "name": "CrowdStrike",
       "type": "workday",
-      "ok": true,
-      "fetched": 104,
-      "matched": 1,
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
       "new": 0,
-      "error": "",
-      "detail": "via wd5.myworkdaysite.com; 94 jobs on board"
+      "error": "RequestException: wd5.myworkdaysite.com: JSONDecodeError; crowdstrike.wd5.myworkdayjobs.com: JSONDecodeError",
+      "consecutive_failures": 1
     },
     {
       "name": "Ent Credit Union",
@@ -200,7 +200,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 71 KB, 30 links, 230 text lines, 20 job links (e.g. License Specialist II - City Clerk, Concrete Finisher (Equipment Operator, Senior), IT Supervisor - Infrastructure); sample: Job Postings found | License Specialist II - City Clerk | City Clerk - City of Colorado Springs, CO | Classified - Full Time | $23.74 - $28.50 Hourly | Division: City Clerk | Posted 3 days ago | Closes in 1 week | Concrete Finisher (Equipment Operato"
+      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 71 KB, 30 links, 230 text lines, 20 job links (e.g. License Specialist II - City Clerk, Concrete Finisher (Equipment Operator, Senior), IT Supervisor - Infrastructure); sample: Job Postings found | License Specialist II - City Clerk | City Clerk - City of Colorado Springs, CO | Classified - Full Time | $23.74 - $28.50 Hourly | Division: City Clerk | Posted 4 days ago | Closes in 1 week | Concrete Finisher (Equipment Operato"
     },
     {
       "name": "Colorado Springs Utilities",
@@ -325,92 +325,92 @@
     {
       "name": "Northrop Grumman (defense)",
       "type": "workday",
-      "ok": true,
-      "fetched": 180,
-      "matched": 2,
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
       "new": 0,
-      "error": "",
-      "detail": "via wd1.myworkdaysite.com; 3471 jobs on board"
+      "error": "RequestException: wd1.myworkdaysite.com: JSONDecodeError; ngc.wd1.myworkdayjobs.com: JSONDecodeError",
+      "consecutive_failures": 1
     },
     {
       "name": "RTX / Raytheon (defense)",
       "type": "workday",
-      "ok": true,
-      "fetched": 128,
+      "ok": false,
+      "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": "",
-      "detail": "via wd5.myworkdaysite.com; 3220 jobs on board"
+      "error": "RequestException: wd5.myworkdaysite.com: JSONDecodeError; globalhr.wd5.myworkdayjobs.com: JSONDecodeError",
+      "consecutive_failures": 1
     },
     {
       "name": "Boeing (defense)",
       "type": "workday",
-      "ok": true,
-      "fetched": 132,
-      "matched": 4,
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
       "new": 0,
-      "error": "",
-      "detail": "via wd1.myworkdaysite.com; 731 jobs on board"
+      "error": "RequestException: wd1.myworkdaysite.com: JSONDecodeError; boeing.wd1.myworkdayjobs.com: JSONDecodeError",
+      "consecutive_failures": 1
     },
     {
       "name": "Booz Allen (defense)",
       "type": "workday",
-      "ok": true,
-      "fetched": 144,
-      "matched": 1,
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
       "new": 0,
-      "error": "",
-      "detail": "via wd1.myworkdaysite.com; 1768 jobs on board"
+      "error": "RequestException: wd1.myworkdaysite.com: JSONDecodeError; bah.wd1.myworkdayjobs.com: JSONDecodeError",
+      "consecutive_failures": 1
     },
     {
       "name": "Leidos (defense)",
       "type": "workday",
-      "ok": true,
-      "fetched": 150,
-      "matched": 1,
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
       "new": 0,
-      "error": "",
-      "detail": "via wd5.myworkdaysite.com; 2000 jobs on board"
+      "error": "RequestException: wd5.myworkdaysite.com: JSONDecodeError; leidos.wd5.myworkdayjobs.com: JSONDecodeError",
+      "consecutive_failures": 1
     },
     {
       "name": "GDIT (defense)",
       "type": "workday",
-      "ok": true,
-      "fetched": 103,
-      "matched": 7,
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
       "new": 0,
-      "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1304 jobs on board"
+      "error": "RequestException: wd5.myworkdaysite.com: JSONDecodeError; gdit.wd5.myworkdayjobs.com: JSONDecodeError",
+      "consecutive_failures": 1
     },
     {
       "name": "KBR (defense)",
       "type": "workday",
-      "ok": true,
-      "fetched": 122,
+      "ok": false,
+      "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": "",
-      "detail": "via wd5.myworkdaysite.com; 715 jobs on board"
+      "error": "RequestException: wd5.myworkdaysite.com: JSONDecodeError; kbr.wd5.myworkdayjobs.com: 429",
+      "consecutive_failures": 1
     },
     {
       "name": "Parsons (defense)",
       "type": "workday",
-      "ok": true,
-      "fetched": 147,
+      "ok": false,
+      "fetched": 0,
       "matched": 0,
       "new": 0,
-      "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1772 jobs on board"
+      "error": "RequestException: wd5.myworkdaysite.com: JSONDecodeError; parsons.wd5.myworkdayjobs.com: 429",
+      "consecutive_failures": 1
     },
     {
       "name": "Amentum (defense)",
       "type": "workday",
-      "ok": true,
-      "fetched": 135,
-      "matched": 5,
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
       "new": 0,
-      "error": "",
-      "detail": "via wd1.myworkdaysite.com; 2920 jobs on board"
+      "error": "RequestException: wd1.myworkdaysite.com: JSONDecodeError; pae.wd1.myworkdayjobs.com: JSONDecodeError",
+      "consecutive_failures": 1
     },
     {
       "name": "Torch Technologies (defense)",
@@ -449,7 +449,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-apogeeusa.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSCo",
-      "consecutive_failures": 54
+      "consecutive_failures": 55
     },
     {
       "name": "Entarian (defense)",
@@ -459,7 +459,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-entarian.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSCon",
-      "consecutive_failures": 54
+      "consecutive_failures": 55
     },
     {
       "name": "Peraton (defense)",
@@ -469,7 +469,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-peraton.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSConn",
-      "consecutive_failures": 54
+      "consecutive_failures": 55
     },
     {
       "name": "Lockheed Martin Colorado Springs (CSU employer)",
@@ -489,7 +489,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "jobs in search: Littleton, CO: 950, Highlands Ranch, CO: 937, Aurora, CO: 25"
+      "detail": "jobs in search: Littleton, CO: 948, Highlands Ranch, CO: 935, Aurora, CO: 25"
     },
     {
       "name": "Lockheed Martin San Antonio (CSU employer)",
@@ -519,7 +519,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.ulalaunch.com/search/?q=&locationsearch=Centennial: HTTP 200, 136 KB, 189 links, 311 text lines, 50 job links (e.g. Dynamic Environments Engineer 1, Dynamic Environments Engineer 1, Mechanical Design Engineer 2); sample: Modify Cookie Preferences | Accept All Cookies | Skip to main content | View Profile | About ULA | Benefits | Internships | Military and Veterans | Mission Success | Jobs by Location | Denver, Colorado | Cape Canaveral, Florida | Decatur, Alabama | P"
+      "detail": "https://jobs.ulalaunch.com/search/?q=&locationsearch=Centennial: HTTP 200, 136 KB, 189 links, 311 text lines, 50 job links (e.g. Mechanical Design Engineer 2, Mechanical Design Engineer 2, Embedded Flight Software Engineer 2); sample: Modify Cookie Preferences | Accept All Cookies | Skip to main content | View Profile | About ULA | Benefits | Internships | Military and Veterans | Mission Success | Jobs by Location | Denver, Colorado | Cape Canaveral, Florida | Decatur, Alabama | P"
     },
     {
       "name": "Comcast Denver metro (CSU employer)",

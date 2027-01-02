@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:51:10Z",
+  "generated_at": "2027-01-02T01:12:55Z",
   "sources": [
     {
       "name": "USAJOBS Colorado Springs",
@@ -90,10 +90,10 @@
       "type": "workday",
       "ok": true,
       "fetched": 80,
-      "matched": 13,
+      "matched": 12,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 100 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 103 jobs on board"
     },
     {
       "name": "Motorola Solutions",
@@ -200,7 +200,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 70 KB, 30 links, 230 text lines, 20 job links (e.g. License Specialist II - City Clerk, Concrete Finisher (Equipment Operator, Senior), Fleet Technician II - Police Department); sample: Job Postings found | License Specialist II - City Clerk | City Clerk - City of Colorado Springs, CO | Classified - Full Time | $23.74 - $28.50 Hourly | Division: City Clerk | Posted 3 days ago | Closes in 1 week | Concrete Finisher (Equipment Operato"
+      "detail": "https://www.governmentjobs.com/careers/home/index?agency=cosprings&sor: HTTP 200, 71 KB, 30 links, 230 text lines, 20 job links (e.g. License Specialist II - City Clerk, Concrete Finisher (Equipment Operator, Senior), IT Supervisor - Infrastructure); sample: Job Postings found | License Specialist II - City Clerk | City Clerk - City of Colorado Springs, CO | Classified - Full Time | $23.74 - $28.50 Hourly | Division: City Clerk | Posted 3 days ago | Closes in 1 week | Concrete Finisher (Equipment Operato"
     },
     {
       "name": "Colorado Springs Utilities",
@@ -330,7 +330,7 @@
       "matched": 2,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 3474 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 3471 jobs on board"
     },
     {
       "name": "RTX / Raytheon (defense)",
@@ -340,7 +340,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 3221 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 3220 jobs on board"
     },
     {
       "name": "Boeing (defense)",
@@ -350,7 +350,7 @@
       "matched": 4,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 732 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 731 jobs on board"
     },
     {
       "name": "Booz Allen (defense)",
@@ -400,7 +400,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "via wd5.myworkdaysite.com; 1774 jobs on board"
+      "detail": "via wd5.myworkdaysite.com; 1772 jobs on board"
     },
     {
       "name": "Amentum (defense)",
@@ -410,7 +410,7 @@
       "matched": 5,
       "new": 0,
       "error": "",
-      "detail": "via wd1.myworkdaysite.com; 2921 jobs on board"
+      "detail": "via wd1.myworkdaysite.com; 2920 jobs on board"
     },
     {
       "name": "Torch Technologies (defense)",
@@ -449,7 +449,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-apogeeusa.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSCo",
-      "consecutive_failures": 53
+      "consecutive_failures": 54
     },
     {
       "name": "Entarian (defense)",
@@ -459,7 +459,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-entarian.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSCon",
-      "consecutive_failures": 53
+      "consecutive_failures": 54
     },
     {
       "name": "Peraton (defense)",
@@ -469,7 +469,7 @@
       "matched": 0,
       "new": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='careers-peraton.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=Colorado%20Springs&in_iframe=1 (Caused by NameResolutionError(\"HTTPSConn",
-      "consecutive_failures": 53
+      "consecutive_failures": 54
     },
     {
       "name": "Lockheed Martin Colorado Springs (CSU employer)",
@@ -489,7 +489,7 @@
       "matched": 1,
       "new": 0,
       "error": "",
-      "detail": "jobs in search: Littleton, CO: 951, Highlands Ranch, CO: 938, Aurora, CO: 25"
+      "detail": "jobs in search: Littleton, CO: 950, Highlands Ranch, CO: 937, Aurora, CO: 25"
     },
     {
       "name": "Lockheed Martin San Antonio (CSU employer)",
@@ -519,7 +519,7 @@
       "matched": 0,
       "new": 0,
       "error": "",
-      "detail": "https://jobs.ulalaunch.com/search/?q=&locationsearch=Centennial: HTTP 200, 136 KB, 189 links, 311 text lines, 50 job links (e.g. Systems Engineer 1, Systems Engineer 1, IT Solutions Architect 4); sample: Modify Cookie Preferences | Accept All Cookies | Skip to main content | View Profile | About ULA | Benefits | Internships | Military and Veterans | Mission Success | Jobs by Location | Denver, Colorado | Cape Canaveral, Florida | Decatur, Alabama | P"
+      "detail": "https://jobs.ulalaunch.com/search/?q=&locationsearch=Centennial: HTTP 200, 136 KB, 189 links, 311 text lines, 50 job links (e.g. Dynamic Environments Engineer 1, Dynamic Environments Engineer 1, Mechanical Design Engineer 2); sample: Modify Cookie Preferences | Accept All Cookies | Skip to main content | View Profile | About ULA | Benefits | Internships | Military and Veterans | Mission Success | Jobs by Location | Denver, Colorado | Cape Canaveral, Florida | Decatur, Alabama | P"
     },
     {
       "name": "Comcast Denver metro (CSU employer)",
